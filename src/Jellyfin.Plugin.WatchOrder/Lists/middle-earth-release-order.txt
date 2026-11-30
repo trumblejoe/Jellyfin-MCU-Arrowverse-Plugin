@@ -21,3 +21,5 @@ movie: The Lord of the Rings: The War of the Rohirrim (2024)
 S03E01-E04
 @ The Lord of the Rings: The Rings of Power
 S03E05-E06
+@ The Lord of the Rings: The Rings of Power
+S03E07-E08
