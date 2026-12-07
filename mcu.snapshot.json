@@ -1,5 +1,5 @@
 {
-  "SavedUtc": "2026-12-05T15:33:47.1291746Z",
+  "SavedUtc": "2026-12-07T19:10:30.2746981Z",
   "Items": [
     {
       "title": null,
@@ -11386,6 +11386,18 @@
       "canon": true,
       "timeline_order": 1048,
       "sacred_timeline": 1049,
+      "multiverse": 0,
+      "type": "Marvel Studios"
+    },
+    {
+      "title": "Spider-Man: Brand New Day (Re-release)",
+      "release_date": "2026-12-04",
+      "show": null,
+      "season": null,
+      "episode": null,
+      "canon": true,
+      "timeline_order": 1050,
+      "sacred_timeline": 1050,
       "multiverse": 0,
       "type": "Marvel Studios"
     },
