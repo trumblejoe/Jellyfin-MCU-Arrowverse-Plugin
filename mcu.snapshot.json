@@ -1,5 +1,5 @@
 {
-  "SavedUtc": "2026-12-07T19:10:30.2746981Z",
+  "SavedUtc": "2026-12-18T12:38:48.3651654Z",
   "Items": [
     {
       "title": null,
@@ -12600,6 +12600,18 @@
       "sacred_timeline": 835,
       "multiverse": 42,
       "type": "FX"
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "release_date": "2026-12-18",
+      "show": null,
+      "season": null,
+      "episode": null,
+      "canon": true,
+      "timeline_order": 1051,
+      "sacred_timeline": 1051,
+      "multiverse": 0,
+      "type": "Marvel Studios"
     }
   ]
 }
