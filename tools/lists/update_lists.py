@@ -9,6 +9,8 @@ For every built-in list (src/Jellyfin.Plugin.WatchOrder/Lists/*.txt):
 A show can be pre-registered before it premieres by adding just its '@ Show (year)' line where
 it belongs (and its TheTVDB slug to shows.json); its episodes then flow in automatically.
 Both also get:
+  - new films and series of franchises tracked in franchises.json (see franchises.py): 'auto' lists
+    by themselves, 'ongoing' lists as a report, since a hand-made order needs a person;
   - new full-length Season 0 specials (aired in the last 120 days, 40+ minutes, not a concert/
     documentary/behind-the-scenes entry) of shows whose specials the list already uses;
   - due 'upcoming: movie: Title (YYYY-MM-DD) [| alt: Other Title] [| after: Some Movie]' lines,
@@ -31,6 +33,8 @@ import urllib.request
 from datetime import date, datetime, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import franchises  # noqa: E402
+import ids  # noqa: E402
 import tvdb  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
@@ -197,7 +201,8 @@ def process(lf, today, partial, changes, notes):
         opts = [p.strip() for p in m[6].split("|") if p.strip()]
         alts = [o.split(":", 1)[1].strip() for o in opts if o.lower().startswith("alt:")]
         after = next((o.split(":", 1)[1].strip() for o in opts if o.lower().startswith("after:")), "end")
-        movie_line = f"movie: {title} ({due.year})" + "".join(f" | {a}" for a in alts)
+        known_ids = [o for o in opts if re.match(r"(?:tmdb|imdb):", o, re.I)]
+        movie_line = f"movie: {title} ({due.year})" + "".join(f" | {a}" for a in alts + known_ids)
         del lf.lines[i]
         lf.changed = True
         if mode == "auto" or after.lower() == "end":
@@ -223,10 +228,19 @@ def main():
     today = date.fromisoformat(args.today)
 
     changes, report = [], []
-    for name in sorted(os.listdir(LISTS)):
-        if not name.endswith(".txt"):
-            continue
-        lf = ListFile(os.path.join(LISTS, name))
+    files = {name[:-4]: ListFile(os.path.join(LISTS, name)) for name in sorted(os.listdir(LISTS)) if name.endswith(".txt")}
+
+    # New films and series of tracked franchises first, so a new series' episodes are added below.
+    notes = []
+    shows = franchises.new_titles(files.__getitem__, today, changes, notes)
+    if shows:
+        CONFIG.update(shows)
+        if not args.dry_run:
+            franchises.save(franchises.SHOWS, shows)
+    if notes:
+        report.append("### New titles in tracked franchises\n" + "\n".join(f"- {n}" for n in notes))
+
+    for lf in files.values():
         if lf.field("updates") not in ("auto", "ongoing"):
             continue
         notes = []
@@ -235,6 +249,10 @@ def main():
             lf.save()
         if notes:
             report.append(f"### {lf.field('playlist')}\n" + "\n".join(f"- {n}" for n in notes))
+
+    # Ids for shows and guide movies that don't have them yet (a file change of its own).
+    if ids.refresh(today, CONFIG["slugs"], save=not args.dry_run):
+        changes.append("- Database ids: added new shows or movies")
 
     body = []
     if changes:

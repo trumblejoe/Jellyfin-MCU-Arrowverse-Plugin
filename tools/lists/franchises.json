@@ -1,0 +1,4 @@
+{
+  "_comment": "Franchises whose new films and series are looked for every week. Key = TheTVDB list slug (thetvdb.com/lists/<slug>). 'lists' = our list files; 'ignore' = TheTVDB slugs left out on purpose. Add one with the 'Find franchises' workflow.",
+  "tracked": {}
+}
