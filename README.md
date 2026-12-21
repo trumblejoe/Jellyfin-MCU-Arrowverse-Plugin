@@ -176,7 +176,7 @@ S01E13                          # one episode
 S01E02-E05                      # a range within one season
 movie: Some Movie (1993)        # a movie by title and year (Movies library, or a show's specials)
 movie: Main Title (2001) | Other Title   # alternate titles after "|"
-movie: Some Movie (1993) | tmdb:123 | imdb:tt0000456   # database ids (tools/lists/ids.py adds them)
+movie: Some Movie (1993) | tmdb:123 | imdb:tt0000456 | nitrate:mv-0a1b2c3d   # database ids
 ```
 
 - **Episode codes must match your library's numbering.** The Batman list uses TheTVDB aired
@@ -247,7 +247,7 @@ TheTVDB can miss a title or be late with one, so look over a new list once.
 Each entry is matched to your library in this order:
 
 1. **Series Aliases**, for shows you've set one for.
-2. **Database id** (TheTVDB, TMDB or IMDb), if your library item has one. This finds shows and
+2. **Database id** (TheTVDB, TMDB, IMDb or [Nitrate](https://github.com/trumblejoe/nitrate-metadata-db)), if your library item has one. This finds shows and
    films whose name in your library is translated or different, and avoids same-named ones.
 3. **Name and year**, for anything without an id. A film with the right title but a different
    database id is not used.
@@ -356,6 +356,8 @@ Each guide has two backup copies, and the plugin uses them in this order:
   ideas from the [Doomsday plugin](https://github.com/tjklint/jellyfin-doomsday) by tjklint (GPL-3.0).
 - Franchise lists, episode numbering and ids: [TheTVDB](https://thetvdb.com/) and
   [TVmaze](https://www.tvmaze.com/).
+- More ids: Nitrate Metadata DB contributors,
+  [CC BY-SA 4.0](https://github.com/trumblejoe/nitrate-metadata-db).
 - Cover font: [Oswald](https://github.com/googlefonts/OswaldFont), SIL Open Font License
   (`tools/lists/fonts/OFL.txt`).
 

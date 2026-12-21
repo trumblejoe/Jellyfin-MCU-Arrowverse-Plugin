@@ -17,7 +17,7 @@ S01E01-E10
 S02E01-E10
 S03E01-E10
 S04E01-E10
-movie: El Camino: A Breaking Bad Movie (2019) | El Camino | tmdb:559969 | imdb:tt9243946
+movie: El Camino: A Breaking Bad Movie (2019) | El Camino | tmdb:559969 | imdb:tt9243946 | nitrate:mv-38ba1pmd
 @ Better Call Saul
 S05E01-E10
 S06E01-E13

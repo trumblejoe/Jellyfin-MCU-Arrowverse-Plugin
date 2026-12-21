@@ -14,7 +14,7 @@ public class DatabaseIdTests
         {
           "shows": {
             "Show A (2005)": { "tmdb": 11, "imdb": "tt0000011", "tvdb": 111 },
-            "Show A (2023)": { "tvdb": 222 },
+            "Show A (2023)": { "tvdb": 222, "nitrate": "tv-0a1b2c3d" },
             "Marvel's Show B (2015)": { "tmdb": 33 }
           },
           "movies": {}
@@ -69,6 +69,26 @@ public class DatabaseIdTests
 
         Assert.Null(Matcher([], [], [other]).Match(Movie(new DatabaseIds(12, "tt0000034"))));
         Assert.Equal(other.Id, Matcher([], [], [other]).Match(Movie(null))); // no id to go by: the title decides
+    }
+
+    [Fact]
+    public void Nitrate_ids_match_shows_and_movies()
+    {
+        var list = BuiltInLists.Parse("playlist: X\nmovie: Some Movie (2001) | Other | nitrate:mv-0a1b2c3d");
+        Assert.Equal(new DatabaseIds(Nitrate: "mv-0a1b2c3d"), list.Entries[0].Ids);
+        Assert.Equal(["Other"], list.Entries[0].MovieAltTitles!);
+
+        var movie = With(new Movie { Name = "Ein Film", ProductionYear = 1990 });
+        movie.SetProviderId("NitrateDb", "mv-0a1b2c3d");
+        var other = With(new Movie { Name = "Some Movie", ProductionYear = 2001 });
+        other.SetProviderId("NitrateDb", "mv-99999999");
+        Assert.Equal(movie.Id, Matcher([], [], [other, movie]).Match(list.Entries[0]));
+        Assert.Null(Matcher([], [], [other]).Match(list.Entries[0]));
+
+        var show = With(new Series { Name = "Eine Serie" });
+        show.SetProviderId("NitrateDb", "tv-0a1b2c3d");
+        var episode = Ep(show);
+        Assert.Equal(episode.Id, Matcher([show], [episode], []).Match(new("Show A", 1, 1, null, 2023, SeriesYear: 2023)));
     }
 
     [Fact]

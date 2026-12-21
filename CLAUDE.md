@@ -38,7 +38,8 @@ franchises") keeps the catalogue on the data branch and can search for or add on
 An issue line "... needs a place in this order" means: add the title to that hand-ordered list where it
 belongs, then run `ids.py`; or add its slug to `ignore`.
 After adding a list or movie by hand run `python3 -I tools/lists/ids.py` (database ids; `Lists/ids.json` keys MCU
-films by hash, never titles) and `python3 tools/lists/covers.py` (needs Pillow; makes missing covers).
+films by hash, never titles; Nitrate ids, provider `NitrateDb`, come from the latest release of
+`trumblejoe/nitrate-metadata-db`) and `python3 tools/lists/covers.py` (needs Pillow; makes missing covers).
 Don't scrape TMDB: its robots.txt disallows it.
 Tests for `auto`/`ongoing` lists use "at least" counts (those lists grow on their own).
 CI: `.github/workflows/build.yml` builds and tests on push. Pushing a `v*` tag publishes a GitHub Release zip.

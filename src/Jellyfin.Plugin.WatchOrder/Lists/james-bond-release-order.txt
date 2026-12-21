@@ -5,28 +5,28 @@ playlist: James Bond Release
 description: The 25 official James Bond films in release order. Good for a first watch.
 updates: auto
 
-movie: Dr. No (1962) | tmdb:646 | imdb:tt0055928
-movie: From Russia with Love (1963) | tmdb:657 | imdb:tt0057076
-movie: Goldfinger (1964) | tmdb:658 | imdb:tt0058150
-movie: Thunderball (1965) | tmdb:660 | imdb:tt0059800
-movie: You Only Live Twice (1967) | tmdb:667 | imdb:tt0062512
-movie: On Her Majesty's Secret Service (1969) | tmdb:668 | imdb:tt0064757
-movie: Diamonds Are Forever (1971) | tmdb:681 | imdb:tt0066995
-movie: Live and Let Die (1973) | tmdb:253 | imdb:tt0070328
-movie: The Man with the Golden Gun (1974) | tmdb:682 | imdb:tt0071807
-movie: The Spy Who Loved Me (1977) | tmdb:691 | imdb:tt0076752
-movie: Moonraker (1979) | tmdb:698 | imdb:tt0079574
-movie: For Your Eyes Only (1981) | tmdb:699 | imdb:tt0082398
-movie: Octopussy (1983) | tmdb:700 | imdb:tt0086034
-movie: A View to a Kill (1985) | tmdb:707 | imdb:tt0090264
-movie: The Living Daylights (1987) | tmdb:708 | imdb:tt0093428
-movie: Licence to Kill (1989) | License to Kill | tmdb:709 | imdb:tt0097742
-movie: GoldenEye (1995) | tmdb:710 | imdb:tt0113189
-movie: Tomorrow Never Dies (1997) | tmdb:714 | imdb:tt0120347
-movie: The World Is Not Enough (1999) | tmdb:36643 | imdb:tt0143145
-movie: Die Another Day (2002) | tmdb:36669 | imdb:tt0246460
-movie: Casino Royale (2006) | tmdb:36557 | imdb:tt0381061
-movie: Quantum of Solace (2008) | tmdb:10764 | imdb:tt0830515
-movie: Skyfall (2012) | tmdb:37724 | imdb:tt1074638
-movie: Spectre (2015) | tmdb:206647 | imdb:tt2379713
-movie: No Time to Die (2021) | tmdb:370172 | imdb:tt2382320
+movie: Dr. No (1962) | tmdb:646 | imdb:tt0055928 | nitrate:mv-cekfpwfn
+movie: From Russia with Love (1963) | tmdb:657 | imdb:tt0057076 | nitrate:mv-hm32r7q3
+movie: Goldfinger (1964) | tmdb:658 | imdb:tt0058150 | nitrate:mv-vjm7bb1m
+movie: Thunderball (1965) | tmdb:660 | imdb:tt0059800 | nitrate:mv-phbmqpnj
+movie: You Only Live Twice (1967) | tmdb:667 | imdb:tt0062512 | nitrate:mv-h32dss9e
+movie: On Her Majesty's Secret Service (1969) | tmdb:668 | imdb:tt0064757 | nitrate:mv-kmy6hchm
+movie: Diamonds Are Forever (1971) | tmdb:681 | imdb:tt0066995 | nitrate:mv-4eg6r0rf
+movie: Live and Let Die (1973) | tmdb:253 | imdb:tt0070328 | nitrate:mv-z1cyjrg0
+movie: The Man with the Golden Gun (1974) | tmdb:682 | imdb:tt0071807 | nitrate:mv-tfrp4x1q
+movie: The Spy Who Loved Me (1977) | tmdb:691 | imdb:tt0076752 | nitrate:mv-tz7mx1wz
+movie: Moonraker (1979) | tmdb:698 | imdb:tt0079574 | nitrate:mv-ycagy54w
+movie: For Your Eyes Only (1981) | tmdb:699 | imdb:tt0082398 | nitrate:mv-rx525rrs
+movie: Octopussy (1983) | tmdb:700 | imdb:tt0086034 | nitrate:mv-5833440d
+movie: A View to a Kill (1985) | tmdb:707 | imdb:tt0090264 | nitrate:mv-qzr59rr6
+movie: The Living Daylights (1987) | tmdb:708 | imdb:tt0093428 | nitrate:mv-zcg2n9nn
+movie: Licence to Kill (1989) | License to Kill | tmdb:709 | imdb:tt0097742 | nitrate:mv-b09rshyg
+movie: GoldenEye (1995) | tmdb:710 | imdb:tt0113189 | nitrate:mv-2j2mwjmj
+movie: Tomorrow Never Dies (1997) | tmdb:714 | imdb:tt0120347 | nitrate:mv-xvza8jxh
+movie: The World Is Not Enough (1999) | tmdb:36643 | imdb:tt0143145 | nitrate:mv-pf53jz5s
+movie: Die Another Day (2002) | tmdb:36669 | imdb:tt0246460 | nitrate:mv-60jetr1p
+movie: Casino Royale (2006) | tmdb:36557 | imdb:tt0381061 | nitrate:mv-8bf5ek0n
+movie: Quantum of Solace (2008) | tmdb:10764 | imdb:tt0830515 | nitrate:mv-ksf46byg
+movie: Skyfall (2012) | tmdb:37724 | imdb:tt1074638 | nitrate:mv-sv58z5p4
+movie: Spectre (2015) | tmdb:206647 | imdb:tt2379713 | nitrate:mv-9ryyqvhk
+movie: No Time to Die (2021) | tmdb:370172 | imdb:tt2382320 | nitrate:mv-1yjk1svq

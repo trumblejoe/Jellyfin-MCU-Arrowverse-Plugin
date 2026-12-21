@@ -7,13 +7,13 @@ description: The canon Star Wars films and series in the order they came out (wi
 updates: auto
 upcoming: movie: Star Wars: Starfighter (2027-05-28)
 
-movie: Star Wars (1977) | Star Wars: Episode IV - A New Hope | A New Hope | tmdb:11 | imdb:tt0076759
-movie: The Empire Strikes Back (1980) | Star Wars: Episode V - The Empire Strikes Back | tmdb:1891 | imdb:tt0080684
-movie: Return of the Jedi (1983) | Star Wars: Episode VI - Return of the Jedi | tmdb:1892 | imdb:tt0086190
-movie: Star Wars: Episode I - The Phantom Menace (1999) | The Phantom Menace | tmdb:1893 | imdb:tt0120915
-movie: Star Wars: Episode II - Attack of the Clones (2002) | Attack of the Clones | tmdb:1894 | imdb:tt0121765
-movie: Star Wars: Episode III - Revenge of the Sith (2005) | Revenge of the Sith | tmdb:1895 | imdb:tt0121766
-movie: Star Wars: The Clone Wars (2008) | tmdb:12180 | imdb:tt1185834
+movie: Star Wars (1977) | Star Wars: Episode IV - A New Hope | A New Hope | tmdb:11 | imdb:tt0076759 | nitrate:mv-rq0kjqmj
+movie: The Empire Strikes Back (1980) | Star Wars: Episode V - The Empire Strikes Back | tmdb:1891 | imdb:tt0080684 | nitrate:mv-2wzraksf
+movie: Return of the Jedi (1983) | Star Wars: Episode VI - Return of the Jedi | tmdb:1892 | imdb:tt0086190 | nitrate:mv-mcq5067t
+movie: Star Wars: Episode I - The Phantom Menace (1999) | The Phantom Menace | tmdb:1893 | imdb:tt0120915 | nitrate:mv-0ja72rdn
+movie: Star Wars: Episode II - Attack of the Clones (2002) | Attack of the Clones | tmdb:1894 | imdb:tt0121765 | nitrate:mv-wxtj1m0c
+movie: Star Wars: Episode III - Revenge of the Sith (2005) | Revenge of the Sith | tmdb:1895 | imdb:tt0121766 | nitrate:mv-272cpgx9
+movie: Star Wars: The Clone Wars (2008) | tmdb:12180 | imdb:tt1185834 | nitrate:mv-h8x27bm4
 @ Star Wars: The Clone Wars
 S01E01-E22
 S02E01-E22
@@ -24,18 +24,18 @@ S06E01-E13
 @ Star Wars Rebels
 S01E01-E13
 S02E01-E09
-movie: Star Wars: The Force Awakens (2015) | Star Wars: Episode VII - The Force Awakens | tmdb:140607 | imdb:tt2488496
+movie: Star Wars: The Force Awakens (2015) | Star Wars: Episode VII - The Force Awakens | tmdb:140607 | imdb:tt2488496 | nitrate:mv-150awjq7
 @ Star Wars Rebels
 S02E10-E20
 S03E01-E10
-movie: Rogue One: A Star Wars Story (2016) | Rogue One | tmdb:330459 | imdb:tt3748528
+movie: Rogue One: A Star Wars Story (2016) | Rogue One | tmdb:330459 | imdb:tt3748528 | nitrate:mv-n7qhmwfk
 @ Star Wars Rebels
 S03E11-E21
 S04E01-E09
-movie: Star Wars: The Last Jedi (2017) | Star Wars: Episode VIII - The Last Jedi | tmdb:181808 | imdb:tt2527336
+movie: Star Wars: The Last Jedi (2017) | Star Wars: Episode VIII - The Last Jedi | tmdb:181808 | imdb:tt2527336 | nitrate:mv-yvrzsm3g
 @ Star Wars Rebels
 S04E10-E16
-movie: Solo: A Star Wars Story (2018) | Solo | tmdb:348350 | imdb:tt3778644
+movie: Solo: A Star Wars Story (2018) | Solo | tmdb:348350 | imdb:tt3778644 | nitrate:mv-a0qgn73n
 @ Star Wars Resistance
 S01E01-E20
 S02E01-E06
@@ -61,7 +61,7 @@ S01E06
 S02E11
 @ The Mandalorian
 S01E07
-movie: Star Wars: The Rise of Skywalker (2019) | Star Wars: Episode IX - The Rise of Skywalker | tmdb:181812 | imdb:tt2527338
+movie: Star Wars: The Rise of Skywalker (2019) | Star Wars: Episode IX - The Rise of Skywalker | tmdb:181812 | imdb:tt2527338 | nitrate:mv-jn1vq6pw
 @ Star Wars Resistance
 S02E12
 @ The Mandalorian
@@ -126,4 +126,4 @@ S01E01-E06
 S02E07-E12
 @ Star Wars: Maul - Shadow Lord
 S01E01-E10
-movie: The Mandalorian and Grogu (2026) | The Mandalorian & Grogu | tmdb:1228710 | imdb:tt30825738
+movie: The Mandalorian and Grogu (2026) | The Mandalorian & Grogu | tmdb:1228710 | imdb:tt30825738 | nitrate:mv-ncnf5gp0

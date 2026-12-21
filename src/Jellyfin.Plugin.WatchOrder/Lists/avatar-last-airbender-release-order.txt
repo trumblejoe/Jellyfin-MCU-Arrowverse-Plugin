@@ -14,6 +14,6 @@ S01E01-E12
 S02E01-E14
 S03E01-E13
 S04E01-E13
-movie: Avatar Aang: The Last Airbender (2026) | The Legend of Aang: The Last Airbender | tmdb:980431 | imdb:tt18259538
+movie: Avatar Aang: The Last Airbender (2026) | The Legend of Aang: The Last Airbender | tmdb:980431 | imdb:tt18259538 | nitrate:mv-rdrrncgg
 @ Avatar: Seven Havens (2026)
 S01E01-E13

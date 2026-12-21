@@ -1,6 +1,6 @@
-"""Database ids (TheTVDB, TMDB, IMDb) for the shows and guide movies, in Lists/ids.json, so the plugin
+"""Database ids (TheTVDB, TMDB, IMDb, Nitrate) for the shows and guide movies, in Lists/ids.json, so the plugin
 can match a library by id and not only by name. Movies in our own lists carry their ids on the
-'movie:' line instead ('| tmdb:123 | imdb:tt456').
+'movie:' line instead ('| tmdb:123 | imdb:tt456 | nitrate:mv-0a1b2c3d'); this adds the Nitrate ones.
 
   "shows":  "Show (premiere year)" -> ids, for every show in the lists and in the two guides.
   "movies": key -> ids, for the MCU guide's movies. The key is a hash of the title and year (see
@@ -23,6 +23,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import nitrate  # noqa: E402
 import tvdb  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -117,12 +118,42 @@ def wanted_shows():
     return shows
 
 
+def add_nitrate_to_lines(db, save):
+    """Puts Nitrate ids on the lists' movie lines (and all ids on lines without any). Returns how many."""
+    count = 0
+    for name in sorted(os.listdir(LISTS)):
+        if not name.endswith(".txt"):
+            continue
+        path = os.path.join(LISTS, name)
+        before = open(path, encoding="utf-8").read()
+        lines = before.split("\n")
+        for i, line in enumerate(lines):
+            m = re.match(r"movie:\s*(.*?)\s*\((\d{4})\)", line)
+            if not m or "nitrate:" in line:
+                continue
+            has = dict(re.findall(r"\|\s*(tmdb|imdb):(\S+)", line))
+            found = db.add("mv-", has, m[1], int(m[2]))
+            new = [f"{k}:{found[k]}" for k in ("tmdb", "imdb", "nitrate") if k in found and k not in has]
+            if new:
+                lines[i] = " | ".join([line.rstrip(), *new])
+                count += 1
+        if save and "\n".join(lines) != before:
+            open(path, "w", encoding="utf-8", newline="\n").write("\n".join(lines))
+    return count
+
+
 def refresh(today, slugs, save=True, everything=False):
     """Fills in missing ids. Returns True if anything was added. Ids are a bonus (names still match
     without them), so a site being down never fails the weekly run."""
     data = json.load(open(IDS, encoding="utf-8")) if os.path.exists(IDS) else {"shows": {}, "movies": {}}
     before = json.dumps(data, sort_keys=True)
     unresolved = []
+    lines = 0
+    db = None
+    try:
+        db = nitrate.Database()
+    except OSError as e:
+        print(f"Couldn't read the Nitrate database ({e}); trying again next week.")
     try:
         have = {}
         for key in data["shows"]:
@@ -140,8 +171,11 @@ def refresh(today, slugs, save=True, everything=False):
         with ThreadPoolExecutor(3) as pool:
             for r in filter(None, pool.map(resolve, wanted_shows().items())):
                 name, year, d = r
+                own = db.add("tv-", None, name, year) if db and not d else None
                 if d and d["ids"] and d["released"]:
                     data["shows"][f"{name} ({year or d['released'][:4]})"] = d["ids"]
+                elif own:
+                    data["shows"][f"{name} ({year})"] = own
                 else:
                     unresolved.append(name)
 
@@ -156,12 +190,20 @@ def refresh(today, slugs, save=True, everything=False):
             # The guide leaves "Marvel One-Shot: " off those shorts' titles.
             full = [("Marvel One-Shot: " if f[2] == "One Shot" else "") + f[0] for f in films]
             for f, d in zip(films, pool.map(lambda i: lookup("movies", full[i], films[i][1]), range(len(films)))):
-                if d:
-                    data["movies"][movie_key(*f[:2])] = d["ids"]
+                found_ids = d["ids"] if d else db.add("mv-", None, *f[:2]) if db else None
+                if found_ids:
+                    data["movies"][movie_key(*f[:2])] = found_ids
                     found += 1
             print(f"Database ids: {len(data['shows'])} shows; {found} of {len(films)} guide movies newly matched.")
     except OSError as e:
         print(f"Couldn't look up some database ids ({e}); trying again next week.")
+    if db:
+        # Every week, for all of them: the database keeps growing.
+        for kind, group in (("tv-", "shows"), ("mv-", "movies")):
+            data[group] = {k: db.add(kind, v) for k, v in data[group].items()}
+        lines = add_nitrate_to_lines(db, save)
+        print("Nitrate ids: " + ", ".join(f"{sum('nitrate' in i for i in data[g].values())} of {len(data[g])} {g}" for g in data)
+              + f"; {lines} list lines updated.")
     if unresolved:
         print("No ids found (matched by name only): " + ", ".join(sorted(set(unresolved))))
     data = {k: dict(sorted(v.items())) for k, v in data.items()}
@@ -170,7 +212,7 @@ def refresh(today, slugs, save=True, everything=False):
         rows = {k: ",\n".join(f"    {json.dumps(n, ensure_ascii=False)}: {json.dumps(i)}" for n, i in v.items()) for k, v in data.items()}
         open(IDS, "w", encoding="utf-8", newline="\n").write(
             "{\n" + ",\n".join(f'  "{k}": {{\n{v}\n  }}' for k, v in rows.items()) + "\n}\n")
-    return changed
+    return changed or lines > 0
 
 
 if __name__ == "__main__":

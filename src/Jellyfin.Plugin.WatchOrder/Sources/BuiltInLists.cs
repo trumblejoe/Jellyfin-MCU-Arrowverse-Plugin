@@ -25,7 +25,7 @@ namespace Jellyfin.Plugin.WatchOrder.Sources;
 /// S01E02-E05                            a range within one season (also S01E02-S01E05)
 /// movie: Some Movie (1993)              a movie, by title and year (Movies library, or a show's specials)
 /// movie: Main Title (2001) | Other Title  alternate titles after "|"
-/// movie: Some Movie (1993) | tmdb:123 | imdb:tt0000456   database ids, matched before the title
+/// movie: Some Movie (1993) | tmdb:123 | imdb:tt0000456 | nitrate:mv-0a1b2c3d   database ids, matched before the title
 /// </code>
 /// Episode codes must match the library's numbering (TheTVDB/TMDB aired order).
 /// Lists never contain episode titles or notes, to stay spoiler-free.
@@ -42,7 +42,7 @@ public static partial class BuiltInLists
     [GeneratedRegex(@"^S(\d+)E(\d+)(?:-(?:S(\d+))?E(\d+))?$", RegexOptions.IgnoreCase)]
     private static partial Regex CodeRegex();
 
-    [GeneratedRegex(@"^(?:tmdb:(\d{1,9})|imdb:(tt\d+))$", RegexOptions.IgnoreCase)]
+    [GeneratedRegex(@"^(?:tmdb:(\d{1,9})|imdb:(tt\d+)|nitrate:(mv-[0-9a-z]{8}))$", RegexOptions.IgnoreCase)]
     private static partial Regex IdRegex();
 
     [GeneratedRegex(@"^(.*?)\s*\((\d{4})\)$")]
@@ -123,6 +123,10 @@ public static partial class BuiltInLists
                     else if (id.Groups[1].Success)
                     {
                         ids = ids with { Tmdb = Int(id.Groups[1]) };
+                    }
+                    else if (id.Groups[3].Success)
+                    {
+                        ids = ids with { Nitrate = id.Groups[3].Value };
                     }
                     else
                     {

@@ -5,21 +5,21 @@ playlist: DCEU Chronological
 description: The DC Extended Universe films and Peacemaker season 1 in story order, with both versions of Justice League. Best for a rewatch.
 updates: finished
 
-movie: Wonder Woman (2017) | tmdb:297762 | imdb:tt0451279
-movie: Wonder Woman 1984 (2020) | tmdb:464052 | imdb:tt7126948
-movie: Man of Steel (2013) | tmdb:49521 | imdb:tt0770828
-movie: Batman v Superman: Dawn of Justice (2016) | tmdb:209112 | imdb:tt2975590
-movie: Suicide Squad (2016) | tmdb:297761 | imdb:tt1386697
-movie: Justice League (2017) | tmdb:141052 | imdb:tt0974015
-movie: Zack Snyder's Justice League (2021) | tmdb:791373 | imdb:tt12361974
-movie: Aquaman (2018) | tmdb:297802 | imdb:tt1477834
-movie: Shazam! (2019) | tmdb:287947 | imdb:tt0448115
-movie: Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn) (2020) | Birds of Prey | Harley Quinn: Birds of Prey | tmdb:495764 | imdb:tt7713068
-movie: The Suicide Squad (2021) | tmdb:436969 | imdb:tt6334354
+movie: Wonder Woman (2017) | tmdb:297762 | imdb:tt0451279 | nitrate:mv-tgkq1179
+movie: Wonder Woman 1984 (2020) | tmdb:464052 | imdb:tt7126948 | nitrate:mv-zkz0v136
+movie: Man of Steel (2013) | tmdb:49521 | imdb:tt0770828 | nitrate:mv-ksv9shsv
+movie: Batman v Superman: Dawn of Justice (2016) | tmdb:209112 | imdb:tt2975590 | nitrate:mv-0pq7djcr
+movie: Suicide Squad (2016) | tmdb:297761 | imdb:tt1386697 | nitrate:mv-ft1djrw6
+movie: Justice League (2017) | tmdb:141052 | imdb:tt0974015 | nitrate:mv-93vqmfep
+movie: Zack Snyder's Justice League (2021) | tmdb:791373 | imdb:tt12361974 | nitrate:mv-tbq118z8
+movie: Aquaman (2018) | tmdb:297802 | imdb:tt1477834 | nitrate:mv-sczrr8sk
+movie: Shazam! (2019) | tmdb:287947 | imdb:tt0448115 | nitrate:mv-9d70ryke
+movie: Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn) (2020) | Birds of Prey | Harley Quinn: Birds of Prey | tmdb:495764 | imdb:tt7713068 | nitrate:mv-5sc0424v
+movie: The Suicide Squad (2021) | tmdb:436969 | imdb:tt6334354 | nitrate:mv-2tezkb7r
 @ Peacemaker (2022)
 S01E01-E08
-movie: Black Adam (2022) | tmdb:436270 | imdb:tt6443346
-movie: Shazam! Fury of the Gods (2023) | tmdb:594767 | imdb:tt10151854
-movie: The Flash (2023) | tmdb:298618 | imdb:tt0439572
-movie: Blue Beetle (2023) | tmdb:565770 | imdb:tt9362930
-movie: Aquaman and The Lost Kingdom (2023) | tmdb:572802 | imdb:tt9663764
+movie: Black Adam (2022) | tmdb:436270 | imdb:tt6443346 | nitrate:mv-xpn31gm9
+movie: Shazam! Fury of the Gods (2023) | tmdb:594767 | imdb:tt10151854 | nitrate:mv-qa63nw3w
+movie: The Flash (2023) | tmdb:298618 | imdb:tt0439572 | nitrate:mv-kygqs96f
+movie: Blue Beetle (2023) | tmdb:565770 | imdb:tt9362930 | nitrate:mv-5nb62cyy
+movie: Aquaman and The Lost Kingdom (2023) | tmdb:572802 | imdb:tt9663764 | nitrate:mv-bbvpv2em

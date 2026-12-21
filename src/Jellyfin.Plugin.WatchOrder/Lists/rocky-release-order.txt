@@ -5,12 +5,12 @@ playlist: Rocky & Creed Release
 description: The Rocky films, then the Creed films, in release order (also story order). Good for a first watch.
 updates: auto
 
-movie: Rocky (1976) | tmdb:1366 | imdb:tt0075148
-movie: Rocky II (1979) | tmdb:1367 | imdb:tt0079817
-movie: Rocky III (1982) | tmdb:1371 | imdb:tt0084602
-movie: Rocky IV (1985) | tmdb:1374 | imdb:tt0089927
-movie: Rocky V (1990) | tmdb:1375 | imdb:tt0100507
-movie: Rocky Balboa (2006) | tmdb:1246 | imdb:tt0479143
-movie: Creed (2015) | tmdb:312221 | imdb:tt3076658
-movie: Creed II (2018) | tmdb:480530 | imdb:tt6343314
-movie: Creed III (2023) | tmdb:677179 | imdb:tt11145118
+movie: Rocky (1976) | tmdb:1366 | imdb:tt0075148 | nitrate:mv-8b98k8e5
+movie: Rocky II (1979) | tmdb:1367 | imdb:tt0079817 | nitrate:mv-xxmezss9
+movie: Rocky III (1982) | tmdb:1371 | imdb:tt0084602 | nitrate:mv-mc1ngnk8
+movie: Rocky IV (1985) | tmdb:1374 | imdb:tt0089927 | nitrate:mv-s51jw3tb
+movie: Rocky V (1990) | tmdb:1375 | imdb:tt0100507 | nitrate:mv-k3p5jn82
+movie: Rocky Balboa (2006) | tmdb:1246 | imdb:tt0479143 | nitrate:mv-9c82ns6e
+movie: Creed (2015) | tmdb:312221 | imdb:tt3076658 | nitrate:mv-nt5xfw0c
+movie: Creed II (2018) | tmdb:480530 | imdb:tt6343314 | nitrate:mv-13tdbvbg
+movie: Creed III (2023) | tmdb:677179 | imdb:tt11145118 | nitrate:mv-89jk3a86

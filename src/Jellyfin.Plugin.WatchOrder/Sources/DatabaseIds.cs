@@ -12,10 +12,17 @@ namespace Jellyfin.Plugin.WatchOrder.Sources;
 public sealed record DatabaseIds(
     [property: JsonPropertyName("tmdb")] int? Tmdb = null,
     [property: JsonPropertyName("imdb")] string? Imdb = null,
-    [property: JsonPropertyName("tvdb")] int? Tvdb = null)
+    [property: JsonPropertyName("tvdb")] int? Tvdb = null,
+    [property: JsonPropertyName("nitrate")] string? Nitrate = null)
 {
+    /// <summary>
+    /// The provider name of the Nitrate Metadata DB plugin (github.com/trumblejoe/nitrate-metadata-db),
+    /// whose ids look like "tv-0a1b2c3d" and "mv-0a1b2c3d".
+    /// </summary>
+    public const string NitrateProvider = "NitrateDb";
+
     [JsonIgnore]
-    public bool IsEmpty => Tmdb is null && Imdb is null && Tvdb is null;
+    public bool IsEmpty => Tmdb is null && Imdb is null && Tvdb is null && Nitrate is null;
 }
 
 /// <summary>

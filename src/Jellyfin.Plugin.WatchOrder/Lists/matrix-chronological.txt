@@ -5,10 +5,10 @@ playlist: The Matrix Chronological
 description: The Matrix films in story order, with The Animatrix right after the first film. Best for a rewatch.
 updates: ongoing
 
-movie: The Matrix (1999) | tmdb:603 | imdb:tt0133093
-movie: The Animatrix (2003) | tmdb:55931 | imdb:tt0328832
+movie: The Matrix (1999) | tmdb:603 | imdb:tt0133093 | nitrate:mv-rvbya9f4
+movie: The Animatrix (2003) | tmdb:55931 | imdb:tt0328832 | nitrate:mv-symphs1j
 @ The Animatrix (2003)
 S01E01-E09
-movie: The Matrix Reloaded (2003) | tmdb:604 | imdb:tt0234215
-movie: The Matrix Revolutions (2003) | tmdb:605 | imdb:tt0242653
-movie: The Matrix Resurrections (2021) | tmdb:624860 | imdb:tt10838180
+movie: The Matrix Reloaded (2003) | tmdb:604 | imdb:tt0234215 | nitrate:mv-8rh1xrfj
+movie: The Matrix Revolutions (2003) | tmdb:605 | imdb:tt0242653 | nitrate:mv-pmxb8w30
+movie: The Matrix Resurrections (2021) | tmdb:624860 | imdb:tt10838180 | nitrate:mv-fqqjrd7q

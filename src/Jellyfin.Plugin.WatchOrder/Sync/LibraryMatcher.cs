@@ -13,7 +13,7 @@ namespace Jellyfin.Plugin.WatchOrder.Sync;
 
 /// <summary>
 /// Maps watch-order entries to items that actually exist (not virtual/missing) in the library.
-/// Shows and movies match by database id (TMDB, IMDb or TheTVDB) where one is known, which works
+/// Shows and movies match by database id (TheTVDB, TMDB, IMDb or Nitrate) where one is known, which works
 /// whatever the library calls them, and otherwise by name: episodes on show name + season + episode
 /// number, movies on title + year. Movies are looked for in the Movies library first, then among
 /// shows' specials (a movie filed as Season 0 of a series). A Series Alias beats both.
@@ -25,8 +25,8 @@ public sealed partial class LibraryMatcher
     private readonly Dictionary<string, List<Movie>> _moviesByTitle = new();
     private readonly Dictionary<string, List<Special>> _specialsByTitle = new();
     private readonly Dictionary<string, (string Name, int? Year)> _aliases;
-    private readonly Dictionary<(MetadataProvider, string), Series> _seriesById = new();
-    private readonly Dictionary<(MetadataProvider, string), Movie> _moviesById = new();
+    private readonly Dictionary<(string, string), Series> _seriesById = new();
+    private readonly Dictionary<(string, string), Movie> _moviesById = new();
     private readonly Dictionary<string, Guid> _specialsByImdb = new(StringComparer.OrdinalIgnoreCase);
     private readonly IdStore _ids;
 
@@ -200,32 +200,37 @@ public sealed partial class LibraryMatcher
         return entry.SeriesYear is { } premiered ? FindSeriesPremiered(name, premiered) : FindSeries(name, entry.Year);
     }
 
-    private static IEnumerable<(MetadataProvider Provider, string Id)> Keys(DatabaseIds ids)
+    private static IEnumerable<(string Provider, string Id)> Keys(DatabaseIds ids)
     {
         if (ids.Tvdb is { } tvdb)
         {
-            yield return (MetadataProvider.Tvdb, tvdb.ToString(System.Globalization.CultureInfo.InvariantCulture));
+            yield return (nameof(MetadataProvider.Tvdb), tvdb.ToString(System.Globalization.CultureInfo.InvariantCulture));
         }
 
         if (ids.Tmdb is { } tmdb)
         {
-            yield return (MetadataProvider.Tmdb, tmdb.ToString(System.Globalization.CultureInfo.InvariantCulture));
+            yield return (nameof(MetadataProvider.Tmdb), tmdb.ToString(System.Globalization.CultureInfo.InvariantCulture));
         }
 
         if (ids.Imdb is { } imdb)
         {
-            yield return (MetadataProvider.Imdb, imdb.ToLowerInvariant());
+            yield return (nameof(MetadataProvider.Imdb), imdb.ToLowerInvariant());
+        }
+
+        if (ids.Nitrate is { } nitrate)
+        {
+            yield return (DatabaseIds.NitrateProvider, nitrate.ToLowerInvariant());
         }
     }
 
-    private static T? ById<T>(Dictionary<(MetadataProvider, string), T> byId, DatabaseIds? ids)
+    private static T? ById<T>(Dictionary<(string, string), T> byId, DatabaseIds? ids)
         where T : class =>
         ids is null ? null : Keys(ids).Select(k => byId.GetValueOrDefault(k)).FirstOrDefault(i => i is not null);
 
-    private static void AddIds<T>(Dictionary<(MetadataProvider, string), T> byId, T item)
+    private static void AddIds<T>(Dictionary<(string, string), T> byId, T item)
         where T : BaseItem
     {
-        foreach (var provider in new[] { MetadataProvider.Tvdb, MetadataProvider.Tmdb, MetadataProvider.Imdb })
+        foreach (var provider in new[] { nameof(MetadataProvider.Tvdb), nameof(MetadataProvider.Tmdb), nameof(MetadataProvider.Imdb), DatabaseIds.NitrateProvider })
         {
             if (item.TryGetProviderId(provider, out var id) && !string.IsNullOrWhiteSpace(id))
             {
@@ -242,7 +247,8 @@ public sealed partial class LibraryMatcher
     private static bool IsAnother(Movie movie, DatabaseIds? ids) =>
         ids is not null
         && ((ids.Tmdb is not null && movie.TryGetProviderId(MetadataProvider.Tmdb, out var tmdb) && !string.IsNullOrWhiteSpace(tmdb))
-            || (ids.Imdb is not null && movie.TryGetProviderId(MetadataProvider.Imdb, out var imdb) && !string.IsNullOrWhiteSpace(imdb)));
+            || (ids.Imdb is not null && movie.TryGetProviderId(MetadataProvider.Imdb, out var imdb) && !string.IsNullOrWhiteSpace(imdb))
+            || (ids.Nitrate is not null && movie.TryGetProviderId(DatabaseIds.NitrateProvider, out var nitrate) && !string.IsNullOrWhiteSpace(nitrate)));
 
     /// <summary>
     /// Strict lookup for a built-in list's "@ Show (2023)": only a series whose year is within

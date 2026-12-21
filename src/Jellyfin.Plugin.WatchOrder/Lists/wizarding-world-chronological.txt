@@ -6,17 +6,17 @@ playlist: Wizarding World Chronological
 description: The Wizarding World in story order: Fantastic Beasts, then Harry Potter, then HBO's Harry Potter series as it airs.
 updates: ongoing
 
-movie: Fantastic Beasts and Where to Find Them (2016) | tmdb:259316 | imdb:tt3183660
-movie: Fantastic Beasts: The Crimes of Grindelwald (2018) | tmdb:338952 | imdb:tt4123430
-movie: Fantastic Beasts: The Secrets of Dumbledore (2022) | tmdb:338953 | imdb:tt4123432
-movie: Harry Potter and the Philosopher's Stone (2001) | Harry Potter and the Sorcerer's Stone | tmdb:671 | imdb:tt0241527
-movie: Harry Potter and the Chamber of Secrets (2002) | tmdb:672 | imdb:tt0295297
-movie: Harry Potter and the Prisoner of Azkaban (2004) | tmdb:673 | imdb:tt0304141
-movie: Harry Potter and the Goblet of Fire (2005) | tmdb:674 | imdb:tt0330373
-movie: Harry Potter and the Order of the Phoenix (2007) | tmdb:675 | imdb:tt0373889
-movie: Harry Potter and the Half-Blood Prince (2009) | tmdb:767 | imdb:tt0417741
-movie: Harry Potter and the Deathly Hallows: Part 1 (2010) | tmdb:12444 | imdb:tt0926084
-movie: Harry Potter and the Deathly Hallows: Part 2 (2011) | tmdb:12445 | imdb:tt1201607
+movie: Fantastic Beasts and Where to Find Them (2016) | tmdb:259316 | imdb:tt3183660 | nitrate:mv-y62006h0
+movie: Fantastic Beasts: The Crimes of Grindelwald (2018) | tmdb:338952 | imdb:tt4123430 | nitrate:mv-2pnn0sy9
+movie: Fantastic Beasts: The Secrets of Dumbledore (2022) | tmdb:338953 | imdb:tt4123432 | nitrate:mv-q1fqwfm8
+movie: Harry Potter and the Philosopher's Stone (2001) | Harry Potter and the Sorcerer's Stone | tmdb:671 | imdb:tt0241527 | nitrate:mv-v9p28kqb
+movie: Harry Potter and the Chamber of Secrets (2002) | tmdb:672 | imdb:tt0295297 | nitrate:mv-p44xnkzs
+movie: Harry Potter and the Prisoner of Azkaban (2004) | tmdb:673 | imdb:tt0304141 | nitrate:mv-dnrpc9tn
+movie: Harry Potter and the Goblet of Fire (2005) | tmdb:674 | imdb:tt0330373 | nitrate:mv-ykwhq5df
+movie: Harry Potter and the Order of the Phoenix (2007) | tmdb:675 | imdb:tt0373889 | nitrate:mv-n843exdk
+movie: Harry Potter and the Half-Blood Prince (2009) | tmdb:767 | imdb:tt0417741 | nitrate:mv-p5wtjqpz
+movie: Harry Potter and the Deathly Hallows: Part 1 (2010) | tmdb:12444 | imdb:tt0926084 | nitrate:mv-v1t1x8bq
+movie: Harry Potter and the Deathly Hallows: Part 2 (2011) | tmdb:12445 | imdb:tt1201607 | nitrate:mv-dbhrh711
 
 # HBO series (premieres Dec 2026): pre-registered, episodes are added automatically as they air.
 @ Harry Potter (2026)

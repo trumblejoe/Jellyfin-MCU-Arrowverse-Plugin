@@ -10,7 +10,7 @@ updates: finished
 @ Batman: The Animated Series
 S01E01-E60
 S02E01-E05
-movie: Batman: Mask of the Phantasm (1993) | tmdb:14919 | imdb:tt0106364
+movie: Batman: Mask of the Phantasm (1993) | tmdb:14919 | imdb:tt0106364 | nitrate:mv-nnvcdr64
 @ Batman: The Animated Series
 S02E06-E10
 S03E01-E10
@@ -44,7 +44,7 @@ S01E06
 S02E25-E26
 @ The New Batman Adventures
 S01E07-E08
-movie: Batman & Mr. Freeze: SubZero (1998) | tmdb:15805 | imdb:tt0143127
+movie: Batman & Mr. Freeze: SubZero (1998) | tmdb:15805 | imdb:tt0143127 | nitrate:mv-7d1f7z26
 @ The New Batman Adventures
 S01E09
 @ Superman: The Animated Series
@@ -125,7 +125,7 @@ S01E06-E07
 S03E09
 @ Static Shock
 S01E08
-movie: Batman Beyond: Return of the Joker (2000) | tmdb:16234 | imdb:tt0233298
+movie: Batman Beyond: Return of the Joker (2000) | tmdb:16234 | imdb:tt0233298 | nitrate:mv-4d435j6d
 @ Static Shock
 S01E09-E10
 @ The Zeta Project

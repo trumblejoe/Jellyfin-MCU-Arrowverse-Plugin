@@ -28,12 +28,12 @@ S03E01-E24
 @ Star Trek: The Animated Series (1973)
 S01E01-E16
 S02E01-E06
-movie: Star Trek: The Motion Picture (1979) | tmdb:152 | imdb:tt0079945
-movie: Star Trek II: The Wrath of Khan (1982) | tmdb:154 | imdb:tt0084726
-movie: Star Trek III: The Search for Spock (1984) | tmdb:157 | imdb:tt0088170
-movie: Star Trek IV: The Voyage Home (1986) | tmdb:168 | imdb:tt0092007
-movie: Star Trek V: The Final Frontier (1989) | tmdb:172 | imdb:tt0098382
-movie: Star Trek VI: The Undiscovered Country (1991) | tmdb:174 | imdb:tt0102975
+movie: Star Trek: The Motion Picture (1979) | tmdb:152 | imdb:tt0079945 | nitrate:mv-49ams5cp
+movie: Star Trek II: The Wrath of Khan (1982) | tmdb:154 | imdb:tt0084726 | nitrate:mv-phzrjt27
+movie: Star Trek III: The Search for Spock (1984) | tmdb:157 | imdb:tt0088170 | nitrate:mv-scg1s9bw
+movie: Star Trek IV: The Voyage Home (1986) | tmdb:168 | imdb:tt0092007 | nitrate:mv-f805k27x
+movie: Star Trek V: The Final Frontier (1989) | tmdb:172 | imdb:tt0098382 | nitrate:mv-czwh3crt
+movie: Star Trek VI: The Undiscovered Country (1991) | tmdb:174 | imdb:tt0102975 | nitrate:mv-01g8xhr6
 movie: Star Trek: Section 31 (2025) | tmdb:1114894 | imdb:tt9603060
 @ Star Trek: The Next Generation (1987)
 S01E01-E26
@@ -190,7 +190,7 @@ S07E25-E26
 @ Star Trek: Deep Space Nine (1993)
 S02E25-E26
 S03E01-E08
-movie: Star Trek: Generations (1994) | Star Trek VII: Generations | tmdb:193 | imdb:tt0111280
+movie: Star Trek: Generations (1994) | Star Trek VII: Generations | tmdb:193 | imdb:tt0111280 | nitrate:mv-wen43dt1
 @ Star Trek: Deep Space Nine (1993)
 S03E09-E12
 @ Star Trek: Voyager (1995)
@@ -343,7 +343,7 @@ S03E09
 S05E08
 @ Star Trek: Voyager (1995)
 S03E10
-movie: Star Trek: First Contact (1996) | tmdb:199 | imdb:tt0117731
+movie: Star Trek: First Contact (1996) | tmdb:199 | imdb:tt0117731 | nitrate:mv-fdzr16yc
 @ Star Trek: Deep Space Nine (1993)
 S05E09
 @ Star Trek: Voyager (1995)
@@ -505,7 +505,7 @@ S05E06
 S07E09
 @ Star Trek: Voyager (1995)
 S05E07-E09
-movie: Star Trek: Insurrection (1998) | tmdb:200 | imdb:tt0120844
+movie: Star Trek: Insurrection (1998) | tmdb:200 | imdb:tt0120844 | nitrate:mv-hde77sc1
 @ Star Trek: Voyager (1995)
 S05E10
 @ Star Trek: Deep Space Nine (1993)
@@ -561,7 +561,7 @@ S07E25-E26
 @ Star Trek: Voyager (1995)
 S06E01-E26
 S07E01-E26
-movie: Star Trek: Nemesis (2002) | tmdb:201 | imdb:tt0253754
+movie: Star Trek: Nemesis (2002) | tmdb:201 | imdb:tt0253754 | nitrate:mv-jf0bwrgq
 @ Star Trek: Lower Decks (2020)
 S01E01-E10
 S02E01-E10
@@ -571,9 +571,9 @@ S05E01-E10
 @ Star Trek: Prodigy (2021)
 S01E01-E20
 S02E01-E20
-movie: Star Trek (2009) | tmdb:13475 | imdb:tt0796366
-movie: Star Trek: Into Darkness (2013) | tmdb:54138 | imdb:tt1408101
-movie: Star Trek Beyond (2016) | tmdb:188927 | imdb:tt2660888
+movie: Star Trek (2009) | tmdb:13475 | imdb:tt0796366 | nitrate:mv-ydktrd1b
+movie: Star Trek: Into Darkness (2013) | tmdb:54138 | imdb:tt1408101 | nitrate:mv-k8berfy8
+movie: Star Trek Beyond (2016) | tmdb:188927 | imdb:tt2660888 | nitrate:mv-kj4mjjxj
 @ Star Trek: Picard (2020)
 S01E01-E10
 S02E01-E10

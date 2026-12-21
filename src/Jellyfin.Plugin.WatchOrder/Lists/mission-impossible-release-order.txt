@@ -5,11 +5,11 @@ playlist: Mission: Impossible Release
 description: The Mission: Impossible films in release order. Good for a first watch.
 updates: auto
 
-movie: Mission: Impossible (1996) | tmdb:954 | imdb:tt0117060
-movie: Mission: Impossible II (2000) | tmdb:955 | imdb:tt0120755
-movie: Mission: Impossible III (2006) | tmdb:956 | imdb:tt0317919
-movie: Mission: Impossible – Ghost Protocol (2011) | tmdb:56292 | imdb:tt1229238
-movie: Mission: Impossible – Rogue Nation (2015) | tmdb:177677 | imdb:tt2381249
-movie: Mission: Impossible – Fallout (2018) | tmdb:353081 | imdb:tt4912910
-movie: Mission: Impossible – Dead Reckoning Part One (2023) | Mission: Impossible - Dead Reckoning | tmdb:575264 | imdb:tt9603212
-movie: Mission: Impossible - The Final Reckoning (2025) | tmdb:575265 | imdb:tt9603208
+movie: Mission: Impossible (1996) | tmdb:954 | imdb:tt0117060 | nitrate:mv-2agcjpg7
+movie: Mission: Impossible II (2000) | tmdb:955 | imdb:tt0120755 | nitrate:mv-9cmaebfk
+movie: Mission: Impossible III (2006) | tmdb:956 | imdb:tt0317919 | nitrate:mv-rmzx55mt
+movie: Mission: Impossible – Ghost Protocol (2011) | tmdb:56292 | imdb:tt1229238 | nitrate:mv-9zhnk73a
+movie: Mission: Impossible – Rogue Nation (2015) | tmdb:177677 | imdb:tt2381249 | nitrate:mv-n01fgjaw
+movie: Mission: Impossible – Fallout (2018) | tmdb:353081 | imdb:tt4912910 | nitrate:mv-qr6fqeqf
+movie: Mission: Impossible – Dead Reckoning Part One (2023) | Mission: Impossible - Dead Reckoning | tmdb:575264 | imdb:tt9603212 | nitrate:mv-bdc09e4k
+movie: Mission: Impossible - The Final Reckoning (2025) | tmdb:575265 | imdb:tt9603208 | nitrate:mv-v5pn49ts

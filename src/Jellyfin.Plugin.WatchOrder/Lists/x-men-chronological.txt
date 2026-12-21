@@ -5,17 +5,17 @@ playlist: X-Men Chronological
 description: Fox's X-Men films, with Deadpool and Logan, in story order. Best for a rewatch.
 updates: finished
 
-movie: X-Men: First Class (2011) | tmdb:49538 | imdb:tt1270798
-movie: X-Men Origins: Wolverine (2009) | tmdb:2080 | imdb:tt0458525
-movie: X-Men (2000) | tmdb:36657 | imdb:tt0120903
-movie: X2 (2003) | X2: X-Men United | X-Men 2 | tmdb:36658 | imdb:tt0290334
-movie: X-Men: The Last Stand (2006) | tmdb:36668 | imdb:tt0376994
-movie: The Wolverine (2013) | tmdb:76170 | imdb:tt1430132
-movie: X-Men: Days of Future Past (2014) | tmdb:127585 | imdb:tt1877832
-movie: X-Men: Apocalypse (2016) | tmdb:246655 | imdb:tt3385516
-movie: Dark Phoenix (2019) | X-Men: Dark Phoenix | tmdb:320288 | imdb:tt6565702
-movie: Deadpool (2016) | tmdb:293660 | imdb:tt1431045
-movie: Deadpool 2 (2018) | tmdb:383498 | imdb:tt5463162
-movie: The New Mutants (2020) | tmdb:340102 | imdb:tt4682266
-movie: Logan (2017) | tmdb:263115 | imdb:tt3315342
-movie: Deadpool & Wolverine (2024) | tmdb:533535 | imdb:tt6263850
+movie: X-Men: First Class (2011) | tmdb:49538 | imdb:tt1270798 | nitrate:mv-baehaafk
+movie: X-Men Origins: Wolverine (2009) | tmdb:2080 | imdb:tt0458525 | nitrate:mv-8rpebkfd
+movie: X-Men (2000) | tmdb:36657 | imdb:tt0120903 | nitrate:mv-m8xe0c07
+movie: X2 (2003) | X2: X-Men United | X-Men 2 | tmdb:36658 | imdb:tt0290334 | nitrate:mv-wmpeyvp2
+movie: X-Men: The Last Stand (2006) | tmdb:36668 | imdb:tt0376994 | nitrate:mv-xsveyrdw
+movie: The Wolverine (2013) | tmdb:76170 | imdb:tt1430132 | nitrate:mv-a5s71vqj
+movie: X-Men: Days of Future Past (2014) | tmdb:127585 | imdb:tt1877832 | nitrate:mv-h44266p1
+movie: X-Men: Apocalypse (2016) | tmdb:246655 | imdb:tt3385516 | nitrate:mv-4559935v
+movie: Dark Phoenix (2019) | X-Men: Dark Phoenix | tmdb:320288 | imdb:tt6565702 | nitrate:mv-w2gb07qk
+movie: Deadpool (2016) | tmdb:293660 | imdb:tt1431045 | nitrate:mv-sxx5m3z9
+movie: Deadpool 2 (2018) | tmdb:383498 | imdb:tt5463162 | nitrate:mv-srnkd51g
+movie: The New Mutants (2020) | tmdb:340102 | imdb:tt4682266 | nitrate:mv-s0xdmxcs
+movie: Logan (2017) | tmdb:263115 | imdb:tt3315342 | nitrate:mv-4bweynec
+movie: Deadpool & Wolverine (2024) | tmdb:533535 | imdb:tt6263850 | nitrate:mv-tn3cq1de

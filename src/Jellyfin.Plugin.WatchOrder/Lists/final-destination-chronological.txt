@@ -5,9 +5,9 @@ playlist: Final Destination Chronological
 description: The Final Destination films in story order. Best for a rewatch.
 updates: ongoing
 
-movie: Final Destination 5 (2011) | tmdb:55779 | imdb:tt1622979
-movie: Final Destination (2000) | tmdb:9532 | imdb:tt0195714
-movie: Final Destination 2 (2003) | tmdb:9358 | imdb:tt0309593
-movie: Final Destination 3 (2006) | tmdb:9286 | imdb:tt0414982
-movie: The Final Destination (2009) | tmdb:19912 | imdb:tt1144884
-movie: Final Destination: Bloodlines (2025) | tmdb:574475 | imdb:tt9619824
+movie: Final Destination 5 (2011) | tmdb:55779 | imdb:tt1622979 | nitrate:mv-94zhhsgj
+movie: Final Destination (2000) | tmdb:9532 | imdb:tt0195714 | nitrate:mv-babpbmpc
+movie: Final Destination 2 (2003) | tmdb:9358 | imdb:tt0309593 | nitrate:mv-tybrnwv7
+movie: Final Destination 3 (2006) | tmdb:9286 | imdb:tt0414982 | nitrate:mv-952brvnf
+movie: The Final Destination (2009) | tmdb:19912 | imdb:tt1144884 | nitrate:mv-d6hhjm75
+movie: Final Destination: Bloodlines (2025) | tmdb:574475 | imdb:tt9619824 | nitrate:mv-zrr8g4fy

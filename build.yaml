@@ -13,7 +13,7 @@ owner: "trumblejoe"
 artifacts:
 - "Jellyfin.Plugin.WatchOrder.dll"
 changelog: >
-  1.5.0.0 - Shows and movies match by database id (TheTVDB, TMDB, IMDb) first, then by name, so
+  1.5.0.0 - Shows and movies match by database id (TheTVDB, TMDB, IMDb, Nitrate) first, then by name, so
     renamed or translated ones are found. Each user's playlists leave out what that user can't see.
     Every playlist gets its own spoiler-free cover (can be turned off; your own images are kept).
     New lists: Avatar: The Last Airbender, The Conjuring, DCEU, Final Destination, Indiana Jones,

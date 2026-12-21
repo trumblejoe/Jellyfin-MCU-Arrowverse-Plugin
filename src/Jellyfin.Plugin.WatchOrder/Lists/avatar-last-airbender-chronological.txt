@@ -9,7 +9,7 @@ updates: ongoing
 S01E01-E20
 S02E01-E20
 S03E01-E21
-movie: Avatar Aang: The Last Airbender (2026) | The Legend of Aang: The Last Airbender | tmdb:980431 | imdb:tt18259538
+movie: Avatar Aang: The Last Airbender (2026) | The Legend of Aang: The Last Airbender | tmdb:980431 | imdb:tt18259538 | nitrate:mv-rdrrncgg
 @ The Legend of Korra (2012)
 S01E01-E12
 S02E01-E14

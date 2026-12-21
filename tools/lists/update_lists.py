@@ -201,7 +201,7 @@ def process(lf, today, partial, changes, notes):
         opts = [p.strip() for p in m[6].split("|") if p.strip()]
         alts = [o.split(":", 1)[1].strip() for o in opts if o.lower().startswith("alt:")]
         after = next((o.split(":", 1)[1].strip() for o in opts if o.lower().startswith("after:")), "end")
-        known_ids = [o for o in opts if re.match(r"(?:tmdb|imdb):", o, re.I)]
+        known_ids = [o for o in opts if re.match(r"(?:tmdb|imdb|nitrate):", o, re.I)]
         movie_line = f"movie: {title} ({due.year})" + "".join(f" | {a}" for a in alts + known_ids)
         del lf.lines[i]
         lf.changed = True
