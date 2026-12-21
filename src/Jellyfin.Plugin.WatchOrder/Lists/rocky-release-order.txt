@@ -1,0 +1,16 @@
+# Rocky and Creed - Release Order
+# Release dates, episode numbering and ids from TheTVDB. No episode titles or notes here, to keep the list spoiler-free.
+
+playlist: Rocky & Creed Release
+description: The Rocky films, then the Creed films, in release order (also story order). Good for a first watch.
+updates: auto
+
+movie: Rocky (1976) | tmdb:1366 | imdb:tt0075148
+movie: Rocky II (1979) | tmdb:1367 | imdb:tt0079817
+movie: Rocky III (1982) | tmdb:1371 | imdb:tt0084602
+movie: Rocky IV (1985) | tmdb:1374 | imdb:tt0089927
+movie: Rocky V (1990) | tmdb:1375 | imdb:tt0100507
+movie: Rocky Balboa (2006) | tmdb:1246 | imdb:tt0479143
+movie: Creed (2015) | tmdb:312221 | imdb:tt3076658
+movie: Creed II (2018) | tmdb:480530 | imdb:tt6343314
+movie: Creed III (2023) | tmdb:677179 | imdb:tt11145118

@@ -1,6 +1,6 @@
 name: "Watch Order Playlists"
 guid: "6f0c9a51-2b7e-4d8a-9c3f-1e5a7b2d4c60"
-version: "1.4.0.0"
+version: "1.5.0.0"
 targetAbi: "12.4.0.0"
 framework: "net10.0"
 overview: "Spoiler-free playlists synced from arrowverse.info and aaronperris.com/mcu"
@@ -13,6 +13,14 @@ owner: "trumblejoe"
 artifacts:
 - "Jellyfin.Plugin.WatchOrder.dll"
 changelog: >
+  1.5.0.0 - Shows and movies match by database id (TheTVDB, TMDB, IMDb) first, then by name, so
+    renamed or translated ones are found. Each user's playlists leave out what that user can't see.
+    Every playlist gets its own spoiler-free cover (can be turned off; your own images are kept).
+    New lists: Avatar: The Last Airbender, The Conjuring, DCEU, Final Destination, Indiana Jones,
+    John Wick, Jurassic Park, Mad Max, The Matrix, Star Trek and X-Men (release and chronological),
+    James Bond, Mission: Impossible, Rocky & Creed, The Boys, and Star Wars Machete.
+    Fixes: numbering of Legends of Tomorrow season 5 and Stargirl season 1 in the Arrowverse
+    playlist, The Book of Boba Fett's place in Star Wars Chronological, one more movie in DCAU Release.
   1.4.0.0 - Status line on the settings page (last sync, guide changes, list updates); option to
     remove playlists you turn off; choose playlists per user. New lists: Alien & Predator,
     Avatar, Transformers, Hunger Games. New MCU Hybrid playlist: the best first watch (release

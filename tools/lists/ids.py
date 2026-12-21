@@ -17,6 +17,7 @@ import os
 import re
 import sys
 import unicodedata
+import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
@@ -51,15 +52,39 @@ def slugify(title):
     return re.sub(r"[^a-z0-9]+", "-", re.sub(r"['\u2019.]", "", s)).strip("-")
 
 
+_known = {}   # (normalized title, year) -> TheTVDB slug, for movies whose slug isn't their title
+
+
+def add_known_pages():
+    for franchise in ("marvel-cinematic-universe", "x-men", "spider-man", "avengers", "iron-man"):
+        for kind, slug, title, year in tvdb.franchise(franchise):
+            if kind == "movies" and year:
+                _known[(normalize(title), year)] = slug
+
+
 def lookup(kind, title, year):
     """Ids of the TheTVDB page with this exact title and (within a year) this release year, or None."""
     bare = re.sub(r"^(?:marvel's|marvel\u2019s|dc's|dc\u2019s)\s+", "", title, flags=re.I)
-    for slug in dict.fromkeys([slugify(title), slugify(bare), f"{slugify(title)}-{year}", f"{slugify(bare)}-{year}"]):
+    slugs = [] if year is None else dict.fromkeys([slugify(title), slugify(bare), f"{slugify(title)}-{year}", f"{slugify(bare)}-{year}"])
+    known = [_known[(normalize(title), y)] for y in (year or 0, (year or 0) - 1, (year or 0) + 1)
+             if kind == "movies" and (normalize(title), y) in _known]
+    for slug in [*known, *slugs]:
         d = tvdb.details(kind, slug)
         if d and d["released"] and d["title"] and abs(int(d["released"][:4]) - year) <= 1 \
                 and normalize(d["title"]) == normalize(title) and d["ids"]:
             return d
-    return None
+    return lookup_show(title, year) if kind == "series" else None
+
+
+def lookup_show(title, year):
+    """A show found by name on TVmaze, which knows its TheTVDB id. Without a year, only if the name
+    belongs to a single show."""
+    hits = [h["show"] for h in fetch_json("https://api.tvmaze.com/search/shows?q=" + urllib.parse.quote(title))]
+    hits = [h for h in hits if normalize(h["name"]) == normalize(title) and h["externals"].get("thetvdb")
+            and (year is None or abs(int((h["premiered"] or "0")[:4]) - year) <= 2)]
+    exact = [h for h in hits if h["name"].lower() == title.lower()]   # "What If...?" is not "What If"
+    hits = exact or hits
+    return tvdb.details("series", hits[0]["externals"]["thetvdb"]) if len(hits) == 1 else None
 
 
 def fetch_json(url):
@@ -109,26 +134,30 @@ def refresh(today, slugs, save=True, everything=False):
             if any(strict is None or abs(y - strict) <= 1 for y in have.get(norm, [])):
                 return None
             slug = by_name.get((norm, strict))
-            d = tvdb.details("series", slug) if slug else lookup("series", name, year) if year else None
-            return (name, year, d)
+            d = tvdb.details("series", slug) if slug else lookup("series", name, year)
+            return (name, strict, d)
 
         with ThreadPoolExecutor(3) as pool:
             for r in filter(None, pool.map(resolve, wanted_shows().items())):
                 name, year, d = r
                 if d and d["ids"] and d["released"]:
-                    data["shows"][f"{name} ({d['released'][:4]})"] = d["ids"]
+                    data["shows"][f"{name} ({year or d['released'][:4]})"] = d["ids"]
                 else:
                     unresolved.append(name)
 
             since = "" if everything else (today - timedelta(days=LOOKBACK_DAYS)).isoformat()
-            films = [(e["title"], int(e["release_date"][:4])) for e in fetch_json(MCU)
+            films = [(e["title"], int(e["release_date"][:4]), e.get("type")) for e in fetch_json(MCU)
                      if not e.get("show") and e.get("title") and since <= (e.get("release_date") or "") <= today.isoformat()
                      and (e.get("release_date") or "")[:4].isdigit()]
-            films = [f for f in films if movie_key(*f) not in data["movies"]]
+            films = [f for f in films if movie_key(*f[:2]) not in data["movies"]]
+            if films:
+                add_known_pages()
             found = 0
-            for f, d in zip(films, pool.map(lambda f: lookup("movies", *f), films)):
+            # The guide leaves "Marvel One-Shot: " off those shorts' titles.
+            full = [("Marvel One-Shot: " if f[2] == "One Shot" else "") + f[0] for f in films]
+            for f, d in zip(films, pool.map(lambda i: lookup("movies", full[i], films[i][1]), range(len(films)))):
                 if d:
-                    data["movies"][movie_key(*f)] = d["ids"]
+                    data["movies"][movie_key(*f[:2])] = d["ids"]
                     found += 1
             print(f"Database ids: {len(data['shows'])} shows; {found} of {len(films)} guide movies newly matched.")
     except OSError as e:

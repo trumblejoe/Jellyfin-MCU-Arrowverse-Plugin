@@ -7,7 +7,8 @@ and aaronperris.com/mcu (`mcu.json`). See README.md for layout.
 - Never print, log, commit, or quote episode titles, movie titles from the MCU feed, or
   synopses, including in chat output while debugging. Inspect source data by structure
   (field names, counts, show names, SxxEyy codes) only.
-- Episodes are matched by show + season + episode number. Don't add title-based matching.
+- Episodes are matched by show + season + episode number. Don't add title-based matching. (Shows and
+  movies match by database id first, then name + year.)
 - Unreleased MCU items (future `release_date`) must stay excluded.
 - Built-in lists (`src/.../Lists/*.txt`) hold show names, SxxEyy codes and movie title+year
   only: never episode titles or the curator's notes. To build one from a titled list, map
@@ -31,6 +32,14 @@ Only things with no rule (plain `upcoming:` reminders such as brand-new series) 
 issue. When asked to handle that issue: if a new series now has a TVDB page, pre-register it (add just its
 `@ Show (year)` line where it belongs + its slug in tools/lists/shows.json; episodes then flow in on their
 own); add new movies as `upcoming: movie:` lines with placement; remove or re-date the reminder; run tests, commit. The user won't edit lists by hand.
+Franchises: `tools/lists/franchises.json` maps TheTVDB franchise slugs to our lists (`ignore` = left out on
+purpose); `update_lists.py` checks them weekly for new titles. `.github/workflows/franchises.yml` ("Find
+franchises") keeps the catalogue on the data branch and can search for or add one (`tools/lists/franchises.py`).
+An issue line "... needs a place in this order" means: add the title to that hand-ordered list where it
+belongs, then run `ids.py`; or add its slug to `ignore`.
+After adding a list or movie by hand run `python3 -I tools/lists/ids.py` (database ids; `Lists/ids.json` keys MCU
+films by hash, never titles) and `python3 tools/lists/covers.py` (needs Pillow; makes missing covers).
+Don't scrape TMDB: its robots.txt disallows it.
 Tests for `auto`/`ongoing` lists use "at least" counts (those lists grow on their own).
 CI: `.github/workflows/build.yml` builds and tests on push. Pushing a `v*` tag publishes a GitHub Release zip.
 

@@ -19,14 +19,14 @@ S00E23-E32
 S03E01-E20
 S00E33-E39
 
-movie: Battlestar Galactica: Razor (2007) | Razor | Battlestar Galactica Razor
+movie: Battlestar Galactica: Razor (2007) | Razor | Battlestar Galactica Razor | tmdb:69315 | imdb:tt0991178
 @ Battlestar Galactica (2003)
 S00E04-E05
 S04E01-E10
 S00E10-E19
 S04E11-E20
 
-movie: Battlestar Galactica: The Plan (2009) | The Plan | Battlestar Galactica The Plan
+movie: Battlestar Galactica: The Plan (2009) | The Plan | Battlestar Galactica The Plan | tmdb:105077 | imdb:tt1286130
 
 @ Caprica
 S01E01-E18

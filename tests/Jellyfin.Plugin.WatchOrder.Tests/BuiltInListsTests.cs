@@ -82,18 +82,42 @@ public class BuiltInListsTests
     [Fact]
     public void Ships_every_requested_list()
     {
-        Assert.Equal(
-            [
-                "Alien & Predator Chronological", "Alien & Predator Release", "Avatar Release",
-                "Batman TAS Fan Order", "Battlestar Galactica Release", "Breaking Bad Release", "DCAU Release", "DCU Release",
-                "Doctor Who Release", "Fast & Furious Chronological", "Fast & Furious Release", "Harry Potter Release",
-                "Hunger Games Chronological", "Hunger Games Release",
-                "Middle-earth Chronological", "Middle-earth Release", "One Chicago Release", "Saved by the Bell Chronological",
-                "Star Wars Chronological", "Star Wars Release", "Stargate Optimized", "The Wire Release",
-                "Transformers Chronological", "Transformers Release",
-                "Wizarding World Chronological", "Wizarding World Release"
-            ],
-            BuiltInLists.All.Select(l => l.PlaylistName).Order(StringComparer.Ordinal));
+        // "At least": the Find franchises workflow can add more.
+        string[] requested =
+        [
+            "Alien & Predator Chronological", "Alien & Predator Release", "Avatar Release",
+            "Avatar: The Last Airbender Chronological", "Avatar: The Last Airbender Release",
+            "Batman TAS Fan Order", "Battlestar Galactica Release", "Breaking Bad Release", "DCAU Release",
+            "DCEU Chronological", "DCEU Release", "DCU Release", "Doctor Who Release",
+            "Fast & Furious Chronological", "Fast & Furious Release", "Final Destination Chronological", "Final Destination Release",
+            "Harry Potter Release", "Hunger Games Chronological", "Hunger Games Release",
+            "Indiana Jones Chronological", "Indiana Jones Release", "James Bond Release", "John Wick Chronological", "John Wick Release",
+            "Jurassic Park Chronological", "Jurassic Park Release", "Mad Max Chronological", "Mad Max Release",
+            "Middle-earth Chronological", "Middle-earth Release", "Mission: Impossible Release", "One Chicago Release",
+            "Rocky & Creed Release", "Saved by the Bell Chronological", "Star Trek Chronological", "Star Trek Release",
+            "Star Wars Chronological", "Star Wars Machete", "Star Wars Release", "Stargate Optimized", "The Boys Release",
+            "The Conjuring Chronological", "The Conjuring Release", "The Matrix Chronological", "The Matrix Release", "The Wire Release",
+            "Transformers Chronological", "Transformers Release", "Wizarding World Chronological", "Wizarding World Release",
+            "X-Men Chronological", "X-Men Release"
+        ];
+        Assert.Subset(BuiltInLists.All.Select(l => l.PlaylistName).ToHashSet(), requested.ToHashSet());
+    }
+
+    [Fact]
+    public void Every_playlist_has_a_cover()
+    {
+        Assert.All(ManagedPlaylists.Names.Where(n => !n.Contains(" - ")), n => Assert.True(PlaylistCovers.IsShipped(n), n));
+        Assert.Equal("fast-furious-release", PlaylistCovers.Slug("Fast & Furious Release"));
+        Assert.Equal("avatar-the-last-airbender-release", PlaylistCovers.Slug("Avatar: The Last Airbender Release"));
+    }
+
+    [Fact]
+    public void Book_of_boba_fett_plays_between_mandalorian_seasons_2_and_3()
+    {
+        var order = List("Star Wars Chronological").Entries
+            .Where(e => e.SeriesName is "The Mandalorian" or "The Book of Boba Fett").Select(e => (e.SeriesName, e.Season)).Distinct();
+
+        Assert.Equal([("The Mandalorian", 1), ("The Mandalorian", 2), ("The Book of Boba Fett", 1), ("The Mandalorian", 3)], order);
     }
 
     [Fact]
@@ -181,12 +205,14 @@ public class BuiltInListsTests
     [Fact]
     public void Release_versions_cover_everything_in_chronological_versions()
     {
-        foreach (var franchise in new[] { "Middle-earth", "Wizarding World", "Fast & Furious", "Alien & Predator", "Transformers", "Hunger Games" })
+        foreach (var franchise in new[] { "Middle-earth", "Wizarding World", "Fast & Furious", "Alien & Predator", "Transformers", "Hunger Games",
+                     "Jurassic Park", "John Wick", "Indiana Jones", "The Matrix", "X-Men", "DCEU", "The Conjuring", "Final Destination", "Mad Max", "Star Trek", "Avatar: The Last Airbender" })
         {
             var release = List(franchise + " Release").Entries.Select(e => e.IsEpisode ? $"{e.SeriesName}|{e.Season}|{e.Episode}" : e.MovieTitle!).Order();
             var chrono = List(franchise + " Chronological").Entries.Select(e => e.IsEpisode ? $"{e.SeriesName}|{e.Season}|{e.Episode}" : e.MovieTitle!).Order();
             // The release list is auto-updated and can run ahead until new items are placed in chronological.
             Assert.Subset(release.ToHashSet(), chrono.ToHashSet());
+            Assert.True(chrono.Count() >= release.Count() * 0.8, franchise);
         }
     }
 
@@ -206,7 +232,7 @@ public class BuiltInListsTests
     }
 
     [Fact]
-    public void Dcau_has_every_episode_of_every_series_plus_four_movies()
+    public void Dcau_has_every_episode_of_every_series_plus_five_movies()
     {
         var dcau = List("DCAU Release");
         Assert.Equal(85, Count(dcau, "Batman: The Animated Series"));
@@ -216,7 +242,7 @@ public class BuiltInListsTests
         Assert.Equal(52, Count(dcau, "Static Shock"));
         Assert.Equal(26, Count(dcau, "The Zeta Project"));
         Assert.Equal(91, Count(dcau, "Justice League")); // includes Unlimited (TVDB seasons 3-5)
-        Assert.Equal(4, dcau.Entries.Count(e => !e.IsEpisode));
+        Assert.Equal(5, dcau.Entries.Count(e => !e.IsEpisode));
     }
 
     [Fact]

@@ -25,6 +25,7 @@ namespace Jellyfin.Plugin.WatchOrder.Sources;
 /// S01E02-E05                            a range within one season (also S01E02-S01E05)
 /// movie: Some Movie (1993)              a movie, by title and year (Movies library, or a show's specials)
 /// movie: Main Title (2001) | Other Title  alternate titles after "|"
+/// movie: Some Movie (1993) | tmdb:123 | imdb:tt0000456   database ids, matched before the title
 /// </code>
 /// Episode codes must match the library's numbering (TheTVDB/TMDB aired order).
 /// Lists never contain episode titles or notes, to stay spoiler-free.
@@ -40,6 +41,9 @@ public static partial class BuiltInLists
 
     [GeneratedRegex(@"^S(\d+)E(\d+)(?:-(?:S(\d+))?E(\d+))?$", RegexOptions.IgnoreCase)]
     private static partial Regex CodeRegex();
+
+    [GeneratedRegex(@"^(?:tmdb:(\d{1,9})|imdb:(tt\d+))$", RegexOptions.IgnoreCase)]
+    private static partial Regex IdRegex();
 
     [GeneratedRegex(@"^(.*?)\s*\((\d{4})\)$")]
     private static partial Regex NameYearRegex();
@@ -108,7 +112,26 @@ public static partial class BuiltInLists
                 }
 
                 var (title, year) = SplitYear(parts[0]);
-                entries.Add(new WatchOrderEntry(null, null, null, title, year, parts.Length > 1 ? parts[1..] : null));
+                var ids = new DatabaseIds();
+                var alternates = new List<string>();
+                foreach (var part in parts[1..])
+                {
+                    if (IdRegex().Match(part) is not { Success: true } id)
+                    {
+                        alternates.Add(part);
+                    }
+                    else if (id.Groups[1].Success)
+                    {
+                        ids = ids with { Tmdb = Int(id.Groups[1]) };
+                    }
+                    else
+                    {
+                        ids = ids with { Imdb = id.Groups[2].Value };
+                    }
+                }
+
+                entries.Add(new WatchOrderEntry(
+                    null, null, null, title, year, alternates.Count > 0 ? alternates : null, Ids: ids.IsEmpty ? null : ids));
             }
             else if (CodeRegex().Match(line) is { Success: true } m)
             {

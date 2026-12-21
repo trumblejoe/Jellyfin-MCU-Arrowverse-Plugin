@@ -5,6 +5,7 @@ using MediaBrowser.Controller.Entities;
 using MediaBrowser.Controller.Library;
 using MediaBrowser.Controller.Playlists;
 using MediaBrowser.Model.Entities;
+using MediaBrowser.Model.IO;
 using MediaBrowser.Model.Playlists;
 using MediaBrowser.Model.Tasks;
 using Microsoft.Extensions.Logging;
@@ -28,6 +29,7 @@ public class SyncPlaylistsTask : IScheduledTask
     private readonly IUserManager _userManager;
     private readonly IUserDataManager _userDataManager;
     private readonly IHttpClientFactory _httpClientFactory;
+    private readonly IFileSystem _fileSystem;
     private readonly ILogger<SyncPlaylistsTask> _logger;
 
     public SyncPlaylistsTask(
@@ -36,6 +38,7 @@ public class SyncPlaylistsTask : IScheduledTask
         IUserManager userManager,
         IUserDataManager userDataManager,
         IHttpClientFactory httpClientFactory,
+        IFileSystem fileSystem,
         ILogger<SyncPlaylistsTask> logger)
     {
         _libraryManager = libraryManager;
@@ -43,6 +46,7 @@ public class SyncPlaylistsTask : IScheduledTask
         _userManager = userManager;
         _userDataManager = userDataManager;
         _httpClientFactory = httpClientFactory;
+        _fileSystem = fileSystem;
         _logger = logger;
     }
 
@@ -75,42 +79,50 @@ public class SyncPlaylistsTask : IScheduledTask
         var lists = await GetListsAsync(config, store, cancellationToken).ConfigureAwait(false);
         progress.Report(30);
 
-        var matcher = new LibraryMatcher(_libraryManager, config.SeriesAliases);
+        var ids = IdStore.Load(BuiltInLists.DownloadFolder);
         var footer = config.RemoveWatched ? " Starts at your next unwatched item." : string.Empty;
-        var matched = lists
-            .Select(l => (l.PlaylistName, Description: l.Description is null ? null : l.Description + footer, Ids: MatchAndLog(l, matcher)))
-            .ToList();
-        progress.Report(50);
+        var covers = plugin is null ? null : new PlaylistCovers(_libraryManager, _fileSystem, plugin.DataFolderPath);
+        HashSet<string>? missingSeries = null;
 
-        var steps = Math.Max(1, users.Count * matched.Count);
+        var steps = Math.Max(1, users.Count * lists.Count);
         var done = 0;
         foreach (var userId in users)
         {
             await RenameLegacyPlaylistsAsync(config, userId).ConfigureAwait(false);
             var mine = ManagedPlaylists.NamesFor(config, userId);
-            foreach (var (name, description, ids) in matched)
+
+            // Each user's own view of the library: an item they can't see (parental controls, no
+            // access to that library) could never be watched, and would hold up their playlist.
+            var matcher = new LibraryMatcher(_libraryManager, config.SeriesAliases, ids, _userManager.GetUserById(userId));
+            foreach (var list in lists)
             {
                 cancellationToken.ThrowIfCancellationRequested();
-                if (mine.Contains(name))
+                if (mine.Contains(list.PlaylistName))
                 {
-                    var desired = config.RemoveWatched ? FromNextUnwatched(ids, userId) : ids;
-                    await SyncOneAsync(name, description, desired, userId, cancellationToken).ConfigureAwait(false);
+                    var found = MatchAndLog(list, matcher, userId);
+                    var desired = config.RemoveWatched ? FromNextUnwatched(found, userId) : found;
+                    var description = list.Description is null ? null : list.Description + footer;
+                    await SyncOneAsync(list.PlaylistName, description, desired, userId, config.UseCovers ? covers : null, cancellationToken).ConfigureAwait(false);
                 }
 
-                progress.Report(50 + (50.0 * ++done / steps));
+                progress.Report(30 + (70.0 * ++done / steps));
             }
+
+            // Only shows no user has are missing from the library; others are just hidden from someone.
+            missingSeries ??= new HashSet<string>(matcher.MissingSeries, StringComparer.OrdinalIgnoreCase);
+            missingSeries.IntersectWith(matcher.MissingSeries);
         }
 
         if (config.DeleteTurnedOff)
         {
-            DeleteTurnedOffPlaylists(config, users);
+            DeleteTurnedOffPlaylists(config, users, covers);
         }
 
-        if (matcher.MissingSeries.Count > 0)
+        if (missingSeries is { Count: > 0 })
         {
             _logger.LogInformation(
                 "Watch Order: these shows from the guides aren't in your library (add a Series Alias if one is there under a different name): {Shows}",
-                string.Join(", ", matcher.MissingSeries.Order()));
+                string.Join(", ", missingSeries.Order()));
         }
     }
 
@@ -126,7 +138,7 @@ public class SyncPlaylistsTask : IScheduledTask
             LogOutcome("arrowverse.info", result.Outcome, result.SavedUtc, result.FreshCount, result.Error);
             if (result.Items is not null)
             {
-                lists.Add(new WatchOrderList(ArrowverseSource.PlaylistName, result.Items) { Description = ArrowverseSource.Description });
+                lists.Add(ArrowverseSource.Build(result.Items));
             }
         }
 
@@ -169,7 +181,7 @@ public class SyncPlaylistsTask : IScheduledTask
     /// user's opt-outs. Decided from the settings alone (not from what downloaded this run), and
     /// only playlists the plugin manages, owned by that user, are touched.
     /// </summary>
-    private void DeleteTurnedOffPlaylists(PluginConfiguration config, IReadOnlyList<Guid> users)
+    private void DeleteTurnedOffPlaylists(PluginConfiguration config, IReadOnlyList<Guid> users, PlaylistCovers? covers)
     {
         foreach (var user in _userManager.GetUsers())
         {
@@ -177,6 +189,7 @@ public class SyncPlaylistsTask : IScheduledTask
             foreach (var playlist in ManagedPlaylists.OwnedBy(_playlistManager, user.Id).Where(p => !keep.Contains(p.Name)).ToList())
             {
                 _libraryManager.DeleteItem(playlist, new DeleteOptions { DeleteFileLocation = true }, true);
+                covers?.Forget(playlist.Id);
                 _logger.LogInformation("Watch Order: deleted turned-off playlist {Playlist} for user {UserId}.", playlist.Name, user.Id);
             }
         }
@@ -265,7 +278,7 @@ public class SyncPlaylistsTask : IScheduledTask
         }
     }
 
-    private List<Guid> MatchAndLog(WatchOrderList list, LibraryMatcher matcher)
+    private List<Guid> MatchAndLog(WatchOrderList list, LibraryMatcher matcher, Guid userId)
     {
         var ids = new List<Guid>();
         var seen = new HashSet<Guid>();
@@ -291,8 +304,9 @@ public class SyncPlaylistsTask : IScheduledTask
         }
 
         _logger.LogInformation(
-            "Watch Order: {Playlist}: {Found} of {Total} in library ({MissingEp} episodes, {MissingMovies} movies/specials not found).",
+            "Watch Order: {Playlist} for user {UserId}: {Found} of {Total} in library ({MissingEp} episodes, {MissingMovies} movies/specials not found).",
             list.PlaylistName,
+            userId,
             ids.Count,
             list.Entries.Count,
             missingEpisodes,
@@ -300,7 +314,7 @@ public class SyncPlaylistsTask : IScheduledTask
         return ids;
     }
 
-    private async Task SyncOneAsync(string playlistName, string? description, List<Guid> desired, Guid userId, CancellationToken ct)
+    private async Task SyncOneAsync(string playlistName, string? description, List<Guid> desired, Guid userId, PlaylistCovers? covers, CancellationToken ct)
     {
         var existing = ManagedPlaylists.Find(_playlistManager, userId, playlistName);
         if (existing is null)
@@ -313,15 +327,20 @@ public class SyncPlaylistsTask : IScheduledTask
             await _playlistManager.CreatePlaylist(new PlaylistCreationRequest
             {
                 Name = playlistName,
-                ItemIdList = desired,
+
+                // With a cover on the way, start empty: Jellyfin would begin a collage of the items.
+                ItemIdList = covers is null ? desired : [],
                 MediaType = MediaType.Video,
                 UserId = userId,
                 Public = false
             }).ConfigureAwait(false);
             _logger.LogInformation("Watch Order: created {Playlist} for user {UserId}.", playlistName, userId);
+            existing = ManagedPlaylists.Find(_playlistManager, userId, playlistName);
         }
-        else
+
+        if (existing is not null)
         {
+            await SetCoverAsync(covers, existing, playlistName, ct).ConfigureAwait(false);
             var current = existing.LinkedChildren.Select(c => c.ItemId ?? Guid.Empty).ToList();
             var orderChanged = !current.SequenceEqual(desired);
 
@@ -342,6 +361,22 @@ public class SyncPlaylistsTask : IScheduledTask
         if (description is not null && ManagedPlaylists.Find(_playlistManager, userId, playlistName) is { } playlist)
         {
             await SetDescriptionAsync(playlist, description, ct).ConfigureAwait(false);
+        }
+    }
+
+    private async Task SetCoverAsync(PlaylistCovers? covers, Playlist playlist, string playlistName, CancellationToken ct)
+    {
+        try
+        {
+            if (covers?.IsDue(playlist, playlistName) == true)
+            {
+                await covers.ApplyAsync(playlist, playlistName, ct).ConfigureAwait(false);
+            }
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+        {
+            // Only a picture: never hold up the playlist for it.
+            _logger.LogWarning("Watch Order: couldn't set the cover of {Playlist} ({Error}).", playlistName, ex.Message);
         }
     }
 

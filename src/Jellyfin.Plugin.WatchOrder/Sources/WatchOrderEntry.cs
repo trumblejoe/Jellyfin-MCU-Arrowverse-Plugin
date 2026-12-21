@@ -9,6 +9,7 @@ namespace Jellyfin.Plugin.WatchOrder.Sources;
 /// <param name="Episode">Episode number for episodes.</param>
 /// <param name="MovieTitle">Movie title, only set for non-episode entries.</param>
 /// <param name="Year">Release/air year, used to tell apart same-named shows or movies.</param>
+/// <param name="Ids">The movie's database ids, if its list gives them (a show's come from <see cref="IdStore"/>).</param>
 /// <param name="MovieAltTitles">Other titles the movie is known by (e.g. regional titles).</param>
 public sealed record WatchOrderEntry(
     string? SeriesName,
@@ -19,7 +20,9 @@ public sealed record WatchOrderEntry(
     [property: System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
     IReadOnlyList<string>? MovieAltTitles = null,
     [property: System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
-    int? SeriesYear = null)
+    int? SeriesYear = null,
+    [property: System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
+    DatabaseIds? Ids = null)
 {
     // SeriesYear: the show's premiere year, from a built-in list's "@ Show (2023)" line. Unlike
     // Year (a hint), it's strict: only a series that premiered that year matches, so e.g.

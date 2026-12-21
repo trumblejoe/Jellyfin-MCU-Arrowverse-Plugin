@@ -5,17 +5,17 @@ playlist: Wizarding World Release
 description: The Harry Potter and Fantastic Beasts films, then HBO's Harry Potter series as it airs, in the order they came out. Best for a first watch.
 updates: auto
 
-movie: Harry Potter and the Philosopher's Stone (2001) | Harry Potter and the Sorcerer's Stone
-movie: Harry Potter and the Chamber of Secrets (2002)
-movie: Harry Potter and the Prisoner of Azkaban (2004)
-movie: Harry Potter and the Goblet of Fire (2005)
-movie: Harry Potter and the Order of the Phoenix (2007)
-movie: Harry Potter and the Half-Blood Prince (2009)
-movie: Harry Potter and the Deathly Hallows: Part 1 (2010)
-movie: Harry Potter and the Deathly Hallows: Part 2 (2011)
-movie: Fantastic Beasts and Where to Find Them (2016)
-movie: Fantastic Beasts: The Crimes of Grindelwald (2018)
-movie: Fantastic Beasts: The Secrets of Dumbledore (2022)
+movie: Harry Potter and the Philosopher's Stone (2001) | Harry Potter and the Sorcerer's Stone | tmdb:671 | imdb:tt0241527
+movie: Harry Potter and the Chamber of Secrets (2002) | tmdb:672 | imdb:tt0295297
+movie: Harry Potter and the Prisoner of Azkaban (2004) | tmdb:673 | imdb:tt0304141
+movie: Harry Potter and the Goblet of Fire (2005) | tmdb:674 | imdb:tt0330373
+movie: Harry Potter and the Order of the Phoenix (2007) | tmdb:675 | imdb:tt0373889
+movie: Harry Potter and the Half-Blood Prince (2009) | tmdb:767 | imdb:tt0417741
+movie: Harry Potter and the Deathly Hallows: Part 1 (2010) | tmdb:12444 | imdb:tt0926084
+movie: Harry Potter and the Deathly Hallows: Part 2 (2011) | tmdb:12445 | imdb:tt1201607
+movie: Fantastic Beasts and Where to Find Them (2016) | tmdb:259316 | imdb:tt3183660
+movie: Fantastic Beasts: The Crimes of Grindelwald (2018) | tmdb:338952 | imdb:tt4123430
+movie: Fantastic Beasts: The Secrets of Dumbledore (2022) | tmdb:338953 | imdb:tt4123432
 
 # HBO series (premieres Dec 2026): pre-registered, episodes are added automatically as they air.
 @ Harry Potter (2026)

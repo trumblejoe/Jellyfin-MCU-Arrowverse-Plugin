@@ -1,0 +1,17 @@
+# The Conjuring Universe - Release Order
+# Release dates, episode numbering and ids from TheTVDB. No episode titles or notes here, to keep the list spoiler-free.
+
+playlist: The Conjuring Release
+description: The Conjuring Universe films in release order. Good for a first watch.
+updates: auto
+
+movie: The Conjuring (2013) | tmdb:138843 | imdb:tt1457767
+movie: Annabelle (2014) | tmdb:250546 | imdb:tt3322940
+movie: The Conjuring 2 (2016) | tmdb:259693 | imdb:tt3065204
+movie: Annabelle: Creation (2017) | tmdb:396422 | imdb:tt5140878
+movie: The Nun (2018) | tmdb:439079 | imdb:tt5814060
+movie: The Curse of La Llorona (2019) | tmdb:480414 | imdb:tt4913966
+movie: Annabelle Comes Home (2019) | tmdb:521029 | imdb:tt8350360
+movie: The Conjuring: The Devil Made Me Do It (2021) | tmdb:423108 | imdb:tt7069210
+movie: The Nun II (2023) | The Nun 2 | tmdb:968051 | imdb:tt10160976
+movie: The Conjuring: Last Rites (2025) | tmdb:1038392 | imdb:tt22898462

@@ -1,0 +1,19 @@
+# Avatar: The Last Airbender - Chronological Order
+# Release dates, episode numbering and ids from TheTVDB. The live-action remakes retell the same story and are left out, story order cross-checked with github.com/tjklint/jellyfin-doomsday (GPL-3.0). No episode titles or notes here, to keep the list spoiler-free.
+
+playlist: Avatar: The Last Airbender Chronological
+description: The animated Avatar series and film in story order (the live-action remakes are left out). Best for a rewatch.
+updates: ongoing
+
+@ Avatar: The Last Airbender (2005)
+S01E01-E20
+S02E01-E20
+S03E01-E21
+movie: Avatar Aang: The Last Airbender (2026) | The Legend of Aang: The Last Airbender | tmdb:980431 | imdb:tt18259538
+@ The Legend of Korra (2012)
+S01E01-E12
+S02E01-E14
+S03E01-E13
+S04E01-E13
+@ Avatar: Seven Havens (2026)
+S01E01-E13

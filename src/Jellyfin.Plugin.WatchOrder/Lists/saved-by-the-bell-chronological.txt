@@ -74,7 +74,7 @@ S03E18
 S03E19
 S03E24
 S03E25
-movie: Saved by the Bell: Hawaiian Style (1992)
+movie: Saved by the Bell: Hawaiian Style (1992) | tmdb:37022 | imdb:tt0105321
 @ Saved by the Bell
 S04E01
 S04E05

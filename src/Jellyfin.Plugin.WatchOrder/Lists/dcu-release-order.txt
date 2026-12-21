@@ -9,7 +9,7 @@ upcoming: movie: Man of Tomorrow (2027-07-09)
 
 @ Peacemaker
 S01E01-E08
-movie: Blue Beetle (2023)
+movie: Blue Beetle (2023) | tmdb:565770 | imdb:tt9362930
 @ Creature Commandos
 S01E01-E07
 movie: Superman (2025)
@@ -18,4 +18,4 @@ S02E01-E08
 movie: Supergirl (2026) | Supergirl: Woman of Tomorrow
 @ Lanterns
 S01E01-E08
-movie: Clayface (2026)
+movie: Clayface (2026) | tmdb:1400940 | imdb:tt34890576

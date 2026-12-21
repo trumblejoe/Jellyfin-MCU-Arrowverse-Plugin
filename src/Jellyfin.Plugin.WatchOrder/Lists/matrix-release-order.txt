@@ -1,0 +1,14 @@
+# The Matrix - Release Order
+# Release dates, episode numbering and ids from TheTVDB. The Animatrix is listed both as a movie and as a series, so either library layout works. No episode titles or notes here, to keep the list spoiler-free.
+
+playlist: The Matrix Release
+description: The Matrix films and The Animatrix in release order. Good for a first watch.
+updates: auto
+
+movie: The Matrix (1999) | tmdb:603 | imdb:tt0133093
+movie: The Matrix Reloaded (2003) | tmdb:604 | imdb:tt0234215
+movie: The Animatrix (2003) | tmdb:55931 | imdb:tt0328832
+@ The Animatrix (2003)
+S01E01-E09
+movie: The Matrix Revolutions (2003) | tmdb:605 | imdb:tt0242653
+movie: The Matrix Resurrections (2021) | tmdb:624860 | imdb:tt10838180

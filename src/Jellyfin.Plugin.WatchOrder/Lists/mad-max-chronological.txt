@@ -1,0 +1,12 @@
+# Mad Max - Chronological Order
+# Release dates, episode numbering and ids from TheTVDB, story order cross-checked with github.com/tjklint/jellyfin-doomsday (GPL-3.0). No episode titles or notes here, to keep the list spoiler-free.
+
+playlist: Mad Max Chronological
+description: The Mad Max films in story order, with Furiosa before Fury Road. Best for a rewatch.
+updates: ongoing
+
+movie: Mad Max (1979) | tmdb:9659 | imdb:tt0079501
+movie: The Road Warrior (1981) | Mad Max 2 | Mad Max 2: The Road Warrior | tmdb:8810 | imdb:tt0082694
+movie: Mad Max Beyond Thunderdome (1985) | tmdb:9355 | imdb:tt0089530
+movie: Furiosa: A Mad Max Saga (2024) | Furiosa | tmdb:786892 | imdb:tt12037194
+movie: Mad Max: Fury Road (2015) | tmdb:76341 | imdb:tt1392190

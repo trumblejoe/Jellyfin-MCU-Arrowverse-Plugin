@@ -16,6 +16,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 from datetime import date, datetime, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -95,7 +96,8 @@ def new_titles(list_file, today, changes, notes):
                 continue
             for key in info["lists"]:
                 lf = list_file(key)
-                d = None
+                if lf.field("updates") == "finished":
+                    continue
                 have = contents(lf.lines)
                 if kind == "series" and has(have, kind, title, 0, slug, shows["slugs"]):
                     continue
@@ -141,21 +143,25 @@ def compress(codes):
 
 
 def release_lines(titles, today):
-    """[(kind, slug, title)] -> (list lines in release order, {show line name: slug}, slugs left out)."""
+    """[(kind, slug, title, year or None)] -> (list lines in release order, {show line name: slug}, slugs left out)."""
     items, shows, left_out, later = [], {}, [], []
-    for order, (kind, slug, title) in enumerate(titles):
+    for order, (kind, slug, title, listed) in enumerate(titles):
         d = tvdb.details(kind, slug)
         if d is None or not is_story(kind, title, d):
             left_out.append(slug)
             continue
         if not d["released"]:
             continue  # announced, no date: the weekly check picks it up
-        name, year = plain(title), d["released"][:4]
+        # The franchise list has a film's original year; the US release can be a year later.
+        name, year = plain(title), listed or d["released"][:4]
+        released = d["released"]
+        if kind == "movies" and not released.startswith(str(year)):   # e.g. only a re-release has a US date
+            released = next((x for x in d["dates"] if x.startswith(str(year))), released)
         if kind == "movies":
             if d["released"] > today.isoformat():
                 later.append(f"upcoming: movie: {name} ({d['released']}){id_text(d['ids'])}")
             else:
-                items.append((d["released"], order, 0, 0, f"movie: {name} ({year}){id_text(d['ids'])}"))
+                items.append((released, order, 0, 0, f"movie: {name} ({year}){id_text(d['ids'])}"))
             continue
         show = f"{name} ({year})"
         shows[show] = slug
@@ -178,7 +184,12 @@ def release_lines(titles, today):
 
 
 def add(slug, name, today):
-    titles = tvdb.franchise(slug)
+    try:
+        titles = tvdb.franchise(slug)
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            raise
+        titles = []
     if not titles:
         raise SystemExit(f"TheTVDB has no franchise list '{slug}' (or it's empty). Use 'find' to look it up.")
     tracked, shows = load(TRACKED), load(SHOWS)
@@ -191,7 +202,7 @@ def add(slug, name, today):
     path = os.path.join(LISTS, key + ".txt")
     if os.path.exists(path):
         raise SystemExit(f"{key}.txt already exists.")
-    lines, new_shows, left_out = release_lines([(k, s, t) for k, s, t, _ in titles], today)
+    lines, new_shows, left_out = release_lines(titles, today)
     if not lines:
         raise SystemExit(f"Nothing in '{slug}' has been released yet.")
     movies = sum(l.startswith("movie:") for l in lines)
@@ -209,6 +220,11 @@ def add(slug, name, today):
     return key, name, parts
 
 
+def with_guides(config):
+    """Every franchise the plugin covers: tracked ones, and those that come from an online guide."""
+    return {**config["tracked"], **{slug: {"lists": names} for slug, names in config["guides"].items()}}
+
+
 def catalogue():
     out, page = [], 1
     while found := tvdb.catalogue_page(page):
@@ -220,7 +236,7 @@ def catalogue():
 def refresh_catalogue(path, today):
     """Writes franchises.json; returns the franchises that weren't in the previous copy."""
     old = {f["slug"]: f for f in load(path)["franchises"]} if os.path.exists(path) else {}
-    tracked = load(TRACKED)["tracked"]
+    tracked = with_guides(load(TRACKED))
     fresh = catalogue()
     if len(fresh) < 0.8 * len(old):
         raise SystemExit(f"TheTVDB listed only {len(fresh)} franchises, was {len(old)}; kept the old catalogue.")
@@ -253,7 +269,7 @@ def main():
     today = date.fromisoformat(args.today)
 
     if args.command == "find":
-        tracked = load(TRACKED)["tracked"]
+        tracked = with_guides(load(TRACKED))
         everything = load(args.catalogue)["franchises"] if args.catalogue else catalogue()
         hits = [f for f in everything if all(tvdb.norm(w) in tvdb.norm(f["name"] + f["slug"]) for w in args.text.split())]
         for f in hits:

@@ -110,4 +110,32 @@ public sealed class ListDownloaderTests : IDisposable
         Assert.NotNull(result.Error);
         Assert.Equal(BuiltInLists.Embedded.Count, BuiltInLists.Load(_dir).Count);
     }
+
+    [Fact]
+    public async Task Newer_ids_and_a_new_lists_cover_download_too()
+    {
+        var shows = string.Join(",", Enumerable.Range(1, 500).Select(i => $"\"Show {i}x (2001)\": {{ \"tvdb\": {i} }}"));
+        var files = new Dictionary<string, string>
+        {
+            ["index.json"] = "[\"test-list\"]",
+            ["test-list.txt"] = List("Test List", 10),
+            ["ids.json"] = $"{{ \"shows\": {{ {shows} }}, \"movies\": {{}} }}",
+            ["covers/test-list.jpg"] = "not a picture"
+        };
+
+        await Refresh(files);
+
+        Assert.Equal(7, IdStore.Load(_dir).Show("Show 7x", null, null)?.Tvdb);
+        Assert.False(File.Exists(ListDownloader.CoverPath(_dir, "Test List"))); // only a real JPEG is kept
+    }
+
+    [Theory]
+    [InlineData("not json")]
+    [InlineData("{ \"shows\": {}, \"movies\": {} }")]
+    public async Task Broken_ids_never_replace_good_ones(string ids)
+    {
+        await Refresh(new() { ["index.json"] = "[]", ["ids.json"] = ids });
+
+        Assert.Equal(IdStore.Load(null).Count, IdStore.Load(_dir).Count);
+    }
 }

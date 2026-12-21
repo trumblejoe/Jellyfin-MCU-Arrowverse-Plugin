@@ -1,0 +1,98 @@
+name: Find franchises
+
+# Keeps a catalogue of every franchise on TheTVDB (about 1,000) as franchises.json on the 'data'
+# branch, marking the ones the plugin has lists for. Look at a run's summary page for the result.
+#  - Weekly: refreshes the catalogue; the summary shows new franchises and the most popular ones
+#    without a list.
+#  - By hand (Actions -> Find franchises -> Run workflow):
+#      search: words to look for, e.g. "planet apes". The summary shows matches and their slugs.
+#      add:    a slug from a search. Builds a release-order list from TheTVDB, makes its cover, tests,
+#              commits to main, and publishes it. The franchise is then checked weekly for new titles.
+# TheTVDB's lists can miss a title, so look over a new list once.
+on:
+  schedule:
+    - cron: '41 8 * * 3'   # Wednesdays, 08:41 UTC
+  workflow_dispatch:
+    inputs:
+      search:
+        description: 'Search for a franchise (e.g. planet apes)'
+        required: false
+      add:
+        description: 'Add this franchise: its slug from a search (e.g. planet-of-the-apes)'
+        required: false
+      name:
+        description: 'Playlist name for the added franchise (optional; " Release" is appended)'
+        required: false
+
+permissions:
+  contents: write   # commit an added list to main; the catalogue to the data branch
+  actions: write    # start "Update lists", which publishes an added list
+
+concurrency:
+  group: data-branch   # shared with update-lists.yml and update-data.yml: one writer at a time
+  cancel-in-progress: false
+
+env:
+  SEARCH: ${{ inputs.search }}
+  ADD: ${{ inputs.add }}
+  NAME: ${{ inputs.name }}
+
+jobs:
+  franchises:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Search
+        if: env.SEARCH != ''
+        run: |
+          set -o pipefail
+          python3 -I tools/lists/franchises.py find "$SEARCH" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Build the list
+        if: env.ADD != ''
+        run: |
+          set -o pipefail
+          python3 -I tools/lists/franchises.py add "$ADD" --name "$NAME" | tee -a "$GITHUB_STEP_SUMMARY"
+          python3 -I tools/lists/ids.py
+          python3 -m pip install --quiet --break-system-packages pillow
+          python3 tools/lists/covers.py
+
+      - uses: actions/setup-dotnet@v6
+        if: env.ADD != ''
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Test
+        if: env.ADD != ''
+        run: dotnet test -c Release
+
+      - name: Commit and publish the list
+        if: env.ADD != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add src/Jellyfin.Plugin.WatchOrder/Lists src/Jellyfin.Plugin.WatchOrder/Covers tools/lists/shows.json tools/lists/franchises.json
+          git commit -q -m "Add a list for the franchise $ADD"
+          git push -q origin HEAD:main
+          gh workflow run update-lists.yml --ref main
+
+      - name: Refresh the catalogue
+        if: env.SEARCH == ''
+        run: |
+          set -o pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git fetch -q --depth=1 origin data
+          git worktree add -B data data-branch FETCH_HEAD
+          python3 -I tools/lists/franchises.py catalogue data-branch/franchises.json | tee -a "$GITHUB_STEP_SUMMARY"
+          cd data-branch
+          git add franchises.json
+          if git diff --cached --quiet; then
+            echo "The catalogue is already current."
+          else
+            git commit -q -m "Update the franchise catalogue"
+            git push -q origin HEAD:data
+          fi

@@ -1,0 +1,13 @@
+# Final Destination - Chronological Order
+# Release dates, episode numbering and ids from TheTVDB, story order cross-checked with github.com/tjklint/jellyfin-doomsday (GPL-3.0). No episode titles or notes here, to keep the list spoiler-free.
+
+playlist: Final Destination Chronological
+description: The Final Destination films in story order. Best for a rewatch.
+updates: ongoing
+
+movie: Final Destination 5 (2011) | tmdb:55779 | imdb:tt1622979
+movie: Final Destination (2000) | tmdb:9532 | imdb:tt0195714
+movie: Final Destination 2 (2003) | tmdb:9358 | imdb:tt0309593
+movie: Final Destination 3 (2006) | tmdb:9286 | imdb:tt0414982
+movie: The Final Destination (2009) | tmdb:19912 | imdb:tt1144884
+movie: Final Destination: Bloodlines (2025) | tmdb:574475 | imdb:tt9619824

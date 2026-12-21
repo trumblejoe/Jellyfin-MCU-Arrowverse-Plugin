@@ -1,0 +1,16 @@
+# Indiana Jones - Chronological Order
+# Release dates, episode numbering and ids from TheTVDB, story order cross-checked with github.com/tjklint/jellyfin-doomsday (GPL-3.0). No episode titles or notes here, to keep the list spoiler-free.
+
+playlist: Indiana Jones Chronological
+description: The Young Indiana Jones Chronicles, then the films in story order. Best for a rewatch.
+updates: finished
+
+@ The Young Indiana Jones Chronicles (1992)
+S01E01-E07
+S02E01-E21
+S03E01-E08
+movie: Indiana Jones and the Temple of Doom (1984) | tmdb:87 | imdb:tt0087469
+movie: Raiders of the Lost Ark (1981) | Indiana Jones and the Raiders of the Lost Ark | tmdb:85 | imdb:tt0082971
+movie: Indiana Jones and the Last Crusade (1989) | tmdb:89 | imdb:tt0097576
+movie: Indiana Jones and the Kingdom of the Crystal Skull (2008) | tmdb:217 | imdb:tt0367882
+movie: Indiana Jones and the Dial of Destiny (2023) | tmdb:335977 | imdb:tt1462764

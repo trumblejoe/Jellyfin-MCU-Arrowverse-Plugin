@@ -1,4 +1,226 @@
 {
-  "_comment": "Franchises whose new films and series are looked for every week. Key = TheTVDB list slug (thetvdb.com/lists/<slug>). 'lists' = our list files; 'ignore' = TheTVDB slugs left out on purpose. Add one with the 'Find franchises' workflow.",
-  "tracked": {}
+  "_comment": "Franchises whose new films and series are looked for every week. Key = TheTVDB list slug (thetvdb.com/lists/<slug>). 'lists' = our list files; 'ignore' = TheTVDB slugs left out on purpose. Add one with the 'Find franchises' workflow. Lists marked 'updates: finished' are never changed. 'guides' = franchises covered by an online guide instead.",
+  "tracked": {
+    "alien-franchise": {
+      "lists": [
+        "alien-predator-release-order",
+        "alien-predator-chronological"
+      ],
+      "ignore": [
+        "alien-covenant-prologue-phobos",
+        "the-crossing-2017"
+      ]
+    },
+    "alien-vs-predator": {
+      "lists": [
+        "alien-predator-release-order",
+        "alien-predator-chronological"
+      ],
+      "ignore": []
+    },
+    "avatar": {
+      "lists": [
+        "avatar-release-order"
+      ],
+      "ignore": []
+    },
+    "breaking-bad": {
+      "lists": [
+        "breaking-bad-release-order"
+      ],
+      "ignore": []
+    },
+    "dc-extended-universe": {
+      "lists": [
+        "dceu-release-order",
+        "dceu-chronological"
+      ],
+      "ignore": []
+    },
+    "fast-and-furious": {
+      "lists": [
+        "fast-and-furious-release-order",
+        "fast-and-furious-chronological"
+      ],
+      "ignore": [
+        "los-bandoleros",
+        "turbo-charged-prelude-to-2-fast-2-furious"
+      ]
+    },
+    "final-destination": {
+      "lists": [
+        "final-destination-release-order",
+        "final-destination-chronological"
+      ],
+      "ignore": []
+    },
+    "harry-potter": {
+      "lists": [
+        "wizarding-world-release-order",
+        "wizarding-world-chronological"
+      ],
+      "ignore": []
+    },
+    "hunger-games": {
+      "lists": [
+        "hunger-games-release-order",
+        "hunger-games-chronological"
+      ],
+      "ignore": []
+    },
+    "indiana-jones": {
+      "lists": [
+        "indiana-jones-release-order",
+        "indiana-jones-chronological"
+      ],
+      "ignore": []
+    },
+    "james-bond": {
+      "lists": [
+        "james-bond-release-order"
+      ],
+      "ignore": []
+    },
+    "john-wick": {
+      "lists": [
+        "john-wick-release-order",
+        "john-wick-chronological"
+      ],
+      "ignore": []
+    },
+    "jurassic-park": {
+      "lists": [
+        "jurassic-park-release-order",
+        "jurassic-park-chronological"
+      ],
+      "ignore": [
+        "battle-at-big-rock"
+      ]
+    },
+    "mad-max": {
+      "lists": [
+        "mad-max-release-order",
+        "mad-max-chronological"
+      ],
+      "ignore": []
+    },
+    "matrix": {
+      "lists": [
+        "matrix-release-order",
+        "matrix-chronological"
+      ],
+      "ignore": []
+    },
+    "mission-impossible": {
+      "lists": [
+        "mission-impossible-release-order"
+      ],
+      "ignore": []
+    },
+    "predator": {
+      "lists": [
+        "alien-predator-release-order",
+        "alien-predator-chronological"
+      ],
+      "ignore": []
+    },
+    "rocky": {
+      "lists": [
+        "rocky-release-order"
+      ],
+      "ignore": []
+    },
+    "star-trek": {
+      "lists": [
+        "star-trek-release-order",
+        "star-trek-chronological"
+      ],
+      "ignore": []
+    },
+    "star-trek-kelvin": {
+      "lists": [
+        "star-trek-release-order",
+        "star-trek-chronological"
+      ],
+      "ignore": []
+    },
+    "star-wars": {
+      "lists": [
+        "star-wars-release-order",
+        "star-wars-chronological"
+      ],
+      "ignore": [
+        "droids",
+        "ewoks",
+        "ewoks-the-battle-for-endor",
+        "galaxy-of-creatures",
+        "star-wars-blips",
+        "star-wars-clone-wars",
+        "star-wars-droid-diaries",
+        "star-wars-forces-of-destiny",
+        "star-wars-galactic-pals",
+        "star-wars-galaxy-of-adventures",
+        "star-wars-icons-of-the-force",
+        "star-wars-roll-out",
+        "star-wars-visions",
+        "star-wars-visions-presents-the-ninth-jedi",
+        "star-wars-young-jedi-adventures",
+        "the-ewok-adventure",
+        "the-mandalorian-and-grogu",
+        "the-star-wars-holiday-special",
+        "zen-grogu-and-dust-bunnies"
+      ]
+    },
+    "the-boys": {
+      "lists": [
+        "the-boys-release-order"
+      ],
+      "ignore": []
+    },
+    "the-conjuring": {
+      "lists": [
+        "conjuring-release-order",
+        "conjuring-chronological"
+      ],
+      "ignore": []
+    },
+    "the-lord-of-the-rings": {
+      "lists": [
+        "middle-earth-release-order",
+        "middle-earth-chronological"
+      ],
+      "ignore": []
+    },
+    "transformers-film": {
+      "lists": [
+        "transformers-release-order",
+        "transformers-chronological"
+      ],
+      "ignore": [
+        "transformers-beginnings"
+      ]
+    },
+    "transformers-reboot": {
+      "lists": [
+        "transformers-release-order",
+        "transformers-chronological"
+      ],
+      "ignore": []
+    },
+    "x-men": {
+      "lists": [
+        "x-men-release-order",
+        "x-men-chronological"
+      ],
+      "ignore": []
+    }
+  },
+  "guides": {
+    "marvel-cinematic-universe": [
+      "MCU playlists"
+    ],
+    "arrowverse": [
+      "Arrowverse playlist"
+    ]
+  }
 }

@@ -112,10 +112,10 @@ def _field(h, name):
 
 
 def details(kind, slug):
-    """A movie's or series' English title, release date (ISO; US first, else worldwide, else the
+    """(slug, or a series' numeric id) A movie's or series' English title, release date (ISO; US first, else worldwide, else the
     earliest), runtime, genres and database ids. None if there's no such page."""
     try:
-        h = _get(f"https://thetvdb.com/{kind}/{slug}")
+        h = _get(f"https://thetvdb.com/dereferrer/{kind}/{slug}" if isinstance(slug, int) else f"https://thetvdb.com/{kind}/{slug}")
     except urllib.error.HTTPError as e:
         if e.code == 404:
             return None
@@ -138,6 +138,7 @@ def details(kind, slug):
     return {
         "title": html.unescape((english or name).group(1)).strip() if (english or name) else None,
         "released": released,
+        "dates": sorted(dates.values()),
         "runtime": int(runtime.group(1)) if runtime else None,
         "genres": [html.unescape(g) for g in re.findall(r'href="/genres/[^"]*">([^<]+)', h)],
         "ids": {k: v for k, v in (("tmdb", tmdb and int(tmdb.group(1))), ("imdb", imdb and imdb.group(1)),

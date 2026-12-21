@@ -6,21 +6,21 @@ playlist: Alien & Predator Release
 description: The Alien and Predator films, the AVP crossovers and Alien: Earth in the order they came out. Best for a first watch.
 updates: auto
 
-movie: Alien (1979)
-movie: Aliens (1986)
-movie: Predator (1987)
-movie: Predator 2 (1990)
-movie: Alien³ (1992) | Alien 3
-movie: Alien Resurrection (1997) | Alien: Resurrection
-movie: AVP: Alien vs. Predator (2004) | Alien vs. Predator | AVP
-movie: Aliens vs Predator: Requiem (2007) | AVPR: Aliens vs Predator - Requiem | Aliens vs. Predator: Requiem
-movie: Predators (2010)
-movie: Prometheus (2012)
-movie: Alien: Covenant (2017)
-movie: The Predator (2018)
-movie: Prey (2022)
-movie: Alien: Romulus (2024)
-movie: Predator: Killer of Killers (2025)
+movie: Alien (1979) | tmdb:348 | imdb:tt0078748
+movie: Aliens (1986) | tmdb:679 | imdb:tt0090605
+movie: Predator (1987) | tmdb:106 | imdb:tt0093773
+movie: Predator 2 (1990) | tmdb:169 | imdb:tt0100403
+movie: Alien³ (1992) | Alien 3 | tmdb:8077 | imdb:tt0103644
+movie: Alien Resurrection (1997) | Alien: Resurrection | tmdb:8078 | imdb:tt0118583
+movie: AVP: Alien vs. Predator (2004) | Alien vs. Predator | AVP | tmdb:395 | imdb:tt0370263
+movie: Aliens vs Predator: Requiem (2007) | AVPR: Aliens vs Predator - Requiem | Aliens vs. Predator: Requiem | tmdb:440 | imdb:tt0758730
+movie: Predators (2010) | tmdb:34851 | imdb:tt1424381
+movie: Prometheus (2012) | tmdb:70981 | imdb:tt1446714
+movie: Alien: Covenant (2017) | tmdb:126889 | imdb:tt2316204
+movie: The Predator (2018) | tmdb:346910 | imdb:tt3829266
+movie: Prey (2022) | tmdb:766507 | imdb:tt11866324
+movie: Alien: Romulus (2024) | tmdb:945961 | imdb:tt18412256
+movie: Predator: Killer of Killers (2025) | tmdb:1376434 | imdb:tt36463894
 @ Alien: Earth
 S01E01-E08
-movie: Predator: Badlands (2025)
+movie: Predator: Badlands (2025) | tmdb:1242898 | imdb:tt31227572
