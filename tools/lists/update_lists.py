@@ -35,12 +35,15 @@ from datetime import date, datetime, timedelta
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import franchises  # noqa: E402
 import ids  # noqa: E402
+import nitrate  # noqa: E402
 import tvdb  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 LISTS = os.path.join(ROOT, "src", "Jellyfin.Plugin.WatchOrder", "Lists")
 CONFIG = json.load(open(os.path.join(os.path.dirname(__file__), "shows.json"), encoding="utf-8"))
 CODE = re.compile(r"^S(\d+)E(\d+)(?:-(?:S(\d+))?E(\d+))?$", re.I)
+# "S01E01-E15 | tvdb: S01E01-E13", "movie: ... | tvdb: Some Show (2001) S00E02": the same episodes as TheTVDB numbers them.
+TVDB_PART = re.compile(r"\|\s*tvdb:\s*(?:(\S.*?)\s+)?(S\d+E\d+[^|\s]*)\s*$", re.I)
 UPCOMING = re.compile(r"^upcoming:\s*(movie:\s*)?(.+?)\s*\((\d{4})(?:-(\d{2})-(\d{2}))?\)\s*((?:\|.*)?)$", re.I)
 SPECIALS_LOOKBACK_DAYS = 120
 
@@ -74,7 +77,8 @@ class ListFile:
         return next((l.split(":", 1)[1].strip() for l in self.lines if l.startswith(key + ":")), None)
 
     def scan(self):
-        """shows (in order), codes per show, and where each show's next episodes go: after its
+        """shows (in order), codes per show (as TheTVDB numbers them, since that's what new episodes
+        are compared with), and where each show's next episodes go: after its
         last code line, or right after its '@' line if it has no episodes yet (a show
         pre-registered before it premieres)."""
         shows, have, last = [], {}, {}
@@ -87,7 +91,11 @@ class ListFile:
                     shows.append(show)
                     have[show] = set()
                     last[show] = i
-            elif (m := CODE.match(s)) and show:
+            elif (m := CODE.match(s.split("|")[0].strip())) and show:
+                if other := TVDB_PART.search(s):
+                    if other[1] and other[1] != show:
+                        continue  # numbered under another show there
+                    m = CODE.match(other[2])
                 season, first = int(m[1]), int(m[2])
                 for e in range(first, (int(m[4]) if m[4] else first) + 1):
                     have[show].add((season, e))
@@ -249,6 +257,10 @@ def main():
             lf.save()
         if notes:
             report.append(f"### {lf.field('playlist')}\n" + "\n".join(f"- {n}" for n in notes))
+
+    notes = nitrate.check(LISTS, today, CONFIG.get("partial", {}))
+    if notes:
+        report.append("### Numbering that no longer matches the Nitrate database\n" + "\n".join(f"- {n}" for n in notes))
 
     # Ids for shows and guide movies that don't have them yet (a file change of its own).
     if ids.refresh(today, CONFIG["slugs"], save=not args.dry_run):

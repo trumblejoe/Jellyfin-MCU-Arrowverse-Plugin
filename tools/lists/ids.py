@@ -115,6 +115,8 @@ def wanted_shows():
                         shows[(normalize(m[1]), int(m[2]))] = (m[1], int(m[2]))
                     else:
                         want(m[1], None)
+                elif m := re.search(r"\| tvdb: (\S.*?) \((\d{4})\) S\d+E", line):
+                    shows[(normalize(m[1]), int(m[2]))] = (m[1], int(m[2]))
     return shows
 
 

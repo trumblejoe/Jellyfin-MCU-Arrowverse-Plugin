@@ -65,7 +65,7 @@ def contents(lines):
         if line.startswith("@"):
             shows |= {tvdb.norm(line[1:]), tvdb.norm(plain(line[1:].strip()))}
         elif m := MOVIE.match(line.strip()):
-            titles = [m[1]] + [re.sub(r"^\s*alt:", "", a) for a in m[3].split("|")[1:]]
+            titles = [m[1]] + [re.sub(r"^\s*alt:", "", a) for a in m[3].split("|")[1:] if not a.strip().startswith("tvdb:")]
             movies.append(({tvdb.norm(t) for t in titles}, int(m[2])))
     return movies, shows
 

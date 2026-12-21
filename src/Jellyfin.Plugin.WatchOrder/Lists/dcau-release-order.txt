@@ -1,7 +1,7 @@
 # DC Animated Universe - Release Order
 # Every DCAU series and movie in the order it first aired or released; shows that
 # aired at the same time are interleaved by air date. Justice League Unlimited is
-# Justice League seasons 3-5 on TheTVDB. Episode codes use TheTVDB aired order. No titles or notes here, to keep the list spoiler-free.
+# Justice League seasons 3-5 on TheTVDB. Episode codes follow the Nitrate database; TheTVDB's follow "tvdb:" where they differ. No titles or notes here, to keep the list spoiler-free.
 
 playlist: DCAU Release
 description: Every DC Animated Universe series and movie in the order it aired, with shows that ran at the same time interleaved so crossovers line up.
@@ -215,7 +215,8 @@ S02E09-E23
 S04E01-E13
 @ Justice League
 S02E24-E26
-S03E01-E13
-S04E01-E13
-S05E01-E13
+@ Justice League Unlimited (2004)
+S01E01-E13 | tvdb: Justice League (2001) S03E01-E13
+S02E01-E13 | tvdb: Justice League (2001) S04E01-E13
+S03E01-E13 | tvdb: Justice League (2001) S05E01-E13
 movie: Justice League vs. the Fatal Five (2019) | tmdb:537059 | imdb:tt8752474

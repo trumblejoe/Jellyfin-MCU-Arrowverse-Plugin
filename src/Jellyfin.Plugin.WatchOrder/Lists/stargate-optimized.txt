@@ -1,6 +1,6 @@
 # Stargate Optimized Order
-# GateWorld's optimized watch order (gateworld.net, Sept 2024). Episode codes use
-# TheTVDB aired order. No titles or notes here, to keep the list spoiler-free.
+# GateWorld's optimized watch order (gateworld.net, Sept 2024). Episode codes
+# follow the Nitrate database; TheTVDB's follow "tvdb:" where they differ. No titles or notes here, to keep the list spoiler-free.
 
 playlist: Stargate Optimized
 description: GateWorld's Optimized Stargate order: the films, SG-1, Atlantis and Universe, with the shows that ran at the same time interleaved for the crossovers.
@@ -219,8 +219,8 @@ S05E02-E20
 # Part 4
 @ Stargate Universe
 S01E01-E17
-S00E02-E31
-S00E33-E36
+S00E01-E30 | tvdb: S00E02-E31
+S00E31-E34 | tvdb: S00E33-E36
 S01E18-E20
 S02E01-E20
 

@@ -99,7 +99,7 @@ public class SyncPlaylistsTask : IScheduledTask
                 cancellationToken.ThrowIfCancellationRequested();
                 if (mine.Contains(list.PlaylistName))
                 {
-                    var found = MatchAndLog(list, matcher, userId);
+                    var found = MatchAndLog(matcher.Resolve(list), matcher, userId);
                     var desired = config.RemoveWatched ? FromNextUnwatched(found, userId) : found;
                     var description = list.Description is null ? null : list.Description + footer;
                     await SyncOneAsync(list.PlaylistName, description, desired, userId, config.UseCovers ? covers : null, cancellationToken).ConfigureAwait(false);

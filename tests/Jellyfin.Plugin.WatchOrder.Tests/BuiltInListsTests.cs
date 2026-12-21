@@ -58,8 +58,8 @@ public class BuiltInListsTests
         var tnba = list.Entries.Where(e => e.SeriesName == "The New Batman Adventures").ToList();
 
         Assert.Equal(111, list.Entries.Count);
-        Assert.Equal(87, btas.Count);                                     // 85 episodes + 2 specials
-        Assert.Equal(2, btas.Count(e => e.Season == 0));
+        Assert.Equal(85, btas.Count);
+        Assert.Equal(2, list.Entries.Count(e => !e.IsEpisode)); // its two films, specials on TheTVDB
         Assert.Equal(new[] { 60, 10, 10, 5 }, new[] { 1, 2, 3, 4 }.Select(s => btas.Count(e => e.Season == s)));
         Assert.Equal(new[] { 13, 11 }, new[] { 1, 2 }.Select(s => tnba.Count(e => e.Season == s)));
         Assert.All(list.Entries.Skip(87), e => Assert.Equal("The New Batman Adventures", e.SeriesName)); // TNBA comes last
@@ -194,7 +194,7 @@ public class BuiltInListsTests
         Assert.True(List("Doctor Who Release").Entries.Count(e => e.SeriesYear == 2023) >= 21); // 16 episodes + 5 specials
         Assert.True(List("One Chicago Release").Entries.Count >= 810);
         Assert.Equal(4, Count(List("One Chicago Release"), "Law & Order: Special Victims Unit"));
-        Assert.Equal(126, List("Battlestar Galactica Release").Entries.Count);
+        Assert.Equal(127, List("Battlestar Galactica Release").Entries.Count);
         Assert.Equal(126, List("Breaking Bad Release").Entries.Count);
         Assert.True(List("Middle-earth Release").Entries.Count >= 23);
         Assert.True(List("Middle-earth Chronological").Entries.Count >= 23);
@@ -241,7 +241,8 @@ public class BuiltInListsTests
         Assert.Equal(52, Count(dcau, "Batman Beyond"));
         Assert.Equal(52, Count(dcau, "Static Shock"));
         Assert.Equal(26, Count(dcau, "The Zeta Project"));
-        Assert.Equal(91, Count(dcau, "Justice League")); // includes Unlimited (TVDB seasons 3-5)
+        Assert.Equal(52, Count(dcau, "Justice League"));
+        Assert.Equal(39, Count(dcau, "Justice League Unlimited")); // Justice League seasons 3-5 on TheTVDB
         Assert.Equal(5, dcau.Entries.Count(e => !e.IsEpisode));
     }
 
@@ -264,5 +265,21 @@ public class BuiltInListsTests
     public void Built_in_playlists_are_managed()
     {
         Assert.Contains("Batman TAS Fan Order", ManagedPlaylists.Names);
+    }
+
+    [Fact]
+    public void A_line_can_give_TheTVDBs_numbers_too()
+    {
+        var list = BuiltInLists.Parse("playlist: X\n@ Show A (2001)\nS01E01-E03 | tvdb: S01E01-E02\nS02E01 | tvdb: Show B (1999) S05E07\nmovie: Film (2003) | tmdb:5 | tvdb: Show A (2001) S00E02");
+
+        Assert.Equal(5, list.Entries.Count);
+        Assert.Equal([1, 2], list.Entries[0].Numberings!.Tvdb.Select(e => e.Episode!.Value));
+        Assert.Same(list.Entries[0].Numberings, list.Entries[2].Numberings);
+        var other = Assert.Single(list.Entries[3].Numberings!.Tvdb);
+        Assert.Equal(("Show B", 1999, 5, 7), (other.SeriesName, other.SeriesYear, other.Season, other.Episode));
+        Assert.Null(list.Entries[4].MovieAltTitles);
+        Assert.Equal((0, 2), (list.Entries[4].Numberings!.Tvdb[0].Season, list.Entries[4].Numberings!.Tvdb[0].Episode));
+        Assert.Throws<InvalidDataException>(() => BuiltInLists.Parse("playlist: X\n@ Show A\nS01E01 | something"));
+        Assert.Throws<InvalidDataException>(() => BuiltInLists.Parse("playlist: X\nmovie: Film (2003) | tvdb: S00E02"));
     }
 }

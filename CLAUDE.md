@@ -9,6 +9,10 @@ and aaronperris.com/mcu (`mcu.json`). See README.md for layout.
   (field names, counts, show names, SxxEyy codes) only.
 - Episodes are matched by show + season + episode number. Don't add title-based matching. (Shows and
   movies match by database id first, then name + year.)
+- The Nitrate Metadata DB is the source of truth for numbering (a two-part episode is two episodes). Lists use its
+  aired order; where TheTVDB differs, add its codes after `| tvdb:` (`S01E01-E15 | tvdb: S01E01-E13`). The weekly
+  update compares the lists with Nitrate (`tools/lists/nitrate.py`) and reports differences: fix whichever is wrong,
+  in Nitrate's own repo if it's Nitrate.
 - Unreleased MCU items (future `release_date`) must stay excluded.
 - Built-in lists (`src/.../Lists/*.txt`) hold show names, SxxEyy codes and movie title+year
   only: never episode titles or the curator's notes. To build one from a titled list, map

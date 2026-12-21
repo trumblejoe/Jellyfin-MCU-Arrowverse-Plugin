@@ -155,6 +155,78 @@ public sealed partial class LibraryMatcher
     }
 
     /// <summary>
+    /// The list in the numbering this library uses. Lists follow the Nitrate database; where a line
+    /// also gives TheTVDB's numbers, those are used for a show whose files are numbered that way.
+    /// </summary>
+    public WatchOrderList Resolve(WatchOrderList list)
+    {
+        var both = list.Entries.Select(e => e.Numberings).OfType<TwoNumberings>().Distinct().ToList();
+        if (both.Count == 0)
+        {
+            return list;
+        }
+
+        // One answer per show, from all its lines: one season alone may not tell.
+        var tvdb = both
+            .GroupBy(b => b.Nitrate[0] is var e && e.IsEpisode ? (e.SeriesName, e.SeriesYear) : (e.MovieTitle, e.Year))
+            .Where(g => UsesTvdb(g.SelectMany(b => b.Nitrate).ToList(), g.SelectMany(b => b.Tvdb).ToList()))
+            .SelectMany(g => g).ToHashSet();
+        var entries = new List<WatchOrderEntry>();
+        foreach (var e in list.Entries)
+        {
+            if (e.Numberings is not { } b || !tvdb.Contains(b))
+            {
+                entries.Add(e);
+            }
+            else if (ReferenceEquals(e, b.Nitrate[0]))
+            {
+                entries.AddRange(b.Tvdb);
+            }
+        }
+
+        return list with { Entries = entries };
+    }
+
+    private bool UsesTvdb(List<WatchOrderEntry> nitrate, List<WatchOrderEntry> tvdb)
+    {
+        if (!nitrate[0].IsEpisode)
+        {
+            // A film that may be filed as a show's special, or as a show of its own.
+            return Match(nitrate[0]) is null && Places(tvdb).Any(_episodes.ContainsKey);
+        }
+
+        if (FindSeries(nitrate[0]) is not { } show)
+        {
+            return FindSeries(tvdb[0]) is not null;
+        }
+
+        var (ours, theirs) = (Places(nitrate).ToHashSet(), Places(tvdb).ToHashSet());
+        var identified = show.TryGetProviderId(DatabaseIds.NitrateProvider, out var nitrateId) && !string.IsNullOrWhiteSpace(nitrateId);
+        if (theirs.All(p => p.Season == 0))
+        {
+            return theirs.Except(ours).Any(_episodes.ContainsKey) || !identified;
+        }
+
+        // Episodes only one numbering has settle it. Specials don't: a number there can be anything.
+        if (ours.Except(theirs).Any(p => p.Season > 0 && _episodes.ContainsKey(p)))
+        {
+            return false;
+        }
+
+        if (theirs.Except(ours).Any(p => p.Season > 0 && _episodes.ContainsKey(p)))
+        {
+            return true;
+        }
+
+        // Every episode TheTVDB counts and none beyond: a complete library in its numbers. An
+        // incomplete one is taken to follow Nitrate if the show was identified there.
+        return !identified || theirs.Where(p => p.Season > 0).All(_episodes.ContainsKey);
+    }
+
+    private IEnumerable<(Guid SeriesId, int Season, int Episode)> Places(IEnumerable<WatchOrderEntry> entries) =>
+        entries.Select(e => (Show: FindSeries(e), e)).Where(x => x.Show is not null).Select(x => (x.Show!.Id, x.e.Season!.Value, x.e.Episode!.Value));
+
+    /// <summary>
     /// The item with this title, if any. With a year, the item's year must be within one
     /// (the same title can exist across decades, e.g. remakes); unknown years are allowed.
     /// </summary>

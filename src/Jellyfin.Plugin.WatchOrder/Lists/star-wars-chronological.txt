@@ -1,7 +1,7 @@
 # Star Wars Chronological Order
 # In-universe order per StarWars.com (sources: https://www.starwars.com/news/star-wars-movies-and-series-guide ,
-# https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder ). Episode codes use TheTVDB
-# aired order. No titles or notes here, to keep the list spoiler-free.
+# https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder ). Episode codes follow the Nitrate
+# database; TheTVDB's follow "tvdb:" where they differ. No titles or notes here, to keep the list spoiler-free.
 
 playlist: Star Wars Chronological
 description: The canon Star Wars films and series in story order, per StarWars.com, including the official Clone Wars episode order (without the preschool series Young Jedi Adventures). Best for a rewatch.
@@ -69,9 +69,9 @@ S01E01-E06
 S01E01-E12
 S02E01-E12
 @ Star Wars Rebels
-S01E01-E13
-S02E01-E20
-S03E01-E21
+S01E01-E15 | tvdb: S01E01-E13
+S02E01-E22 | tvdb: S02E01-E20
+S03E01-E22 | tvdb: S03E01-E21
 S04E01-E16
 movie: Rogue One: A Star Wars Story (2016) | Rogue One | tmdb:330459 | imdb:tt3748528 | nitrate:mv-n7qhmwfk
 movie: Star Wars (1977) | Star Wars: Episode IV - A New Hope | A New Hope | tmdb:11 | imdb:tt0076759 | nitrate:mv-rq0kjqmj
@@ -94,8 +94,8 @@ movie: The Mandalorian and Grogu (2026) | The Mandalorian & Grogu | tmdb:1228710
 
 # Part 6
 @ Star Wars Resistance
-S01E01-E20
-S02E01-E18
+S01E01-E21 | tvdb: S01E01-E20
+S02E01-E19 | tvdb: S02E01-E18
 movie: Star Wars: The Force Awakens (2015) | Star Wars: Episode VII - The Force Awakens | tmdb:140607 | imdb:tt2488496 | nitrate:mv-150awjq7
 movie: Star Wars: The Last Jedi (2017) | Star Wars: Episode VIII - The Last Jedi | tmdb:181808 | imdb:tt2527336 | nitrate:mv-yvrzsm3g
 movie: Star Wars: The Rise of Skywalker (2019) | Star Wars: Episode IX - The Rise of Skywalker | tmdb:181812 | imdb:tt2527338 | nitrate:mv-jn1vq6pw

@@ -30,6 +30,25 @@ public sealed record WatchOrderEntry(
 
     [System.Text.Json.Serialization.JsonIgnore]
     public bool IsEpisode => SeriesName is not null && Season is not null && Episode is not null;
+
+    /// <summary>
+    /// The list line this entry came from, when TheTVDB numbers it differently
+    /// ("S01E01-E15 | tvdb: S01E01-E13"). See <c>LibraryMatcher.Resolve</c>.
+    /// </summary>
+    [System.Text.Json.Serialization.JsonIgnore]
+    public TwoNumberings? Numberings { get; init; }
+}
+
+/// <summary>
+/// The same stretch of a watch order in both numberings. Lists follow the Nitrate database, where a
+/// two-part episode is two episodes; TheTVDB's numbers are for libraries whose files use those.
+/// A class, not a record: every entry of a line shares one, and that's how they're told apart.
+/// </summary>
+public sealed class TwoNumberings
+{
+    public IReadOnlyList<WatchOrderEntry> Nitrate { get; internal set; } = [];
+
+    public IReadOnlyList<WatchOrderEntry> Tvdb { get; internal set; } = [];
 }
 
 /// <summary>A playlist to build: its name and its ordered entries.</summary>

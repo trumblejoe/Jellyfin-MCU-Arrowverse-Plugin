@@ -61,7 +61,7 @@ public class WatchOrderController : ControllerBase
         lists.AddRange(builtIn);
 
         var matcher = new LibraryMatcher(_libraryManager, config.SeriesAliases, IdStore.Load(BuiltInLists.DownloadFolder));
-        var report = MissingReport.Build(lists, matcher.Match, matcher.HasSeries, arrowverse?.SavedUtc, mcu?.SavedUtc);
+        var report = MissingReport.Build(lists.Select(matcher.Resolve).ToList(), matcher.Match, matcher.HasSeries, arrowverse?.SavedUtc, mcu?.SavedUtc);
 
         // Built-in lists need no sync to be checked, so they count as data too.
         return builtIn.Count > 0 && !report.HasData

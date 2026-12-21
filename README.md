@@ -123,8 +123,8 @@ releases, or between releases if a **Backup data URL** is set (see
 | Alien & Predator Release / Chronological | The Alien and Predator films, the AVP crossovers, Prey, Killer of Killers, Badlands and Alien: Earth, in release order and in story order |
 | Avatar Release | James Cameron's Avatar films (release order is also story order) |
 | Avatar: The Last Airbender Release / Chronological | The animated Avatar series and film, in release order and in story order; the live-action remakes are left out |
-| Batman TAS Fan Order | A fan-curated order across Batman: The Animated Series (including its two movies, as show specials S00E02/S00E03) and The New Batman Adventures; 111 items |
-| Battlestar Galactica Release | The 2003 miniseries, the 2004 series, its webisodes/minisodes, Razor, The Plan, Caprica and Blood & Chrome, by release date; 126 entries (the miniseries and Razor are listed both as movies and as TVDB specials, so either library layout works) |
+| Batman TAS Fan Order | A fan-curated order across Batman: The Animated Series (including its two movies) and The New Batman Adventures; 111 items |
+| Battlestar Galactica Release | The 2003 miniseries, the 2004 series, its webisodes/minisodes, Razor, The Plan, Caprica and Blood & Chrome, by release date; 127 entries (the miniseries and Razor are listed both as movies and as TVDB specials, so either library layout works) |
 | Breaking Bad Release | Breaking Bad, Better Call Saul and El Camino, by air date; 126 items |
 | DCAU Release | Every DC Animated Universe series (Batman TAS, Superman TAS, The New Batman Adventures, Batman Beyond, Static Shock, The Zeta Project, Justice League and Unlimited) and its 5 movies, by air date; 389 items |
 | DCU Release | DC Studios' DCU in release order, per [JustWatch's guide](https://guides.justwatch.com/us/james-gunn-dcu-in-order) (Sept 2026); 35 items. Needs updating as new titles release |
@@ -174,13 +174,17 @@ updates: finished               # 'finished', or 'ongoing' if new titles are sti
 @ Some Show                     # show for the codes below; "@ Some Show (2014)" picks between same-named shows
 S01E13                          # one episode
 S01E02-E05                      # a range within one season
+S01E01-E15 | tvdb: S01E01-E13   # the same episodes as TheTVDB numbers them, where that differs
 movie: Some Movie (1993)        # a movie by title and year (Movies library, or a show's specials)
 movie: Main Title (2001) | Other Title   # alternate titles after "|"
 movie: Some Movie (1993) | tmdb:123 | imdb:tt0000456 | nitrate:mv-0a1b2c3d   # database ids
 ```
 
-- **Episode codes must match your library's numbering.** The Batman list uses TheTVDB aired
-  order.
+- **Episode codes follow the [Nitrate Metadata DB](https://github.com/trumblejoe/nitrate-metadata-db)**, where a two-part
+  episode is two episodes. Where TheTVDB counts differently (Star Wars Rebels and Resistance, Battlestar
+  Galactica's finale, Justice League Unlimited, The Young Indiana Jones Chronicles, Stargate Universe's
+  specials), the line gives its numbers too, and each sync uses the ones your files have, show by show. One
+  file holding both parts can be named `S04E20-E21`.
 - **Lists contain no episode titles or notes,** to keep them spoiler-free.
 - **Adding a list:** add a `.txt` file to that folder and release. No code changes needed.
 
