@@ -216,7 +216,14 @@ public sealed partial class LibraryMatcher
         var identified = show.TryGetProviderId(DatabaseIds.NitrateProvider, out var nitrateId) && !string.IsNullOrWhiteSpace(nitrateId);
         if (theirs.All(p => p.Season == 0))
         {
-            return theirs.Except(ours).Any(_episodes.ContainsKey) || (regular ?? !identified);
+            if (!identified && regular != false)
+            {
+                return true;
+            }
+
+            // The numbering more of the specials fit; on a tie, a number only TheTVDB has settles it.
+            var (fitOurs, fitTheirs) = (ours.Count(_episodes.ContainsKey), theirs.Count(_episodes.ContainsKey));
+            return fitTheirs != fitOurs ? fitTheirs > fitOurs : theirs.Except(ours).Any(_episodes.ContainsKey) || regular == true;
         }
 
         // Episodes only one numbering has settle it. Specials don't: a number there can be anything.

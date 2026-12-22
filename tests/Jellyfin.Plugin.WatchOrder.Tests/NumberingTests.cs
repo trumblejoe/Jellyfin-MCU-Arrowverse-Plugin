@@ -100,4 +100,15 @@ public class NumberingTests
 
         Assert.Equal("A1x1 A1x2 A1x3 A1x4 film A2x1 A2x2 A0x5", Codes(List, [show], Eps(show, 1, 4).Concat(Eps(show, 0, 5))));
     }
+
+    [Fact]
+    public void Specials_use_the_numbering_most_of_them_fit()
+    {
+        var list = BuiltInLists.Parse("playlist: X\n@ Show A (2001)\nS00E02 | tvdb: S00E04\nS00E03 | tvdb: S00E09\nS00E06 | tvdb: S00E20");
+        var show = Show("Show A", nitrate: true);
+
+        Assert.Equal("A0x2 A0x3 A0x6", Codes(list, [show], Eps(show, 0, 1, 2, 3, 4, 5, 6))); // has a 4 too
+        Assert.Equal("A0x4 A0x9 A0x20", Codes(list, [show], Eps(show, 0, 4, 6, 9, 20)));
+        Assert.Equal("A0x4 A0x9 A0x20", Codes(list, [show], Eps(show, 0, [.. Enumerable.Range(1, 25)])));
+    }
 }

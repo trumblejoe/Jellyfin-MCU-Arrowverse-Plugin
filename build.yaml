@@ -1,6 +1,6 @@
 name: "Watch Order Playlists"
 guid: "6f0c9a51-2b7e-4d8a-9c3f-1e5a7b2d4c60"
-version: "1.5.0.0"
+version: "1.5.1.0"
 targetAbi: "12.4.0.0"
 framework: "net10.0"
 overview: "Spoiler-free playlists synced from arrowverse.info and aaronperris.com/mcu"
@@ -13,6 +13,8 @@ owner: "trumblejoe"
 artifacts:
 - "Jellyfin.Plugin.WatchOrder.dll"
 changelog: >
+  1.5.1.0 - Picks the numbering of a show's specials by which one more of your files fit (Doctor Who's
+    differ a lot between the Nitrate Metadata DB and TheTVDB).
   1.5.0.0 - Shows and movies match by database id (TheTVDB, TMDB, IMDb, Nitrate) first, then by name, so
     renamed or translated ones are found. Each user's playlists leave out what that user can't see.
     Every playlist gets its own spoiler-free cover (can be turned off; your own images are kept).

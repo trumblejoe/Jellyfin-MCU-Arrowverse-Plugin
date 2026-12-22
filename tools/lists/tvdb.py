@@ -37,7 +37,7 @@ def episodes(slug):
         raise RuntimeError(f"TheTVDB page not found for '{slug}'")
     out = []
     for m in re.finditer(r'(S\d\dE\d\d)</span>(.{0,1500}?)<a href="/series/[^"]*/episodes/\d+"[^>]*>', h, re.S):
-        tail = h[m.end():m.end() + 800]
+        tail = re.split(r"S\d\dE\d\d</span>", h[m.end():], maxsplit=1)[0]  # up to the next episode
         d = re.search(r"([A-Z][a-z]+ \d{1,2}, \d{4})", tail)
         out.append((m.group(1), d.group(1) if d else None))
     return out
@@ -48,7 +48,7 @@ def specials(slug):
     h = _get(f"https://thetvdb.com/series/{slug}/seasons/official/0")
     out = []
     for m in re.finditer(r'<td>\s*(S00E\d+)\s*</td>\s*<td>\s*<a href="(/series/[^"]+/episodes/\d+)"', h):
-        tail = h[m.end():m.end() + 800]
+        tail = h[m.end():].split("</tr>", 1)[0]  # the rest of its row
         d = re.search(r"([A-Z][a-z]+ \d{1,2}, \d{4})", tail)
         out.append((m.group(1), d.group(1) if d else None, m.group(2)))
     return out
