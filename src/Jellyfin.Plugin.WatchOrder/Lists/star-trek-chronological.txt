@@ -34,7 +34,7 @@ movie: Star Trek III: The Search for Spock (1984) | tmdb:157 | imdb:tt0088170 | 
 movie: Star Trek IV: The Voyage Home (1986) | tmdb:168 | imdb:tt0092007 | nitrate:mv-f805k27x
 movie: Star Trek V: The Final Frontier (1989) | tmdb:172 | imdb:tt0098382 | nitrate:mv-czwh3crt
 movie: Star Trek VI: The Undiscovered Country (1991) | tmdb:174 | imdb:tt0102975 | nitrate:mv-01g8xhr6
-movie: Star Trek: Section 31 (2025) | tmdb:1114894 | imdb:tt9603060
+movie: Star Trek: Section 31 (2025) | tmdb:1114894 | imdb:tt9603060 | nitrate:mv-acna0emd
 @ Star Trek: The Next Generation (1987)
 S01E01-E26
 S02E01-E22

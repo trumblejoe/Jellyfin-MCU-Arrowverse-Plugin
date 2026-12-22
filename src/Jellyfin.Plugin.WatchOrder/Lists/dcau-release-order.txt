@@ -208,7 +208,7 @@ S01E18-E26
 S03E01-E15
 @ Justice League
 S02E01-E08
-movie: Batman: Mystery of the Batwoman (2003) | tmdb:21683 | imdb:tt0346578
+movie: Batman: Mystery of the Batwoman (2003) | tmdb:21683 | imdb:tt0346578 | nitrate:mv-ndzk7akz
 @ Justice League
 S02E09-E23
 @ Static Shock
@@ -219,4 +219,4 @@ S02E24-E26
 S01E01-E13 | tvdb: Justice League (2001) S03E01-E13
 S02E01-E13 | tvdb: Justice League (2001) S04E01-E13
 S03E01-E13 | tvdb: Justice League (2001) S05E01-E13
-movie: Justice League vs. the Fatal Five (2019) | tmdb:537059 | imdb:tt8752474
+movie: Justice League vs. the Fatal Five (2019) | tmdb:537059 | imdb:tt8752474 | nitrate:mv-p3c2hms5

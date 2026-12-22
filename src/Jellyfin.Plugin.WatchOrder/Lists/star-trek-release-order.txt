@@ -615,7 +615,7 @@ S05E01-E10
 S02E01-E20
 @ Star Trek: Lower Decks (2020)
 S05E01-E10
-movie: Star Trek: Section 31 (2025) | tmdb:1114894 | imdb:tt9603060
+movie: Star Trek: Section 31 (2025) | tmdb:1114894 | imdb:tt9603060 | nitrate:mv-acna0emd
 @ Star Trek: Strange New Worlds (2022)
 S03E01-E10
 @ Star Trek: Starfleet Academy (2026)

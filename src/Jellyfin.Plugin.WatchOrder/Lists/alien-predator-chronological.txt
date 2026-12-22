@@ -7,7 +7,7 @@ playlist: Alien & Predator Chronological
 description: The Alien and Predator stories in story order, from the earliest-set Predator stories to the far future. Best for a rewatch.
 updates: ongoing
 
-movie: Predator: Killer of Killers (2025) | tmdb:1376434 | imdb:tt36463894
+movie: Predator: Killer of Killers (2025) | tmdb:1376434 | imdb:tt36463894 | nitrate:mv-83st4s4z
 movie: Prey (2022) | tmdb:766507 | imdb:tt11866324 | nitrate:mv-gbm1vrn0
 movie: Predator (1987) | tmdb:106 | imdb:tt0093773 | nitrate:mv-52djm7tw
 movie: Predator 2 (1990) | tmdb:169 | imdb:tt0100403 | nitrate:mv-0zecmasp

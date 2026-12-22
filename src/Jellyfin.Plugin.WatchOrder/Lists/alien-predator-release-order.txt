@@ -20,7 +20,7 @@ movie: Alien: Covenant (2017) | tmdb:126889 | imdb:tt2316204 | nitrate:mv-vryepx
 movie: The Predator (2018) | tmdb:346910 | imdb:tt3829266 | nitrate:mv-esfk9rt4
 movie: Prey (2022) | tmdb:766507 | imdb:tt11866324 | nitrate:mv-gbm1vrn0
 movie: Alien: Romulus (2024) | tmdb:945961 | imdb:tt18412256 | nitrate:mv-637yzg03
-movie: Predator: Killer of Killers (2025) | tmdb:1376434 | imdb:tt36463894
+movie: Predator: Killer of Killers (2025) | tmdb:1376434 | imdb:tt36463894 | nitrate:mv-83st4s4z
 @ Alien: Earth
 S01E01-E08
 movie: Predator: Badlands (2025) | tmdb:1242898 | imdb:tt31227572 | nitrate:mv-nem83mn6
