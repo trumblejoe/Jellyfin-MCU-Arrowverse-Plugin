@@ -1,8 +1,9 @@
 name: Build
 
 # Every push to main: build + test.
-# Push a tag like v1.0.1, or tick "Publish a release" under Actions > Build > Run workflow: also
-# publishes a GitHub Release with the plugin zip. The button takes the version from build.yaml.
+# When the version in build.yaml has no release yet, a push to main also publishes it: a GitHub
+# Release with the plugin zip. So raising the version is all a release takes. Ticking "Publish a
+# release" under Actions > Build > Run workflow does the same by hand, and so does pushing a v* tag.
 # Only people with write access can trigger this (no pull_request trigger, so outsiders can't).
 on:
   push:
@@ -40,14 +41,17 @@ jobs:
           if [[ "$GITHUB_REF" == refs/tags/v* ]]; then
             v="${GITHUB_REF_NAME#v}"
             echo "tag=$GITHUB_REF_NAME" >> "$GITHUB_OUTPUT"
-          elif [ "$RELEASE" = true ]; then
+          elif [ "$RELEASE" = true ] || [ "$GITHUB_EVENT_NAME" = push ]; then
             [ "$GITHUB_REF" = refs/heads/main ] || { echo "::error::Releases are made from main."; exit 1; }
             v=$(sed -nE 's/^version: *"([0-9]+\.[0-9]+\.[0-9]+)(\.0)?"$/\1/p' build.yaml)
             [ -n "$v" ] || { echo "::error::No version like 1.2.3.0 in build.yaml."; exit 1; }
-            if gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/v$v" > /dev/null 2>&1; then
+            # Prints nothing if there's no such tag; fails (and stops here) if GitHub can't be asked.
+            found=$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/tags/v$v" --jq ".[] | select(.ref == \"refs/tags/v$v\") | .ref")
+            if [ -z "$found" ]; then
+              echo "tag=v$v" >> "$GITHUB_OUTPUT"
+            elif [ "$RELEASE" = true ]; then
               echo "::error::v$v is already released; raise the version in build.yaml first."; exit 1
             fi
-            echo "tag=v$v" >> "$GITHUB_OUTPUT"
           else
             v="0.0.0"
           fi
