@@ -1,0 +1,17 @@
+# The Conjuring Universe - Chronological Order
+# Release dates, episode numbering and ids from TheTVDB, story order cross-checked with github.com/tjklint/jellyfin-doomsday (GPL-3.0). No episode titles or notes here, to keep the list spoiler-free.
+
+playlist: The Conjuring Chronological
+description: The Conjuring Universe films in story order. Best for a rewatch.
+updates: ongoing
+
+movie: The Nun (2018) | tmdb:439079 | imdb:tt5814060 | nitrate:mv-2t8w2w7v
+movie: Annabelle: Creation (2017) | tmdb:396422 | imdb:tt5140878 | nitrate:mv-vg4hw3jv
+movie: The Nun II (2023) | The Nun 2 | tmdb:968051 | imdb:tt10160976 | nitrate:mv-gt2nrqd3
+movie: Annabelle (2014) | tmdb:250546 | imdb:tt3322940 | nitrate:mv-y0qy2n97
+movie: The Conjuring (2013) | tmdb:138843 | imdb:tt1457767 | nitrate:mv-6g37mq5j
+movie: Annabelle Comes Home (2019) | tmdb:521029 | imdb:tt8350360 | nitrate:mv-0mxt711y
+movie: The Curse of La Llorona (2019) | tmdb:480414 | imdb:tt4913966 | nitrate:mv-r85cy3c4
+movie: The Conjuring 2 (2016) | tmdb:259693 | imdb:tt3065204 | nitrate:mv-32dcqsr2
+movie: The Conjuring: The Devil Made Me Do It (2021) | tmdb:423108 | imdb:tt7069210 | nitrate:mv-v0y3pz4g
+movie: The Conjuring: Last Rites (2025) | tmdb:1038392 | imdb:tt22898462 | nitrate:mv-r04me0fz

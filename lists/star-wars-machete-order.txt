@@ -1,0 +1,12 @@
+# Star Wars - Machete Order
+# Release dates, episode numbering and ids from TheTVDB. No episode titles or notes here, to keep the list spoiler-free.
+
+playlist: Star Wars Machete
+description: The fan-made Machete order: five films, with the prequels as a flashback in the middle of the original trilogy. Good for a first watch that keeps the original surprises.
+updates: finished
+
+movie: Star Wars (1977) | Star Wars: Episode IV - A New Hope | A New Hope | tmdb:11 | imdb:tt0076759 | nitrate:mv-rq0kjqmj
+movie: The Empire Strikes Back (1980) | Star Wars: Episode V - The Empire Strikes Back | tmdb:1891 | imdb:tt0080684 | nitrate:mv-2wzraksf
+movie: Star Wars: Episode II - Attack of the Clones (2002) | Attack of the Clones | tmdb:1894 | imdb:tt0121765 | nitrate:mv-wxtj1m0c
+movie: Star Wars: Episode III - Revenge of the Sith (2005) | Revenge of the Sith | tmdb:1895 | imdb:tt0121766 | nitrate:mv-272cpgx9
+movie: Return of the Jedi (1983) | Star Wars: Episode VI - Return of the Jedi | tmdb:1892 | imdb:tt0086190 | nitrate:mv-mcq5067t

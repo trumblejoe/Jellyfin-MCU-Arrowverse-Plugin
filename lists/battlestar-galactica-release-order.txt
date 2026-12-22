@@ -3,7 +3,8 @@
 # minisodes (TVDB specials), Razor, The Plan, Caprica and Blood & Chrome, in first
 # release order (release dates from TheTVDB). The miniseries and Razor appear both
 # as a movie line and as their two-part specials so either library layout matches.
-# Episode codes use TheTVDB aired order. No titles or notes here, to keep the list
+# Episode codes follow the Nitrate database; TheTVDB's follow "tvdb:" where they differ.
+# No titles or notes here, to keep the list
 # spoiler-free.
 
 playlist: Battlestar Galactica Release
@@ -19,16 +20,16 @@ S00E23-E32
 S03E01-E20
 S00E33-E39
 
-movie: Battlestar Galactica: Razor (2007) | Razor | Battlestar Galactica Razor
+movie: Battlestar Galactica: Razor (2007) | Razor | Battlestar Galactica Razor | tmdb:69315 | imdb:tt0991178 | nitrate:mv-gfabvj3h
 @ Battlestar Galactica (2003)
 S00E04-E05
 S04E01-E10
 S00E10-E19
-S04E11-E20
+S04E11-E21 | tvdb: S04E11-E20
 
-movie: Battlestar Galactica: The Plan (2009) | The Plan | Battlestar Galactica The Plan
+movie: Battlestar Galactica: The Plan (2009) | The Plan | Battlestar Galactica The Plan | tmdb:105077 | imdb:tt1286130 | nitrate:mv-44aqpbjm
 
 @ Caprica
 S01E01-E18
 
-movie: Battlestar Galactica: Blood & Chrome (2012) | Blood & Chrome | Battlestar Galactica: Blood and Chrome
+movie: Battlestar Galactica: Blood & Chrome (2012) | Blood & Chrome | Battlestar Galactica: Blood and Chrome | tmdb:257368 | imdb:tt1704292 | nitrate:mv-z924430m

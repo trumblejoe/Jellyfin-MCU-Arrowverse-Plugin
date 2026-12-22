@@ -5,9 +5,9 @@ playlist: Hunger Games Release
 description: The Hunger Games films in the order they came out. Best for a first watch.
 updates: auto
 
-movie: The Hunger Games (2012)
-movie: The Hunger Games: Catching Fire (2013)
-movie: The Hunger Games: Mockingjay - Part 1 (2014)
-movie: The Hunger Games: Mockingjay - Part 2 (2015)
-movie: The Hunger Games: The Ballad of Songbirds & Snakes (2023)
-movie: The Hunger Games: Sunrise on the Reaping (2026) | Sunrise on the Reaping
+movie: The Hunger Games (2012) | tmdb:70160 | imdb:tt1392170 | nitrate:mv-vpasx3va
+movie: The Hunger Games: Catching Fire (2013) | tmdb:101299 | imdb:tt1951264 | nitrate:mv-vgqat7y4
+movie: The Hunger Games: Mockingjay - Part 1 (2014) | tmdb:131631 | imdb:tt1951265 | nitrate:mv-6ne71yk7
+movie: The Hunger Games: Mockingjay - Part 2 (2015) | tmdb:131634 | imdb:tt1951266 | nitrate:mv-jv1g312e
+movie: The Hunger Games: The Ballad of Songbirds & Snakes (2023) | tmdb:695721 | imdb:tt10545296 | nitrate:mv-vgfpng0h
+movie: The Hunger Games: Sunrise on the Reaping (2026) | Sunrise on the Reaping | tmdb:1300968 | imdb:tt32558705 | nitrate:mv-93yyneah

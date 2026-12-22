@@ -1,7 +1,7 @@
 # DC Animated Universe - Release Order
 # Every DCAU series and movie in the order it first aired or released; shows that
 # aired at the same time are interleaved by air date. Justice League Unlimited is
-# Justice League seasons 3-5 on TheTVDB. Episode codes use TheTVDB aired order. No titles or notes here, to keep the list spoiler-free.
+# Justice League seasons 3-5 on TheTVDB. Episode codes follow the Nitrate database; TheTVDB's follow "tvdb:" where they differ. No titles or notes here, to keep the list spoiler-free.
 
 playlist: DCAU Release
 description: Every DC Animated Universe series and movie in the order it aired, with shows that ran at the same time interleaved so crossovers line up.
@@ -10,7 +10,7 @@ updates: finished
 @ Batman: The Animated Series
 S01E01-E60
 S02E01-E05
-movie: Batman: Mask of the Phantasm (1993)
+movie: Batman: Mask of the Phantasm (1993) | tmdb:14919 | imdb:tt0106364 | nitrate:mv-nnvcdr64
 @ Batman: The Animated Series
 S02E06-E10
 S03E01-E10
@@ -44,7 +44,7 @@ S01E06
 S02E25-E26
 @ The New Batman Adventures
 S01E07-E08
-movie: Batman & Mr. Freeze: SubZero (1998)
+movie: Batman & Mr. Freeze: SubZero (1998) | tmdb:15805 | imdb:tt0143127 | nitrate:mv-7d1f7z26
 @ The New Batman Adventures
 S01E09
 @ Superman: The Animated Series
@@ -125,7 +125,7 @@ S01E06-E07
 S03E09
 @ Static Shock
 S01E08
-movie: Batman Beyond: Return of the Joker (2000)
+movie: Batman Beyond: Return of the Joker (2000) | tmdb:16234 | imdb:tt0233298 | nitrate:mv-4d435j6d
 @ Static Shock
 S01E09-E10
 @ The Zeta Project
@@ -208,13 +208,15 @@ S01E18-E26
 S03E01-E15
 @ Justice League
 S02E01-E08
-movie: Batman: Mystery of the Batwoman (2003)
+movie: Batman: Mystery of the Batwoman (2003) | tmdb:21683 | imdb:tt0346578 | nitrate:mv-ndzk7akz
 @ Justice League
 S02E09-E23
 @ Static Shock
 S04E01-E13
 @ Justice League
 S02E24-E26
-S03E01-E13
-S04E01-E13
-S05E01-E13
+@ Justice League Unlimited (2004)
+S01E01-E13 | tvdb: Justice League (2001) S03E01-E13
+S02E01-E13 | tvdb: Justice League (2001) S04E01-E13
+S03E01-E13 | tvdb: Justice League (2001) S05E01-E13
+movie: Justice League vs. the Fatal Five (2019) | tmdb:537059 | imdb:tt8752474 | nitrate:mv-p3c2hms5

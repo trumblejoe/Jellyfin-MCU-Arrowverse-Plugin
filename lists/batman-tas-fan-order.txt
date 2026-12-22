@@ -1,7 +1,7 @@
 # Batman TAS Fan Order
 # A fan-curated order across Batman: The Animated Series, its two movies, and
-# The New Batman Adventures. Episode codes use TheTVDB aired order; the movies
-# are Batman: The Animated Series specials (TVDB S00E02 and S00E03).
+# The New Batman Adventures. Episode codes use the aired order; the movies
+# may also be filed as Batman: The Animated Series specials (TheTVDB does).
 # No titles or notes here, to keep the list spoiler-free.
 
 playlist: Batman TAS Fan Order
@@ -36,7 +36,7 @@ S01E18
 S01E24
 S01E14
 S01E22
-S00E02
+movie: Batman: Mask of the Phantasm (1993) | tmdb:14919 | imdb:tt0106364 | nitrate:mv-nnvcdr64 | tvdb: Batman: The Animated Series S00E02
 
 # Part 3 - "The Dark Knight"
 @ Batman: The Animated Series
@@ -108,7 +108,7 @@ S04E04
 S02E08
 S04E02
 S03E08
-S00E03
+movie: Batman & Mr. Freeze: SubZero (1998) | tmdb:15805 | imdb:tt0143127 | nitrate:mv-7d1f7z26 | tvdb: Batman: The Animated Series S00E03
 
 # Part 6 - "Batman Triumphant"
 @ The New Batman Adventures
