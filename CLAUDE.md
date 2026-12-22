@@ -47,6 +47,7 @@ films by hash, never titles; Nitrate ids, provider `NitrateDb`, come from the la
 Don't scrape TMDB: its robots.txt disallows it.
 Tests for `auto`/`ongoing` lists use "at least" counts (those lists grow on their own).
 CI: `.github/workflows/build.yml` builds and tests on push. Pushing a `v*` tag publishes a GitHub Release zip.
+So does running it with "Publish a release" ticked (version from `build.yaml`).
 
 ## Repo
 Public personal repo `trumblejoe/Jellyfin-MCU-Arrowverse-Plugin`. Repo-local git identity is trumblejoe.
