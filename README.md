@@ -33,8 +33,8 @@ Jellyfin **12.4** server (.NET 10). It's built against `Jellyfin.Controller` 12.
 
 **From GitHub (no .NET needed):** download the zip from the
 [Releases](../../releases) page. GitHub Actions builds and tests every push to `main`. Only people with write access can trigger workflows. To publish a
-new release, raise `version` in `build.yaml` on `main`, then open **Actions > Build > Run workflow**, tick
-**Publish a release** and run it. Or push a version tag:
+new release, raise `version` in `build.yaml`: once that's on `main` and the tests pass, it's released on its own.
+Pushing a version tag works too:
 
 ```powershell
 git tag v1.0.1
