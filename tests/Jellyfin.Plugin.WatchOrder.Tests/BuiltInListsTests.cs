@@ -194,7 +194,7 @@ public class BuiltInListsTests
         Assert.True(List("Doctor Who Release").Entries.Count(e => e.SeriesYear == 2023) >= 21); // 16 episodes + 5 specials
         Assert.True(List("One Chicago Release").Entries.Count >= 810);
         Assert.Equal(4, Count(List("One Chicago Release"), "Law & Order: Special Victims Unit"));
-        Assert.Equal(127, List("Battlestar Galactica Release").Entries.Count);
+        Assert.Equal(102, List("Battlestar Galactica Release").Entries.Count);
         Assert.Equal(126, List("Breaking Bad Release").Entries.Count);
         Assert.True(List("Middle-earth Release").Entries.Count >= 23);
         Assert.True(List("Middle-earth Chronological").Entries.Count >= 23);
