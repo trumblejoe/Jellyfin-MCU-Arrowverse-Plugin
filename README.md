@@ -13,7 +13,7 @@ have are added. Missing ones are skipped and appear automatically once they're i
 
 ## No spoilers
 
-- Episodes match on **show name + season + episode number** only. The plugin never reads the
+- Episodes match on **show + season + episode number** only. The plugin never reads the
   guide's episode-title column and never stores or logs synopses.
 - Logs show only counts and show names. They never include episode or movie titles.
 - MCU entries with a release date in the future are excluded, so unreleased titles never
@@ -84,6 +84,7 @@ plugin isn't loaded twice.
 | Who gets which playlist | everyone gets everything | A grid of ticked playlists by ticked users; untick a cell to leave that playlist out for that user |
 | Remove playlists I turn off | on | At the next sync, deletes this plugin's playlists for anything unticked (a playlist, a user, or a per-user opt-out). Playlists you made yourself are never touched |
 | Start at my next unwatched item | on | Each user's playlists drop watched items from the front, so Play picks up where they left off. Something watched out of order further down stays in its place until they get there. To skip an item, mark it watched; marking one unwatched moves the start back |
+| Use the plugin's playlist covers | on | Gives each playlist its own cover instead of Jellyfin's collage of posters (see [Covers](#covers)) |
 | Arrowverse | on | |
 | MCU playlists | MCU Release on | Six checkboxes: `MCU Release`, `MCU Chronological`, `MCU Sacred Timeline` (canon only), each with an `... Extended` version that also includes the guide's non-canon entries. The names sort in canon/Extended pairs on Jellyfin's playlist page |
 | Backup data URL | empty | Optional: where to download list updates from, and a fallback copy of the guides (see below) |
@@ -113,40 +114,56 @@ user the right one.
 Some franchises have no online guide with a data feed, so their watch orders ship inside the
 plugin as small text files in `src/Jellyfin.Plugin.WatchOrder/Lists/`. Each one becomes a
 checkbox under **Built-in lists** on the settings page. They work like the other playlists:
-per-user copies, watched items removed, and missing items reported. They change only with
-plugin releases, and nothing is downloaded.
+per-user copies, watched items removed, and missing items reported. They change with plugin
+releases, or between releases if a **Backup data URL** is set (see
+[Keeping lists current](#keeping-lists-current)).
 
 | List | Covers |
 |---|---|
 | Alien & Predator Release / Chronological | The Alien and Predator films, the AVP crossovers, Prey, Killer of Killers, Badlands and Alien: Earth, in release order and in story order |
 | Avatar Release | James Cameron's Avatar films (release order is also story order) |
-| Batman TAS Fan Order | A fan-curated order across Batman: The Animated Series (including its two movies, as show specials S00E02/S00E03) and The New Batman Adventures; 111 items |
-| Battlestar Galactica Release | The 2003 miniseries, the 2004 series, its webisodes/minisodes, Razor, The Plan, Caprica and Blood & Chrome, by release date; 126 entries (the miniseries and Razor are listed both as movies and as TVDB specials, so either library layout works) |
+| Avatar: The Last Airbender Release / Chronological | The animated Avatar series and film, in release order and in story order; the live-action remakes are left out |
+| Batman TAS Fan Order | A fan-curated order across Batman: The Animated Series (including its two movies) and The New Batman Adventures; 111 items |
+| Battlestar Galactica Release | The 2003 miniseries, the 2004 series, its webisodes/minisodes, Razor, The Plan, Caprica and Blood & Chrome, by release date; 127 entries (the miniseries and Razor are listed both as movies and as TVDB specials, so either library layout works) |
 | Breaking Bad Release | Breaking Bad, Better Call Saul and El Camino, by air date; 126 items |
-| DCAU Release | Every DC Animated Universe series (Batman TAS, Superman TAS, The New Batman Adventures, Batman Beyond, Static Shock, The Zeta Project, Justice League and Unlimited) and its 4 movies, by air date; 388 items |
+| DCAU Release | Every DC Animated Universe series (Batman TAS, Superman TAS, The New Batman Adventures, Batman Beyond, Static Shock, The Zeta Project, Justice League and Unlimited) and its 5 movies, by air date; 389 items |
 | DCU Release | DC Studios' DCU in release order, per [JustWatch's guide](https://guides.justwatch.com/us/james-gunn-dcu-in-order) (Sept 2026); 35 items. Needs updating as new titles release |
+| DCEU Release / Chronological | The DC Extended Universe films, with both versions of Justice League, and Peacemaker season 1, in release order and in story order |
 | Doctor Who Release | The modern era (2005 on) with Torchwood, The Sarah Jane Adventures, Class and The War Between the Land and the Sea, by air date, with the full-length specials; 303 items. TheTVDB files 2023 onward as a separate series, "Doctor Who (2023)", so your library needs it as its own show |
 | Fast & Furious Release / Chronological | The 11 films (including Hobbs & Shaw), in release order and in the widely used story order |
+| Final Destination Release / Chronological | The Final Destination films, in release order and in story order |
 | Hunger Games Release / Chronological | The Hunger Games films; story order starts with The Ballad of Songbirds & Snakes (Sunrise on the Reaping is added when it releases) |
 | Harry Potter Release | The 8 films in release order |
+| Indiana Jones Release / Chronological | The 5 films and The Young Indiana Jones Chronicles, in release order and in story order |
+| James Bond Release | The 25 official films in release order |
+| John Wick Release / Chronological | The John Wick films, The Continental and Ballerina, in release order and in story order |
+| Jurassic Park Release / Chronological | The Jurassic Park and Jurassic World films and the two animated series, in release order and in story order; 95 items |
+| Mad Max Release / Chronological | The 5 Mad Max films, in release order and in story order |
 | Middle-earth Release / Chronological | The Lord of the Rings and Hobbit films, The War of the Rohirrim and The Rings of Power, in release order and in story order |
+| Mission: Impossible Release | The 8 films in release order |
 | One Chicago Release | Chicago Fire, P.D., Med and Justice plus the Law & Order: SVU crossover episodes, in broadcast order down to the time slot so crossover nights play correctly; 810 items |
+| Rocky & Creed Release | The Rocky films, then the Creed films |
 | Saved by the Bell Chronological | Chronological (production) order from IJBall's Saved by the Bell FAQ, including the Hawaiian Style TV movie; 87 items |
+| Star Trek Release / Chronological | Every Star Trek series and film, in release order and in story order; shows that ran at the same time are interleaved; 984 items |
 | Star Wars Chronological | Canon films and series in story order, per [StarWars.com's viewing guide](https://www.starwars.com/news/star-wars-movies-and-series-guide) and its [official Clone Wars episode order](https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder); 414 items. Needs updating as new titles release |
+| Star Wars Machete | The fan-made Machete order: five films, with the prequels as a flashback in the middle of the original trilogy |
 | Star Wars Release | The same canon films and series in release order, by air date; 414 items |
 | Stargate Optimized | [GateWorld's Optimized Stargate Watch Order](https://gateworld.net/news/2024/09/optimized-stargate-watch-order) (SG-1, Atlantis, Universe including its kino web shorts as specials, and 4 movies); 392 items |
-
+| The Boys Release | The Boys, Diabolical and Gen V in release order; 64 items |
+| The Conjuring Release / Chronological | The 10 Conjuring Universe films, in release order and in story order |
+| The Matrix Release / Chronological | The Matrix films and The Animatrix, in release order and in story order |
 | The Wire Release | David Simon's Baltimore: The Corner, The Wire, then We Own This City; 72 episodes |
 | Transformers Release / Chronological | The live-action films and Transformers One; story order starts with Transformers One, Bumblebee and Rise of the Beasts |
 | Wizarding World Release / Chronological | The Harry Potter and Fantastic Beasts films, in release order and in story order |
+| X-Men Release / Chronological | Fox's X-Men films with Deadpool and Logan, in release order and in story order |
 
 A year on a show line, as in `@ Doctor Who (2023)`, is strict: only a series whose year (in its
 name, premiere date or production year) is within 2 of it matches, so same-named shows from
 different eras can't be mixed up. A Series Alias overrides it. `Doctor Who (2023) = Doctor Who (2005)`
 picks that year's series, and an alias without a year accepts the named show whatever its year.
 
-**Movies** are found in the Movies library by title and year (alternate titles after `|`),
-or among a show's specials if that's where your library files them.
+**Movies** are found in the Movies library, or among a show's specials if that's where your
+library files them. See [Matching](#matching) for how.
 
 **List format.** One item per line. Blank lines and lines starting with `#` are ignored.
 
@@ -157,12 +174,17 @@ updates: finished               # 'finished', or 'ongoing' if new titles are sti
 @ Some Show                     # show for the codes below; "@ Some Show (2014)" picks between same-named shows
 S01E13                          # one episode
 S01E02-E05                      # a range within one season
+S01E01-E15 | tvdb: S01E01-E13   # the same episodes as TheTVDB numbers them, where that differs
 movie: Some Movie (1993)        # a movie by title and year (Movies library, or a show's specials)
 movie: Main Title (2001) | Other Title   # alternate titles after "|"
+movie: Some Movie (1993) | tmdb:123 | imdb:tt0000456 | nitrate:mv-0a1b2c3d   # database ids
 ```
 
-- **Episode codes must match your library's numbering.** The Batman list uses TheTVDB aired
-  order.
+- **Episode codes follow the [Nitrate Metadata DB](https://github.com/trumblejoe/nitrate-metadata-db)**, where a two-part
+  episode is two episodes. Where TheTVDB counts differently (Star Wars Rebels and Resistance, Battlestar
+  Galactica's finale, Justice League Unlimited, The Young Indiana Jones Chronicles, Stargate Universe's
+  specials), the line gives its numbers too, and each sync uses the ones your files have, show by show. One
+  file holding both parts can be named `S04E20-E21`.
 - **Lists contain no episode titles or notes,** to keep them spoiler-free.
 - **Adding a list:** add a `.txt` file to that folder and release. No code changes needed.
 
@@ -208,6 +230,45 @@ be run by hand from the Actions tab:
 The updater is `tools/lists/update_lists.py`. Try it locally with
 `python -I tools/lists/update_lists.py --dry-run [--today 2027-12-31]`.
 
+### Finding new franchises
+
+The **Find franchises** workflow (`.github/workflows/franchises.yml`) keeps a catalogue of every
+franchise on TheTVDB as `franchises.json` on the `data` branch, marking the ones that have a list
+here. It refreshes every Wednesday, and the run's summary page shows new franchises and the most
+popular ones without a list. By hand (Actions → Find franchises → Run workflow):
+
+- **search:** words to look for, e.g. `planet apes`. The summary lists matches and their slugs.
+- **add:** a slug from a search. It builds a release-order list from TheTVDB with ids and a cover,
+  runs the tests, commits it and publishes it. **name** optionally sets the playlist's name.
+
+Franchises with a list are recorded in `tools/lists/franchises.json`, and **Update lists** checks
+them every week for new films and series. New titles are added to `auto` lists. In hand-ordered
+(`ongoing`) lists only a person knows the right place, so those go into the `list-updates` issue.
+TheTVDB can miss a title or be late with one, so look over a new list once.
+
+## Matching
+
+Each entry is matched to your library in this order:
+
+1. **Series Aliases**, for shows you've set one for.
+2. **Database id** (TheTVDB, TMDB, IMDb or [Nitrate](https://github.com/trumblejoe/nitrate-metadata-db)), if your library item has one. This finds shows and
+   films whose name in your library is translated or different, and avoids same-named ones.
+3. **Name and year**, for anything without an id. A film with the right title but a different
+   database id is not used.
+
+Episodes are then found by season and episode number. Each user's playlists are matched against
+what **that user** can see: something hidden by parental controls or library access is left out,
+so it can't hold up their playlist. The ids ship in `Lists/ids.json` (films from the MCU guide are
+stored as a hash, so no title is revealed) and update along with the lists.
+
+## Covers
+
+Each playlist gets a plain cover: the franchise's name and the order, with no artwork, so nothing
+is spoiled. It's set once per playlist. An image you chose yourself is never replaced, and
+if you change the cover later, yours stays. Existing playlists get theirs at the first sync after
+updating. To keep Jellyfin's collages, turn off **Use the plugin's playlist covers** before that sync.
+Covers are made by `tools/lists/covers.py`.
+
 ## Playlist descriptions
 
 Every playlist the plugin creates gets a short, spoiler-free **description**, shown on the
@@ -244,7 +305,9 @@ fixed alias shows up right after you save, with no sync needed.
   #, Series, Episode and Air Date columns.
 - `Sources/McuSource.cs` parses `mcu.json`. It sorts by `release_date`, `timeline_order` or
   `sacred_timeline`.
-- `Sync/LibraryMatcher.cs` normalizes show and movie names. It ignores "Marvel's" and
+- `Sources/DatabaseIds.cs` reads the database ids in `Lists/ids.json`.
+- `Sync/PlaylistCovers.cs` sets each playlist's cover.
+- `Sync/LibraryMatcher.cs` matches by database id, then by normalized name. It ignores "Marvel's" and
   "DC's" prefixes, a trailing "(2014)", punctuation, and `&` vs. "and". When two shows share
   a name, the air year decides which one is meant.
 - `Sync/WatchedListener.cs` removes an item from a user's playlists the moment that user
@@ -290,6 +353,17 @@ Each guide has two backup copies, and the plugin uses them in this order:
 - **Inactivity limit:** GitHub turns off scheduled workflows in public repos after 60 days
   without repo activity, and emails you first. Re-enable it under Actions if that happens.
   The plugin keeps working from the server copy meanwhile.
+
+## Credits
+
+- Matching by database id and per user, and keeping covers through Jellyfin's refreshes, follow
+  ideas from the [Doomsday plugin](https://github.com/tjklint/jellyfin-doomsday) by tjklint (GPL-3.0).
+- Franchise lists, episode numbering and ids: [TheTVDB](https://thetvdb.com/) and
+  [TVmaze](https://www.tvmaze.com/).
+- More ids: Nitrate Metadata DB contributors,
+  [CC BY-SA 4.0](https://github.com/trumblejoe/nitrate-metadata-db).
+- Cover font: [Oswald](https://github.com/googlefonts/OswaldFont), SIL Open Font License
+  (`tools/lists/fonts/OFL.txt`).
 
 ## License
 

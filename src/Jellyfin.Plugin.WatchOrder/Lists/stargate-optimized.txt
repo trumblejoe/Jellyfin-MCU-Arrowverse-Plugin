@@ -1,6 +1,6 @@
 # Stargate Optimized Order
-# GateWorld's optimized watch order (gateworld.net, Sept 2024). Episode codes use
-# TheTVDB aired order. No titles or notes here, to keep the list spoiler-free.
+# GateWorld's optimized watch order (gateworld.net, Sept 2024). Episode codes
+# follow the Nitrate database; TheTVDB's follow "tvdb:" where they differ. No titles or notes here, to keep the list spoiler-free.
 
 playlist: Stargate Optimized
 description: GateWorld's Optimized Stargate order: the films, SG-1, Atlantis and Universe, with the shows that ran at the same time interleaved for the crossovers.
@@ -8,7 +8,7 @@ updates: ongoing
 upcoming: New Stargate series (Amazon) - add once it has aired episodes (2027-01-01)
 
 # Part 1
-movie: Stargate (1994)
+movie: Stargate (1994) | tmdb:2164 | imdb:tt0111282 | nitrate:mv-5j1jaah7
 
 # Part 2
 @ Stargate SG-1
@@ -207,20 +207,20 @@ S10E19
 S03E19
 @ Stargate SG-1
 S10E20
-movie: Stargate: The Ark of Truth (2008)
+movie: Stargate: The Ark of Truth (2008) | tmdb:13001 | imdb:tt0942903 | nitrate:mv-6as83663
 @ Stargate Atlantis
 S03E20
 S04E01-E20
 S05E01
-movie: Stargate: Continuum (2008)
+movie: Stargate: Continuum (2008) | tmdb:12914 | imdb:tt0929629 | nitrate:mv-50f8vd8s
 @ Stargate Atlantis
 S05E02-E20
 
 # Part 4
 @ Stargate Universe
 S01E01-E17
-S00E02-E31
-S00E33-E36
+S00E01-E30 | tvdb: S00E02-E31
+S00E31-E34 | tvdb: S00E33-E36
 S01E18-E20
 S02E01-E20
 

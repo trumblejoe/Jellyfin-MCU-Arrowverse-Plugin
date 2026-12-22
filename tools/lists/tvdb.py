@@ -1,7 +1,11 @@
-"""Read TheTVDB aired-order episode numbering and air dates (public web pages, no API key)."""
+"""Read TheTVDB aired-order episode numbering, air dates, franchise lists and ids
+(public web pages, no API key)."""
+import hashlib
 import html
+import os
 import re
 import time
+import urllib.error
 import urllib.request
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
@@ -10,9 +14,17 @@ _cache = {}
 
 def _get(url):
     if url not in _cache:
+        # Local development only: reuse pages between runs instead of asking the site again.
+        folder = os.environ.get("TVDB_CACHE")
+        saved = folder and os.path.join(folder, hashlib.sha256(url.encode()).hexdigest())
+        if saved and os.path.exists(saved):
+            _cache[url] = open(saved, encoding="utf-8").read()
+            return _cache[url]
         req = urllib.request.Request(url, headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=60) as r:
             _cache[url] = r.read().decode("utf-8", errors="replace")
+        if saved:
+            open(saved, "w", encoding="utf-8").write(_cache[url])
         time.sleep(1)  # be polite
     return _cache[url]
 
@@ -63,6 +75,75 @@ def series_id(slug):
     h = _get(f"https://thetvdb.com/series/{slug}")
     m = re.search(r"TheTVDB\.com Series ID</strong>\s*<span>\s*(\d+)", h) or re.search(r'/series/(\d+)/', h)
     return int(m.group(1)) if m else None
+
+
+def catalogue_page(page):
+    """One page of TheTVDB's official franchise lists: [{slug, name, titles, favorites}], or []."""
+    out = []
+    for block in _get(f"https://thetvdb.com/lists?page={page}").split('<div class="row mb-3">')[1:]:
+        m = re.search(r'<h3[^>]*><a href="/lists/([^"/]+)">([^<]+)</a>', block)
+        if not m:
+            continue
+
+        def count(icon):
+            n = re.search(rf'{icon}"[^>]*></i>\s*(\d+)', block)
+            return int(n.group(1)) if n else 0
+        out.append({"slug": m.group(1), "name": html.unescape(m.group(2)).strip(),
+                    "titles": count("fa-film"), "favorites": count("fa-star")})
+    return out
+
+
+def franchise(slug):
+    """A franchise list's titles: [(kind 'movies' or 'series', slug, title, year or None)]."""
+    h = _get(f"https://thetvdb.com/lists/{slug}")
+    out = []
+    for m in re.finditer(r'<h3[^>]*><a href="/(movies|series)/([^"/]+)">([^<]+)</a></h3>(.{0,900})', h, re.S):
+        year = re.search(r"\b(19\d\d|20\d\d)\b", re.sub(r"<[^>]+>|<!--.*?-->", " ", m.group(4).split("<p>")[0]))
+        item = (m.group(1), m.group(2), html.unescape(m.group(3)).strip(), int(year.group(1)) if year else None)
+        if item not in out:
+            out.append(item)
+    return out
+
+
+def _field(h, name):
+    """The '<li><strong>Name</strong> ...</li>' block of a movie or series page."""
+    m = re.search(rf"<strong>\s*{name}\s*</strong>(.*?)</li>", h, re.S)
+    return m.group(1) if m else ""
+
+
+def details(kind, slug):
+    """(slug, or a series' numeric id) A movie's or series' English title, release date (ISO; US first, else worldwide, else the
+    earliest), runtime, genres and database ids. None if there's no such page."""
+    try:
+        h = _get(f"https://thetvdb.com/dereferrer/{kind}/{slug}" if isinstance(slug, int) else f"https://thetvdb.com/{kind}/{slug}")
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return None
+        raise
+    if "<title>404" in h:
+        return None
+    name = re.search(r'<h1[^>]*id="series_title"[^>]*>\s*([^<]+)', h) or re.search(r"<title>([^<]+?) - (?:TheTVDB|The TVDB)", h)
+    english = re.search(r'data-language="eng"[^>]*data-title="([^"]*)"', h)
+    dates = {}
+    for m in re.finditer(r"<small[^>]*>([^<]*)</small>\s*([A-Z][a-z]+ \d{1,2}, \d{4})", _field(h, "Released")):
+        dates.setdefault(m.group(1).strip(), time.strftime("%Y-%m-%d", time.strptime(m.group(2), "%B %d, %Y")))
+    first = re.search(r"[A-Z][a-z]+ \d{1,2}, \d{4}", _field(h, "First Aired"))
+    if first:
+        dates["first"] = time.strftime("%Y-%m-%d", time.strptime(first.group(0), "%B %d, %Y"))
+    released = dates.get("United States of America") or dates.get("Worldwide") or min(dates.values(), default=None)
+    runtime = re.search(r"(\d+)\s*minutes", _field(h, "Runtime"))
+    number = re.search(r"TheTVDB\.com (?:Movie|Series) ID</strong>\s*<span>\s*(\d+)", h)
+    imdb = re.search(r"imdb\.com/title/(tt\d+)", h)
+    tmdb = re.search(r"themoviedb\.org/(?:movie|tv)/(\d+)", h)
+    return {
+        "title": html.unescape((english or name).group(1)).strip() if (english or name) else None,
+        "released": released,
+        "dates": sorted(dates.values()),
+        "runtime": int(runtime.group(1)) if runtime else None,
+        "genres": [html.unescape(g) for g in re.findall(r'href="/genres/[^"]*">([^<]+)', h)],
+        "ids": {k: v for k, v in (("tmdb", tmdb and int(tmdb.group(1))), ("imdb", imdb and imdb.group(1)),
+                                  ("tvdb", number and int(number.group(1)))) if v},
+    }
 
 
 def norm(t):

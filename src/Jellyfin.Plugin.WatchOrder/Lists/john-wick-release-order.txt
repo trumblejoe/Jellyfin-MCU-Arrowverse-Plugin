@@ -1,0 +1,14 @@
+# John Wick - Release Order
+# Release dates, episode numbering and ids from TheTVDB. No episode titles or notes here, to keep the list spoiler-free.
+
+playlist: John Wick Release
+description: The John Wick films, The Continental and Ballerina in release order. Good for a first watch.
+updates: auto
+
+movie: John Wick (2014) | tmdb:245891 | imdb:tt2911666 | nitrate:mv-rafx0zdb
+movie: John Wick: Chapter 2 (2017) | tmdb:324552 | imdb:tt4425200 | nitrate:mv-cn1zt906
+movie: John Wick: Chapter 3 - Parabellum (2019) | tmdb:458156 | imdb:tt6146586 | nitrate:mv-dnkyx99w
+movie: John Wick: Chapter 4 (2023) | tmdb:603692 | imdb:tt10366206 | nitrate:mv-d5ffryzd
+@ The Continental (2023)
+S01E01-E03
+movie: Ballerina (2025) | From the World of John Wick: Ballerina | tmdb:541671 | imdb:tt7181546 | nitrate:mv-950wr2m3

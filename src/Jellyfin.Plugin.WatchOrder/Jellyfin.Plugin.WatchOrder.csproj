@@ -33,6 +33,9 @@
     <EmbeddedResource Include="Configuration\configPage.html" />
     <!-- Built-in watch orders (see Sources/BuiltInLists.cs for the format). -->
     <EmbeddedResource Include="Lists\*.txt" />
+    <!-- Database ids (tools/lists/ids.py) and playlist covers (tools/lists/covers.py). -->
+    <EmbeddedResource Include="Lists\ids.json" LogicalName="ids.json" />
+    <EmbeddedResource Include="Covers\*.jpg" LogicalName="covers/%(Filename)%(Extension)" />
   </ItemGroup>
 
 </Project>

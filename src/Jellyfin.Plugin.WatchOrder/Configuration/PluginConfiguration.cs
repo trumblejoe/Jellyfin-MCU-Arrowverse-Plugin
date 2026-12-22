@@ -26,6 +26,9 @@ public class PluginConfiguration : BasePluginConfiguration
     /// </summary>
     public bool DeleteTurnedOff { get; set; } = true;
 
+    /// <summary>Give each playlist the plugin's own cover instead of Jellyfin's collage of posters.</summary>
+    public bool UseCovers { get; set; } = true;
+
     /// <summary>
     /// Per-user opt-outs, as "userId|Playlist Name". Every ticked user gets every ticked playlist
     /// except these.

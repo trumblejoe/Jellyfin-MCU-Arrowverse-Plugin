@@ -1,0 +1,27 @@
+# Jurassic Park - Release Order
+# Release dates, episode numbering and ids from TheTVDB. No episode titles or notes here, to keep the list spoiler-free.
+
+playlist: Jurassic Park Release
+description: The Jurassic Park and Jurassic World films and animated series in release order. Good for a first watch.
+updates: auto
+
+movie: Jurassic Park (1993) | tmdb:329 | imdb:tt0107290 | nitrate:mv-antkm05m
+movie: The Lost World: Jurassic Park (1997) | tmdb:330 | imdb:tt0119567 | nitrate:mv-gvy0gark
+movie: Jurassic Park III (2001) | tmdb:331 | imdb:tt0163025 | nitrate:mv-ng9egwpj
+movie: Jurassic World (2015) | tmdb:135397 | imdb:tt0369610 | nitrate:mv-07v204d2
+movie: Jurassic World: Fallen Kingdom (2018) | tmdb:351286 | imdb:tt4881806 | nitrate:mv-e7r7r82k
+@ Jurassic World: Camp Cretaceous (2020)
+S01E01-E08
+S02E01-E08
+S03E01-E10
+S04E01-E11
+movie: Jurassic World Dominion (2022) | tmdb:507086 | imdb:tt8041270 | nitrate:mv-ht5r2mmc
+@ Jurassic World: Camp Cretaceous (2020)
+S05E01-E12
+@ Jurassic World: Chaos Theory (2024)
+S01E01-E10
+S02E01-E10
+S03E01-E10
+movie: Jurassic World Rebirth (2025) | tmdb:1234821 | imdb:tt31036941 | nitrate:mv-6wqzxn0g
+@ Jurassic World: Chaos Theory (2024)
+S04E01-E09

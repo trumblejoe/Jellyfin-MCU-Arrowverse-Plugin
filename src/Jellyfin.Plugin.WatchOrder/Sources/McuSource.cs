@@ -177,11 +177,15 @@ public static class McuSource
 
         var entries = sorted.Select(i => i.Show is not null && i.Season is not null && i.Episode is not null
                 ? new WatchOrderEntry(i.Show, i.Season, i.Episode, null, i.ReleaseDate?.Year)
-                : new WatchOrderEntry(null, null, null, i.Title, i.ReleaseDate?.Year))
+                : new WatchOrderEntry(null, null, null, i.Title, i.ReleaseDate?.Year, OtherTitles(i)))
             .ToList();
 
         return new WatchOrderList(PlaylistName(order, extended), entries) { Description = Description(order, extended) };
     }
+
+    /// <summary>The guide leaves "Marvel One-Shot:" off those shorts' titles; libraries usually have it.</summary>
+    private static string[]? OtherTitles(McuItem item) =>
+        item.Type == "One Shot" && item.Title is not null ? ["Marvel One-Shot: " + item.Title] : null;
 
     public sealed class McuItem
     {

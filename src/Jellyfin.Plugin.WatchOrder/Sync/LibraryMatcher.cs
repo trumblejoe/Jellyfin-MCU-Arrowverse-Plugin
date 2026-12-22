@@ -1,18 +1,22 @@
 using System.Text;
 using System.Text.RegularExpressions;
 using Jellyfin.Data.Enums;
+using Jellyfin.Database.Implementations.Entities;
 using Jellyfin.Plugin.WatchOrder.Sources;
 using MediaBrowser.Controller.Entities;
 using MediaBrowser.Controller.Entities.Movies;
 using MediaBrowser.Controller.Entities.TV;
 using MediaBrowser.Controller.Library;
+using MediaBrowser.Model.Entities;
 
 namespace Jellyfin.Plugin.WatchOrder.Sync;
 
 /// <summary>
 /// Maps watch-order entries to items that actually exist (not virtual/missing) in the library.
-/// Episodes match on show name + season + episode number. Movies match on title + year, in the
-/// Movies library first, then among shows' specials (a movie filed as Season 0 of a series).
+/// Shows and movies match by database id (TheTVDB, TMDB, IMDb or Nitrate) where one is known, which works
+/// whatever the library calls them, and otherwise by name: episodes on show name + season + episode
+/// number, movies on title + year. Movies are looked for in the Movies library first, then among
+/// shows' specials (a movie filed as Season 0 of a series). A Series Alias beats both.
 /// </summary>
 public sealed partial class LibraryMatcher
 {
@@ -21,6 +25,10 @@ public sealed partial class LibraryMatcher
     private readonly Dictionary<string, List<Movie>> _moviesByTitle = new();
     private readonly Dictionary<string, List<Special>> _specialsByTitle = new();
     private readonly Dictionary<string, (string Name, int? Year)> _aliases;
+    private readonly Dictionary<(string, string), Series> _seriesById = new();
+    private readonly Dictionary<(string, string), Movie> _moviesById = new();
+    private readonly Dictionary<string, Guid> _specialsByImdb = new(StringComparer.OrdinalIgnoreCase);
+    private readonly IdStore _ids;
 
     /// <summary>
     /// How far a show's year may be from the year a list gives ("@ Show (2003)"). Premiere dates
@@ -29,22 +37,39 @@ public sealed partial class LibraryMatcher
     /// </summary>
     private const int ShowYearTolerance = 2;
 
-    public LibraryMatcher(ILibraryManager libraryManager, string aliasText)
+    /// <param name="user">
+    /// Only match what this user may see (library access and parental controls); null = everything.
+    /// </param>
+    public LibraryMatcher(ILibraryManager libraryManager, string aliasText, IdStore ids, User? user = null)
         : this(
-            libraryManager.GetItemList(new InternalItemsQuery { IncludeItemTypes = [BaseItemKind.Series], Recursive = true }).OfType<Series>(),
-            libraryManager.GetItemList(new InternalItemsQuery { IncludeItemTypes = [BaseItemKind.Episode], Recursive = true, IsVirtualItem = false }).OfType<Episode>(),
-            libraryManager.GetItemList(new InternalItemsQuery { IncludeItemTypes = [BaseItemKind.Movie], Recursive = true, IsVirtualItem = false }).OfType<Movie>(),
-            aliasText)
+            libraryManager.GetItemList(Query(user, BaseItemKind.Series, null)).OfType<Series>(),
+            libraryManager.GetItemList(Query(user, BaseItemKind.Episode, false)).OfType<Episode>(),
+            libraryManager.GetItemList(Query(user, BaseItemKind.Movie, false)).OfType<Movie>(),
+            aliasText,
+            ids)
     {
     }
 
-    /// <summary>Builds the matcher from given items (the library, or test data).</summary>
-    internal LibraryMatcher(IEnumerable<Series> allSeries, IEnumerable<Episode> allEpisodes, IEnumerable<Movie> allMovies, string aliasText)
+    private static InternalItemsQuery Query(User? user, BaseItemKind kind, bool? isVirtual) => new(user)
     {
+        IncludeItemTypes = [kind],
+        Recursive = true,
+        IsVirtualItem = isVirtual,
+
+        // With a user set, Jellyfin merges copies of a show in two libraries into one, which could
+        // keep the series from one copy and its episodes from the other.
+        GroupByPresentationUniqueKey = false
+    };
+
+    /// <summary>Builds the matcher from given items (the library, or test data).</summary>
+    internal LibraryMatcher(IEnumerable<Series> allSeries, IEnumerable<Episode> allEpisodes, IEnumerable<Movie> allMovies, string aliasText, IdStore? ids = null)
+    {
+        _ids = ids ?? IdStore.Empty;
         _aliases = ParseAliases(aliasText);
 
         foreach (var s in allSeries)
         {
+            AddIds(_seriesById, s);
             Add(_seriesByName, Normalize(s.Name), s);
             if (!string.IsNullOrWhiteSpace(s.OriginalTitle))
             {
@@ -69,12 +94,18 @@ public sealed partial class LibraryMatcher
             // Specials can be movies filed under a show (e.g. a series' feature film).
             if (season == 0)
             {
+                if (e.TryGetProviderId(MetadataProvider.Imdb, out var imdb))
+                {
+                    _specialsByImdb.TryAdd(imdb, e.Id);
+                }
+
                 Add(_specialsByTitle, Normalize(e.Name), new Special(e.Id, e.PremiereDate?.Year ?? e.ProductionYear));
             }
         }
 
         foreach (var m in allMovies)
         {
+            AddIds(_moviesById, m);
             Add(_moviesByTitle, Normalize(m.Name), m);
             if (!string.IsNullOrWhiteSpace(m.OriginalTitle))
             {
@@ -90,9 +121,7 @@ public sealed partial class LibraryMatcher
     {
         if (entry.IsEpisode)
         {
-            var series = entry.SeriesYear is { } premiered
-                ? FindSeriesPremiered(entry.SeriesName!, premiered)
-                : FindSeries(entry.SeriesName!, entry.Year);
+            var series = FindSeries(entry);
             if (series is null)
             {
                 MissingSeries.Add(entry.SeriesName!);
@@ -107,20 +136,109 @@ public sealed partial class LibraryMatcher
             return null;
         }
 
+        var ids = entry.Ids ?? _ids.Movie(entry.MovieTitle, entry.Year);
+        if (ById(_moviesById, ids) is { } movie)
+        {
+            return movie.Id;
+        }
+
+        if (ids?.Imdb is { } imdb && _specialsByImdb.TryGetValue(imdb, out var special))
+        {
+            return special;
+        }
+
         var titles = new[] { entry.MovieTitle }.Concat(entry.MovieAltTitles ?? []).Select(Normalize).Distinct().ToList();
 
         // Movies library first, then movies filed as a show's specials (Season 0).
-        return titles.Select(t => Pick(_moviesByTitle, t, entry.Year, m => m.ProductionYear, m => m.Id)).FirstOrDefault(id => id is not null)
+        return titles.Select(t => Pick(_moviesByTitle, t, entry.Year, m => m.ProductionYear, m => m.Id, m => !IsAnother(m, ids))).FirstOrDefault(id => id is not null)
             ?? titles.Select(t => Pick(_specialsByTitle, t, entry.Year, s => s.Year, s => s.Id)).FirstOrDefault(id => id is not null);
     }
+
+    /// <summary>
+    /// The list in the numbering this library uses. Lists follow the Nitrate database; where a line
+    /// also gives TheTVDB's numbers, those are used for a show whose files are numbered that way.
+    /// </summary>
+    public WatchOrderList Resolve(WatchOrderList list)
+    {
+        var both = list.Entries.Select(e => e.Numberings).OfType<TwoNumberings>().Distinct().ToList();
+        if (both.Count == 0)
+        {
+            return list;
+        }
+
+        // One answer per show, from all its lines: one season alone may not tell.
+        var tvdb = both
+            .GroupBy(b => b.Nitrate[0] is var e && e.IsEpisode ? (e.SeriesName, e.SeriesYear) : (e.MovieTitle, e.Year))
+            .Where(g => UsesTvdb(g.SelectMany(b => b.Nitrate).ToList(), g.SelectMany(b => b.Tvdb).ToList()))
+            .SelectMany(g => g).ToHashSet();
+        var entries = new List<WatchOrderEntry>();
+        foreach (var e in list.Entries)
+        {
+            if (e.Numberings is not { } b || !tvdb.Contains(b))
+            {
+                entries.Add(e);
+            }
+            else if (ReferenceEquals(e, b.Nitrate[0]))
+            {
+                entries.AddRange(b.Tvdb);
+            }
+        }
+
+        return list with { Entries = entries };
+    }
+
+    private bool UsesTvdb(List<WatchOrderEntry> nitrate, List<WatchOrderEntry> tvdb)
+    {
+        if (!nitrate[0].IsEpisode)
+        {
+            // A film that may be filed as a show's special, or as a show of its own.
+            return Match(nitrate[0]) is null && Places(tvdb).Any(_episodes.ContainsKey);
+        }
+
+        if (FindSeries(nitrate[0]) is not { } show)
+        {
+            return FindSeries(tvdb[0]) is not null;
+        }
+
+        var (ours, theirs) = (Places(nitrate).ToHashSet(), Places(tvdb).ToHashSet());
+        var identified = show.TryGetProviderId(DatabaseIds.NitrateProvider, out var nitrateId) && !string.IsNullOrWhiteSpace(nitrateId);
+        if (theirs.All(p => p.Season == 0))
+        {
+            return theirs.Except(ours).Any(_episodes.ContainsKey) || !identified;
+        }
+
+        // Episodes only one numbering has settle it. Specials don't: a number there can be anything.
+        if (ours.Except(theirs).Any(p => p.Season > 0 && _episodes.ContainsKey(p)))
+        {
+            return false;
+        }
+
+        if (theirs.Except(ours).Any(p => p.Season > 0 && _episodes.ContainsKey(p)))
+        {
+            return true;
+        }
+
+        // Every episode TheTVDB counts and none beyond: a complete library in its numbers. An
+        // incomplete one is taken to follow Nitrate if the show was identified there.
+        return !identified || theirs.Where(p => p.Season > 0).All(_episodes.ContainsKey);
+    }
+
+    private IEnumerable<(Guid SeriesId, int Season, int Episode)> Places(IEnumerable<WatchOrderEntry> entries) =>
+        entries.Select(e => (Show: FindSeries(e), e)).Where(x => x.Show is not null).Select(x => (x.Show!.Id, x.e.Season!.Value, x.e.Episode!.Value));
 
     /// <summary>
     /// The item with this title, if any. With a year, the item's year must be within one
     /// (the same title can exist across decades, e.g. remakes); unknown years are allowed.
     /// </summary>
-    private static Guid? Pick<T>(Dictionary<string, List<T>> byTitle, string title, int? year, Func<T, int?> yearOf, Func<T, Guid> idOf)
+    private static Guid? Pick<T>(Dictionary<string, List<T>> byTitle, string title, int? year, Func<T, int?> yearOf, Func<T, Guid> idOf, Func<T, bool>? allowed = null)
     {
-        if (!byTitle.TryGetValue(title, out var candidates))
+        if (!byTitle.TryGetValue(title, out var all))
+        {
+            return null;
+        }
+
+        var candidates = allowed is null ? all : all.Where(allowed).ToList();
+        if (candidates.Count == 0)
         {
             return null;
         }
@@ -140,13 +258,69 @@ public sealed partial class LibraryMatcher
     private sealed record Special(Guid Id, int? Year);
 
     /// <summary>Whether the library has this entry's show (strict premiere year if the list gives one).</summary>
-    public bool HasSeries(WatchOrderEntry entry) =>
-        entry.SeriesYear is { } premiered
-            ? FindSeriesPremiered(entry.SeriesName!, premiered) is not null
-            : FindSeries(entry.SeriesName!, entry.Year) is not null;
+    public bool HasSeries(WatchOrderEntry entry) => FindSeries(entry) is not null;
 
-    /// <summary>Whether the library has this show (by the guide's name, honoring Series Aliases).</summary>
-    public bool HasSeries(string siteName, int? year) => FindSeries(siteName, year) is not null;
+    /// <summary>The entry's show: by alias if there's one, else by database id, else by name.</summary>
+    private Series? FindSeries(WatchOrderEntry entry)
+    {
+        var name = entry.SeriesName!;
+        if (!_aliases.ContainsKey(Normalize(name)) && ById(_seriesById, _ids.Show(name, entry.SeriesYear, entry.Year)) is { } series)
+        {
+            return series;
+        }
+
+        return entry.SeriesYear is { } premiered ? FindSeriesPremiered(name, premiered) : FindSeries(name, entry.Year);
+    }
+
+    private static IEnumerable<(string Provider, string Id)> Keys(DatabaseIds ids)
+    {
+        if (ids.Tvdb is { } tvdb)
+        {
+            yield return (nameof(MetadataProvider.Tvdb), tvdb.ToString(System.Globalization.CultureInfo.InvariantCulture));
+        }
+
+        if (ids.Tmdb is { } tmdb)
+        {
+            yield return (nameof(MetadataProvider.Tmdb), tmdb.ToString(System.Globalization.CultureInfo.InvariantCulture));
+        }
+
+        if (ids.Imdb is { } imdb)
+        {
+            yield return (nameof(MetadataProvider.Imdb), imdb.ToLowerInvariant());
+        }
+
+        if (ids.Nitrate is { } nitrate)
+        {
+            yield return (DatabaseIds.NitrateProvider, nitrate.ToLowerInvariant());
+        }
+    }
+
+    private static T? ById<T>(Dictionary<(string, string), T> byId, DatabaseIds? ids)
+        where T : class =>
+        ids is null ? null : Keys(ids).Select(k => byId.GetValueOrDefault(k)).FirstOrDefault(i => i is not null);
+
+    private static void AddIds<T>(Dictionary<(string, string), T> byId, T item)
+        where T : BaseItem
+    {
+        foreach (var provider in new[] { nameof(MetadataProvider.Tvdb), nameof(MetadataProvider.Tmdb), nameof(MetadataProvider.Imdb), DatabaseIds.NitrateProvider })
+        {
+            if (item.TryGetProviderId(provider, out var id) && !string.IsNullOrWhiteSpace(id))
+            {
+                byId.TryAdd((provider, id.Trim().ToLowerInvariant()), item);
+            }
+        }
+    }
+
+    /// <summary>
+    /// Whether a movie with the right title is known to be a different one. It has already failed to
+    /// match by id, so having an id from the same database means the ids differ. TheTVDB's isn't used:
+    /// few libraries have it for movies.
+    /// </summary>
+    private static bool IsAnother(Movie movie, DatabaseIds? ids) =>
+        ids is not null
+        && ((ids.Tmdb is not null && movie.TryGetProviderId(MetadataProvider.Tmdb, out var tmdb) && !string.IsNullOrWhiteSpace(tmdb))
+            || (ids.Imdb is not null && movie.TryGetProviderId(MetadataProvider.Imdb, out var imdb) && !string.IsNullOrWhiteSpace(imdb))
+            || (ids.Nitrate is not null && movie.TryGetProviderId(DatabaseIds.NitrateProvider, out var nitrate) && !string.IsNullOrWhiteSpace(nitrate)));
 
     /// <summary>
     /// Strict lookup for a built-in list's "@ Show (2023)": only a series whose year is within

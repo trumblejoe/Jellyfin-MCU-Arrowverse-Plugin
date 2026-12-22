@@ -1,0 +1,23 @@
+# The Boys - Release Order
+# Release dates, episode numbering and ids from TheTVDB. No episode titles or notes here, to keep the list spoiler-free.
+
+playlist: The Boys Release
+description: The Boys, Diabolical and Gen V in release order, so each spin-off plays where it ties in. Good for a first watch.
+updates: auto
+
+@ The Boys (2019)
+S01E01-E08
+S02E01-E08
+@ The Boys Presents: Diabolical (2022)
+S01E01-E08
+@ The Boys (2019)
+S03E01-E08
+@ Gen V (2023)
+S01E01-E08
+@ The Boys (2019)
+S04E01-E08
+@ Gen V (2023)
+S02E01-E08
+@ The Boys (2019)
+S05E01-E08
+@ Vought Rising (2027)

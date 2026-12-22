@@ -23,10 +23,16 @@ namespace Jellyfin.Plugin.WatchOrder.Sources;
 /// @ Doctor Who (2023)                   optional premiere year: only a series that premiered then matches
 /// S01E13                                one episode
 /// S01E02-E05                            a range within one season (also S01E02-S01E05)
+/// S01E01-E15 | tvdb: S01E01-E13         the same episodes as TheTVDB numbers them
+/// S01E01-E13 | tvdb: Show (2001) S03E01-E13   ... under another show there
+/// movie: Some Movie (1993) | tvdb: Show S00E02   a movie TheTVDB files as a show's special
 /// movie: Some Movie (1993)              a movie, by title and year (Movies library, or a show's specials)
 /// movie: Main Title (2001) | Other Title  alternate titles after "|"
+/// movie: Some Movie (1993) | tmdb:123 | imdb:tt0000456 | nitrate:mv-0a1b2c3d   database ids, matched before the title
 /// </code>
-/// Episode codes must match the library's numbering (TheTVDB/TMDB aired order).
+/// Episode codes follow the Nitrate database's aired order (a two-part episode is two episodes).
+/// Where TheTVDB numbers a line's episodes differently, its codes come after "| tvdb:", and
+/// <c>LibraryMatcher.Resolve</c> picks the numbering a library's files use.
 /// Lists never contain episode titles or notes, to stay spoiler-free.
 /// </summary>
 public static partial class BuiltInLists
@@ -41,11 +47,17 @@ public static partial class BuiltInLists
     [GeneratedRegex(@"^S(\d+)E(\d+)(?:-(?:S(\d+))?E(\d+))?$", RegexOptions.IgnoreCase)]
     private static partial Regex CodeRegex();
 
+    [GeneratedRegex(@"^(?:tmdb:(\d{1,9})|imdb:(tt\d+)|nitrate:(mv-[0-9a-z]{8}))$", RegexOptions.IgnoreCase)]
+    private static partial Regex IdRegex();
+
     [GeneratedRegex(@"^(.*?)\s*\((\d{4})\)$")]
     private static partial Regex NameYearRegex();
 
     [GeneratedRegex(@"^.+\(\d{4}(-\d{2}-\d{2})?\)(\s*\|.*)?$")]
     private static partial Regex UpcomingRegex();
+
+    [GeneratedRegex(@"^tvdb:\s*(?:(\S.*?)\s+)?(S\d+E\d+\S*)$", RegexOptions.IgnoreCase)]
+    private static partial Regex TvdbRegex();
 
     public static WatchOrderList Parse(string text)
     {
@@ -108,32 +120,43 @@ public static partial class BuiltInLists
                 }
 
                 var (title, year) = SplitYear(parts[0]);
-                entries.Add(new WatchOrderEntry(null, null, null, title, year, parts.Length > 1 ? parts[1..] : null));
+                var ids = new DatabaseIds();
+                var alternates = new List<string>();
+                List<WatchOrderEntry>? filedAs = null;
+                foreach (var part in parts[1..])
+                {
+                    if (TvdbRegex().IsMatch(part))
+                    {
+                        filedAs = Tvdb(part, null, null, lineNumber);
+                    }
+                    else if (IdRegex().Match(part) is not { Success: true } id)
+                    {
+                        alternates.Add(part);
+                    }
+                    else if (id.Groups[1].Success)
+                    {
+                        ids = ids with { Tmdb = Int(id.Groups[1]) };
+                    }
+                    else if (id.Groups[3].Success)
+                    {
+                        ids = ids with { Nitrate = id.Groups[3].Value };
+                    }
+                    else
+                    {
+                        ids = ids with { Imdb = id.Groups[2].Value };
+                    }
+                }
+
+                Add([new WatchOrderEntry(null, null, null, title, year, alternates.Count > 0 ? alternates : null, Ids: ids.IsEmpty ? null : ids)], filedAs);
             }
-            else if (CodeRegex().Match(line) is { Success: true } m)
+            else if (line.Split('|', 2, StringSplitOptions.TrimEntries) is var halves && CodeRegex().Match(halves[0]) is { Success: true } m)
             {
                 if (show is null)
                 {
                     throw new InvalidDataException($"Line {lineNumber}: episode code before any '@ Show' line.");
                 }
 
-                var season = Int(m.Groups[1]);
-                var first = Int(m.Groups[2]);
-                var last = m.Groups[4].Success ? Int(m.Groups[4]) : first;
-                if (m.Groups[3].Success && Int(m.Groups[3]) != season)
-                {
-                    throw new InvalidDataException($"Line {lineNumber}: a range must stay within one season.");
-                }
-
-                if (last < first)
-                {
-                    throw new InvalidDataException($"Line {lineNumber}: range ends before it starts.");
-                }
-
-                for (var e = first; e <= last; e++)
-                {
-                    entries.Add(new WatchOrderEntry(show, season, e, null, showYear, SeriesYear: showYear));
-                }
+                Add(Expand(m, show, showYear, lineNumber), halves.Length > 1 ? Tvdb(halves[1], show, showYear, lineNumber) : null);
             }
             else
             {
@@ -147,6 +170,54 @@ public static partial class BuiltInLists
         }
 
         return new WatchOrderList(playlist, entries) { Ongoing = ongoing, Description = description };
+
+        void Add(List<WatchOrderEntry> line, List<WatchOrderEntry>? tvdb)
+        {
+            if (tvdb is not null)
+            {
+                var both = new TwoNumberings();
+                line = line.ConvertAll(e => e with { Numberings = both });
+                (both.Nitrate, both.Tvdb) = (line, tvdb);
+            }
+
+            entries.AddRange(line);
+        }
+    }
+
+    /// <summary>The episodes of "S01E01" or "S01E01-E13".</summary>
+    private static List<WatchOrderEntry> Expand(Match m, string show, int? showYear, int lineNumber)
+    {
+        var season = Int(m.Groups[1]);
+        var first = Int(m.Groups[2]);
+        var last = m.Groups[4].Success ? Int(m.Groups[4]) : first;
+        if (m.Groups[3].Success && Int(m.Groups[3]) != season)
+        {
+            throw new InvalidDataException($"Line {lineNumber}: a range must stay within one season.");
+        }
+
+        if (last < first)
+        {
+            throw new InvalidDataException($"Line {lineNumber}: range ends before it starts.");
+        }
+
+        return Enumerable.Range(first, last - first + 1)
+            .Select(e => new WatchOrderEntry(show, season, e, null, showYear, SeriesYear: showYear)).ToList();
+    }
+
+    /// <summary>"tvdb: S01E01-E13", or with another show's name in front: "tvdb: Some Show (2001) S03E01-E13".</summary>
+    private static List<WatchOrderEntry> Tvdb(string part, string? show, int? showYear, int lineNumber)
+    {
+        if (TvdbRegex().Match(part) is not { Success: true } m || CodeRegex().Match(m.Groups[2].Value) is not { Success: true } code)
+        {
+            throw new InvalidDataException($"Line {lineNumber}: expected '| tvdb: S01E01-E13'.");
+        }
+
+        if (m.Groups[1].Success)
+        {
+            (show, showYear) = SplitYear(m.Groups[1].Value);
+        }
+
+        return Expand(code, show ?? throw new InvalidDataException($"Line {lineNumber}: 'tvdb:' on a movie needs the show's name."), showYear, lineNumber);
     }
 
     private static int Int(Group g) => int.Parse(g.Value, CultureInfo.InvariantCulture);

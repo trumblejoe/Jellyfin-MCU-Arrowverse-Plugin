@@ -6,6 +6,6 @@ description: James Cameron's Avatar films in order (release order is also story 
 updates: auto
 upcoming: movie: Avatar 4 (2029-12-21)
 
-movie: Avatar (2009)
-movie: Avatar: The Way of Water (2022)
-movie: Avatar: Fire and Ash (2025)
+movie: Avatar (2009) | tmdb:19995 | imdb:tt0499549 | nitrate:mv-kj7ntdca
+movie: Avatar: The Way of Water (2022) | tmdb:76600 | imdb:tt1630029 | nitrate:mv-fr8k9f73
+movie: Avatar: Fire and Ash (2025) | tmdb:83533 | imdb:tt1757678 | nitrate:mv-85wxdqrn

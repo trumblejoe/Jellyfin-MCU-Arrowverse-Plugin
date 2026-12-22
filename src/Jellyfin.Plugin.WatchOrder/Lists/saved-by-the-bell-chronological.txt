@@ -8,7 +8,7 @@ playlist: Saved by the Bell Chronological
 description: Saved by the Bell in story (production) order, which fixes the network's scrambled airing order, with the Hawaiian Style movie in its place.
 updates: finished
 
-@ Saved by the Bell
+@ Saved by the Bell (1989)
 S01E15
 S01E04
 S01E05
@@ -74,8 +74,8 @@ S03E18
 S03E19
 S03E24
 S03E25
-movie: Saved by the Bell: Hawaiian Style (1992)
-@ Saved by the Bell
+movie: Saved by the Bell: Hawaiian Style (1992) | tmdb:37022 | imdb:tt0105321
+@ Saved by the Bell (1989)
 S04E01
 S04E05
 S04E09

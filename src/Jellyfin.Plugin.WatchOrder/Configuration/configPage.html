@@ -34,6 +34,13 @@
                         </label>
                         <div class="fieldDescription checkboxFieldDescription">At the next sync, deletes this plugin's playlists for anything unticked below: a playlist, a user, or a user's opt-out. Playlists you made yourself are never touched.</div>
                     </div>
+                    <div class="checkboxContainer checkboxContainer-withDescription">
+                        <label class="emby-checkbox-label">
+                            <input id="UseCovers" name="UseCovers" type="checkbox" is="emby-checkbox" />
+                            <span>Use the plugin's playlist covers</span>
+                        </label>
+                        <div class="fieldDescription checkboxFieldDescription">Gives each playlist a simple cover with its name and order, instead of a collage of posters. Set once per playlist: an image you choose yourself is kept.</div>
+                    </div>
 
                     <h3>Playlists</h3>
                     <div class="checkboxContainer">
@@ -119,7 +126,7 @@
                 });
             })();
 
-            WatchOrderConfig.checkboxes = ['RemoveWatched', 'DeleteTurnedOff', 'EnableArrowverse'].concat(
+            WatchOrderConfig.checkboxes = ['RemoveWatched', 'DeleteTurnedOff', 'UseCovers', 'EnableArrowverse'].concat(
                 WatchOrderConfig.mcuPlaylists.map(function (p) { return p[0]; }));
 
             // "Missing from your library" report. Built with textContent only (no HTML from data).

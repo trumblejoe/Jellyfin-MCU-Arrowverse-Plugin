@@ -1,4 +1,5 @@
 using System.Text.Json;
+using Jellyfin.Plugin.WatchOrder.Sync;
 
 namespace Jellyfin.Plugin.WatchOrder.Sources;
 
@@ -72,7 +73,64 @@ public static class ListDownloader
             updated++;
         }
 
+        await RefreshIdsAsync(http, baseUrl, folder, ct).ConfigureAwait(false);
+        await FetchCoversAsync(http, baseUrl, folder, ct).ConfigureAwait(false);
         return new Result(updated, unchanged, rejected, null);
+    }
+
+    /// <summary>Newer database ids. Optional: without them the last copy is used.</summary>
+    private static async Task RefreshIdsAsync(HttpClient http, string baseUrl, string folder, CancellationToken ct)
+    {
+        try
+        {
+            var text = await http.GetStringAsync(baseUrl + IdStore.FileName, ct).ConfigureAwait(false);
+            if (IdStore.Parse(text).Count >= IdStore.Load(folder).Count * GuideSnapshotStore.MinimumShareOfSaved)
+            {
+                await SaveAsync(Path.Combine(folder, IdStore.FileName), System.Text.Encoding.UTF8.GetBytes(text), ct).ConfigureAwait(false);
+            }
+        }
+        catch (Exception ex) when (IsDownloadProblem(ex, ct))
+        {
+            // Matching still works by the ids already here, and by name.
+        }
+    }
+
+    /// <summary>Covers for lists that are newer than the plugin (the plugin ships the others).</summary>
+    private static async Task FetchCoversAsync(HttpClient http, string baseUrl, string folder, CancellationToken ct)
+    {
+        foreach (var name in BuiltInLists.Load(folder).Select(l => l.PlaylistName).Where(n => !PlaylistCovers.IsShipped(n)))
+        {
+            var path = CoverPath(folder, name);
+            if (File.Exists(path))
+            {
+                continue;
+            }
+
+            try
+            {
+                var image = await http.GetByteArrayAsync(baseUrl + "covers/" + Path.GetFileName(path), ct).ConfigureAwait(false);
+                if (image.Length is > 3 and < 2_000_000 && image[0] == 0xFF && image[1] == 0xD8 && image[2] == 0xFF) // a JPEG
+                {
+                    Directory.CreateDirectory(Path.GetDirectoryName(path)!);
+                    await SaveAsync(path, image, ct).ConfigureAwait(false);
+                }
+            }
+            catch (Exception ex) when (IsDownloadProblem(ex, ct))
+            {
+                // The playlist keeps Jellyfin's own collage.
+            }
+        }
+    }
+
+    /// <summary>Where a downloaded cover is kept.</summary>
+    public static string CoverPath(string folder, string playlistName) =>
+        Path.Combine(folder, "covers", PlaylistCovers.Slug(playlistName) + ".jpg");
+
+    private static async Task SaveAsync(string path, byte[] content, CancellationToken ct)
+    {
+        var temp = path + ".tmp";
+        await File.WriteAllBytesAsync(temp, content, ct).ConfigureAwait(false);
+        File.Move(temp, path, overwrite: true);
     }
 
     /// <summary>File keys look like "star-wars-release-order": nothing that could escape the folder.</summary>

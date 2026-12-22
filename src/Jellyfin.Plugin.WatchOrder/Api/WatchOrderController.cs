@@ -46,7 +46,7 @@ public class WatchOrderController : ControllerBase
         var lists = new List<WatchOrderList>();
         if (config.EnableArrowverse && arrowverse is not null)
         {
-            lists.Add(new WatchOrderList(ArrowverseSource.PlaylistName, arrowverse.Items) { Description = ArrowverseSource.Description });
+            lists.Add(ArrowverseSource.Build(arrowverse.Items));
         }
 
         if (mcu is not null)
@@ -60,8 +60,8 @@ public class WatchOrderController : ControllerBase
         var builtIn = SyncPlaylistsTask.EnabledBuiltInLists(config).ToList();
         lists.AddRange(builtIn);
 
-        var matcher = new LibraryMatcher(_libraryManager, config.SeriesAliases);
-        var report = MissingReport.Build(lists, matcher.Match, matcher.HasSeries, arrowverse?.SavedUtc, mcu?.SavedUtc);
+        var matcher = new LibraryMatcher(_libraryManager, config.SeriesAliases, IdStore.Load(BuiltInLists.DownloadFolder));
+        var report = MissingReport.Build(lists.Select(matcher.Resolve).ToList(), matcher.Match, matcher.HasSeries, arrowverse?.SavedUtc, mcu?.SavedUtc);
 
         // Built-in lists need no sync to be checked, so they count as data too.
         return builtIn.Count > 0 && !report.HasData

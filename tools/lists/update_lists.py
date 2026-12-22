@@ -9,6 +9,8 @@ For every built-in list (src/Jellyfin.Plugin.WatchOrder/Lists/*.txt):
 A show can be pre-registered before it premieres by adding just its '@ Show (year)' line where
 it belongs (and its TheTVDB slug to shows.json); its episodes then flow in automatically.
 Both also get:
+  - new films and series of franchises tracked in franchises.json (see franchises.py): 'auto' lists
+    by themselves, 'ongoing' lists as a report, since a hand-made order needs a person;
   - new full-length Season 0 specials (aired in the last 120 days, 40+ minutes, not a concert/
     documentary/behind-the-scenes entry) of shows whose specials the list already uses;
   - due 'upcoming: movie: Title (YYYY-MM-DD) [| alt: Other Title] [| after: Some Movie]' lines,
@@ -31,12 +33,17 @@ import urllib.request
 from datetime import date, datetime, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import franchises  # noqa: E402
+import ids  # noqa: E402
+import nitrate  # noqa: E402
 import tvdb  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 LISTS = os.path.join(ROOT, "src", "Jellyfin.Plugin.WatchOrder", "Lists")
 CONFIG = json.load(open(os.path.join(os.path.dirname(__file__), "shows.json"), encoding="utf-8"))
 CODE = re.compile(r"^S(\d+)E(\d+)(?:-(?:S(\d+))?E(\d+))?$", re.I)
+# "S01E01-E15 | tvdb: S01E01-E13", "movie: ... | tvdb: Some Show (2001) S00E02": the same episodes as TheTVDB numbers them.
+TVDB_PART = re.compile(r"\|\s*tvdb:\s*(?:(\S.*?)\s+)?(S\d+E\d+[^|\s]*)\s*$", re.I)
 UPCOMING = re.compile(r"^upcoming:\s*(movie:\s*)?(.+?)\s*\((\d{4})(?:-(\d{2})-(\d{2}))?\)\s*((?:\|.*)?)$", re.I)
 SPECIALS_LOOKBACK_DAYS = 120
 
@@ -70,7 +77,8 @@ class ListFile:
         return next((l.split(":", 1)[1].strip() for l in self.lines if l.startswith(key + ":")), None)
 
     def scan(self):
-        """shows (in order), codes per show, and where each show's next episodes go: after its
+        """shows (in order), codes per show (as TheTVDB numbers them, since that's what new episodes
+        are compared with), and where each show's next episodes go: after its
         last code line, or right after its '@' line if it has no episodes yet (a show
         pre-registered before it premieres)."""
         shows, have, last = [], {}, {}
@@ -83,7 +91,11 @@ class ListFile:
                     shows.append(show)
                     have[show] = set()
                     last[show] = i
-            elif (m := CODE.match(s)) and show:
+            elif (m := CODE.match(s.split("|")[0].strip())) and show:
+                if other := TVDB_PART.search(s):
+                    if other[1] and other[1] != show:
+                        continue  # numbered under another show there
+                    m = CODE.match(other[2])
                 season, first = int(m[1]), int(m[2])
                 for e in range(first, (int(m[4]) if m[4] else first) + 1):
                     have[show].add((season, e))
@@ -197,7 +209,8 @@ def process(lf, today, partial, changes, notes):
         opts = [p.strip() for p in m[6].split("|") if p.strip()]
         alts = [o.split(":", 1)[1].strip() for o in opts if o.lower().startswith("alt:")]
         after = next((o.split(":", 1)[1].strip() for o in opts if o.lower().startswith("after:")), "end")
-        movie_line = f"movie: {title} ({due.year})" + "".join(f" | {a}" for a in alts)
+        known_ids = [o for o in opts if re.match(r"(?:tmdb|imdb|nitrate):", o, re.I)]
+        movie_line = f"movie: {title} ({due.year})" + "".join(f" | {a}" for a in alts + known_ids)
         del lf.lines[i]
         lf.changed = True
         if mode == "auto" or after.lower() == "end":
@@ -223,10 +236,19 @@ def main():
     today = date.fromisoformat(args.today)
 
     changes, report = [], []
-    for name in sorted(os.listdir(LISTS)):
-        if not name.endswith(".txt"):
-            continue
-        lf = ListFile(os.path.join(LISTS, name))
+    files = {name[:-4]: ListFile(os.path.join(LISTS, name)) for name in sorted(os.listdir(LISTS)) if name.endswith(".txt")}
+
+    # New films and series of tracked franchises first, so a new series' episodes are added below.
+    notes = []
+    shows = franchises.new_titles(files.__getitem__, today, changes, notes)
+    if shows:
+        CONFIG.update(shows)
+        if not args.dry_run:
+            franchises.save(franchises.SHOWS, shows)
+    if notes:
+        report.append("### New titles in tracked franchises\n" + "\n".join(f"- {n}" for n in notes))
+
+    for lf in files.values():
         if lf.field("updates") not in ("auto", "ongoing"):
             continue
         notes = []
@@ -235,6 +257,14 @@ def main():
             lf.save()
         if notes:
             report.append(f"### {lf.field('playlist')}\n" + "\n".join(f"- {n}" for n in notes))
+
+    notes = nitrate.check(LISTS, today, CONFIG.get("partial", {}))
+    if notes:
+        report.append("### Numbering that no longer matches the Nitrate database\n" + "\n".join(f"- {n}" for n in notes))
+
+    # Ids for shows and guide movies that don't have them yet (a file change of its own).
+    if ids.refresh(today, CONFIG["slugs"], save=not args.dry_run):
+        changes.append("- Database ids: added new shows or movies")
 
     body = []
     if changes:
