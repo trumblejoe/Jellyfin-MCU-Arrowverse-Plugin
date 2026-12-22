@@ -166,11 +166,23 @@ public sealed partial class LibraryMatcher
             return list;
         }
 
-        // One answer per show, from all its lines: one season alone may not tell.
-        var tvdb = both
-            .GroupBy(b => b.Nitrate[0] is var e && e.IsEpisode ? (e.SeriesName, e.SeriesYear) : (e.MovieTitle, e.Year))
-            .Where(g => UsesTvdb(g.SelectMany(b => b.Nitrate).ToList(), g.SelectMany(b => b.Tvdb).ToList()))
-            .SelectMany(g => g).ToHashSet();
+        // One answer per show, from all its lines: one season alone may not tell. Its specials get
+        // their own, since they're often numbered from elsewhere; if they don't tell, they go with the rest.
+        var tvdb = new HashSet<TwoNumberings>();
+        foreach (var show in both.GroupBy(b => b.Nitrate[0] is var e && e.IsEpisode ? (e.SeriesName, e.SeriesYear) : (e.MovieTitle, e.Year)))
+        {
+            bool? regular = null;
+            foreach (var part in show.GroupBy(b => b.Tvdb.All(e => e.Season == 0)).OrderBy(p => p.Key))
+            {
+                var uses = UsesTvdb(part.SelectMany(b => b.Nitrate).ToList(), part.SelectMany(b => b.Tvdb).ToList(), regular);
+                regular = uses;
+                if (uses)
+                {
+                    tvdb.UnionWith(part);
+                }
+            }
+        }
+
         var entries = new List<WatchOrderEntry>();
         foreach (var e in list.Entries)
         {
@@ -187,7 +199,7 @@ public sealed partial class LibraryMatcher
         return list with { Entries = entries };
     }
 
-    private bool UsesTvdb(List<WatchOrderEntry> nitrate, List<WatchOrderEntry> tvdb)
+    private bool UsesTvdb(List<WatchOrderEntry> nitrate, List<WatchOrderEntry> tvdb, bool? regular)
     {
         if (!nitrate[0].IsEpisode)
         {
@@ -204,7 +216,7 @@ public sealed partial class LibraryMatcher
         var identified = show.TryGetProviderId(DatabaseIds.NitrateProvider, out var nitrateId) && !string.IsNullOrWhiteSpace(nitrateId);
         if (theirs.All(p => p.Season == 0))
         {
-            return theirs.Except(ours).Any(_episodes.ContainsKey) || !identified;
+            return theirs.Except(ours).Any(_episodes.ContainsKey) || (regular ?? !identified);
         }
 
         // Episodes only one numbering has settle it. Specials don't: a number there can be anything.

@@ -19,6 +19,8 @@ changelog: >
     New lists: Avatar: The Last Airbender, The Conjuring, DCEU, Final Destination, Indiana Jones,
     John Wick, Jurassic Park, Mad Max, The Matrix, Star Trek and X-Men (release and chronological),
     James Bond, Mission: Impossible, Rocky & Creed, The Boys, and Star Wars Machete.
+    Lists follow the Nitrate Metadata DB's numbering, where a two-part episode is two episodes; where
+    TheTVDB counts differently, each sync uses the numbers your files have, show by show.
     Fixes: numbering of Legends of Tomorrow season 5 and Stargirl season 1 in the Arrowverse
     playlist, The Book of Boba Fett's place in Star Wars Chronological, one more movie in DCAU Release.
   1.4.0.0 - Status line on the settings page (last sync, guide changes, list updates); option to

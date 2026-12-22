@@ -92,4 +92,12 @@ public class NumberingTests
         Assert.Equal("film", Codes(list, [show], Eps(show, 0, 2), film));
         Assert.Equal("film", Codes(list, [show], []));
     }
+
+    [Fact]
+    public void Specials_can_be_numbered_unlike_the_rest_of_the_show()
+    {
+        var show = Show("Show A");
+
+        Assert.Equal("A1x1 A1x2 A1x3 A1x4 film A2x1 A2x2 A0x5", Codes(List, [show], Eps(show, 1, 4).Concat(Eps(show, 0, 5))));
+    }
 }

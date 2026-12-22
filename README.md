@@ -124,7 +124,7 @@ releases, or between releases if a **Backup data URL** is set (see
 | Avatar Release | James Cameron's Avatar films (release order is also story order) |
 | Avatar: The Last Airbender Release / Chronological | The animated Avatar series and film, in release order and in story order; the live-action remakes are left out |
 | Batman TAS Fan Order | A fan-curated order across Batman: The Animated Series (including its two movies) and The New Batman Adventures; 111 items |
-| Battlestar Galactica Release | The 2003 miniseries, the 2004 series, its webisodes/minisodes, Razor, The Plan, Caprica and Blood & Chrome, by release date; 127 entries (the miniseries and Razor are listed both as movies and as TVDB specials, so either library layout works) |
+| Battlestar Galactica Release | The 2003 miniseries, the 2004 series, its webisodes/minisodes, Razor, The Plan, Caprica and Blood & Chrome, by release date; 102 entries (each webisode series is one special in Nitrate) (the miniseries and Razor are listed both as movies and as TVDB specials, so either library layout works) |
 | Breaking Bad Release | Breaking Bad, Better Call Saul and El Camino, by air date; 126 items |
 | DCAU Release | Every DC Animated Universe series (Batman TAS, Superman TAS, The New Batman Adventures, Batman Beyond, Static Shock, The Zeta Project, Justice League and Unlimited) and its 5 movies, by air date; 389 items |
 | DCU Release | DC Studios' DCU in release order, per [JustWatch's guide](https://guides.justwatch.com/us/james-gunn-dcu-in-order) (Sept 2026); 35 items. Needs updating as new titles release |
