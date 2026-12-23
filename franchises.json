@@ -1,0 +1,7852 @@
+{
+  "source": "https://thetvdb.com/lists",
+  "franchises": [
+    {
+      "slug": "marvel-cinematic-universe",
+      "name": "Marvel Cinematic Universe",
+      "titles": 87,
+      "favorites": 282,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "MCU playlists"
+      ]
+    },
+    {
+      "slug": "star-wars",
+      "name": "Star Wars Franchise",
+      "titles": 49,
+      "favorites": 116,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "star-wars-release-order",
+        "star-wars-chronological"
+      ]
+    },
+    {
+      "slug": "arrowverse",
+      "name": "Arrowverse",
+      "titles": 10,
+      "favorites": 97,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "Arrowverse playlist"
+      ]
+    },
+    {
+      "slug": "james-bond",
+      "name": "James Bond Franchise",
+      "titles": 25,
+      "favorites": 90,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "james-bond-release-order"
+      ]
+    },
+    {
+      "slug": "harry-potter",
+      "name": "Harry Potter Franchise",
+      "titles": 11,
+      "favorites": 88,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "wizarding-world-release-order",
+        "wizarding-world-chronological"
+      ]
+    },
+    {
+      "slug": "star-trek",
+      "name": "Star Trek: Original Timeline",
+      "titles": 23,
+      "favorites": 88,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "star-trek-release-order",
+        "star-trek-chronological"
+      ]
+    },
+    {
+      "slug": "matrix",
+      "name": "The Matrix Franchise",
+      "titles": 5,
+      "favorites": 77,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "matrix-release-order",
+        "matrix-chronological"
+      ]
+    },
+    {
+      "slug": "back-to-the-future",
+      "name": "Back to the Future Franchise",
+      "titles": 4,
+      "favorites": 66,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "alien-franchise",
+      "name": "Alien Franchise",
+      "titles": 12,
+      "favorites": 63,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "alien-predator-release-order",
+        "alien-predator-chronological"
+      ]
+    },
+    {
+      "slug": "indiana-jones",
+      "name": "Indiana Jones Franchise",
+      "titles": 6,
+      "favorites": 54,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "indiana-jones-release-order",
+        "indiana-jones-chronological"
+      ]
+    },
+    {
+      "slug": "mission-impossible",
+      "name": "Mission: Impossible Franchise",
+      "titles": 8,
+      "favorites": 54,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "mission-impossible-release-order"
+      ]
+    },
+    {
+      "slug": "x-men",
+      "name": "X-Men Franchise",
+      "titles": 13,
+      "favorites": 50,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "x-men-release-order",
+        "x-men-chronological"
+      ]
+    },
+    {
+      "slug": "spider-man",
+      "name": "Spider-Man Franchise",
+      "titles": 3,
+      "favorites": 49,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "dc-extended-universe",
+      "name": "DC Extended Universe",
+      "titles": 17,
+      "favorites": 48,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "dceu-release-order",
+        "dceu-chronological"
+      ]
+    },
+    {
+      "slug": "men-in-black",
+      "name": "Men in Black Franchise",
+      "titles": 4,
+      "favorites": 48,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "fast-and-furious",
+      "name": "The Fast & The Furious Franchise",
+      "titles": 13,
+      "favorites": 46,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "fast-and-furious-release-order",
+        "fast-and-furious-chronological"
+      ]
+    },
+    {
+      "slug": "the-walking-dead",
+      "name": "The Walking Dead Franchise",
+      "titles": 7,
+      "favorites": 43,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "transformers-film",
+      "name": "Transformers: Film Franchise",
+      "titles": 6,
+      "favorites": 42,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "transformers-release-order",
+        "transformers-chronological"
+      ]
+    },
+    {
+      "slug": "breaking-bad",
+      "name": "Breaking Bad Franchise",
+      "titles": 3,
+      "favorites": 39,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "breaking-bad-release-order"
+      ]
+    },
+    {
+      "slug": "deadpool",
+      "name": "Deadpool Franchise",
+      "titles": 5,
+      "favorites": 39,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "die-hard",
+      "name": "Die Hard Franchise",
+      "titles": 5,
+      "favorites": 39,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "predator",
+      "name": "Predator Franchise",
+      "titles": 9,
+      "favorites": 38,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "alien-predator-release-order",
+        "alien-predator-chronological"
+      ]
+    },
+    {
+      "slug": "the-lord-of-the-rings",
+      "name": "The Lord of the Rings Franchise",
+      "titles": 6,
+      "favorites": 36,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "middle-earth-release-order",
+        "middle-earth-chronological"
+      ]
+    },
+    {
+      "slug": "eastrail-177-trilogy",
+      "name": "The Eastrail 177 Trilogy",
+      "titles": 3,
+      "favorites": 33,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ghostbusters",
+      "name": "Ghostbusters Franchise",
+      "titles": 8,
+      "favorites": 32,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "man-of-steel",
+      "name": "Man of Steel Franchise",
+      "titles": 3,
+      "favorites": 31,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "babylon-5",
+      "name": "Babylon 5 Franchise",
+      "titles": 5,
+      "favorites": 29,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bourne",
+      "name": "Bourne Franchise",
+      "titles": 6,
+      "favorites": 27,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "john-wick",
+      "name": "John Wick Franchise",
+      "titles": 6,
+      "favorites": 26,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "john-wick-release-order",
+        "john-wick-chronological"
+      ]
+    },
+    {
+      "slug": "terminator",
+      "name": "Terminator Franchise",
+      "titles": 8,
+      "favorites": 26,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "guardians-of-the-galaxy",
+      "name": "Guardians of the Galaxy Franchise",
+      "titles": 5,
+      "favorites": 24,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "avengers",
+      "name": "Avengers Franchise",
+      "titles": 6,
+      "favorites": 23,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "blade-runner",
+      "name": "Blade Runner Franchise",
+      "titles": 7,
+      "favorites": 23,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "jurassic-park",
+      "name": "Jurassic Park Franchise",
+      "titles": 9,
+      "favorites": 21,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "jurassic-park-release-order",
+        "jurassic-park-chronological"
+      ]
+    },
+    {
+      "slug": "kingsman",
+      "name": "Kingsman Franchise",
+      "titles": 3,
+      "favorites": 21,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "doctor-who",
+      "name": "Whoniverse",
+      "titles": 11,
+      "favorites": 21,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "dark-knight-trilogy",
+      "name": "Dark Knight Trilogy",
+      "titles": 3,
+      "favorites": 19,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "jag-ncis",
+      "name": "JAG / NCIS Franchise",
+      "titles": 8,
+      "favorites": 19,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "transformersg1",
+      "name": "Transformers: Generation 1 Franchise",
+      "titles": 5,
+      "favorites": 19,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "nightmare-on-elm-street",
+      "name": "A Nightmare on Elm Street Franchise",
+      "titles": 8,
+      "favorites": 18,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "iron-man",
+      "name": "Iron Man Franchise",
+      "titles": 3,
+      "favorites": 18,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "night-at-the-museum",
+      "name": "Night at the Museum Franchise",
+      "titles": 3,
+      "favorites": 18,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "pirates-of-the-caribbean",
+      "name": "Pirates of the Caribbean Franchise",
+      "titles": 6,
+      "favorites": 18,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "batman",
+      "name": "Batman Franchise",
+      "titles": 4,
+      "favorites": 17,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "planet-of-the-apes",
+      "name": "Planet of the Apes Franchise",
+      "titles": 6,
+      "favorites": 17,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hunger-games",
+      "name": "The Hunger Games Franchise",
+      "titles": 5,
+      "favorites": 17,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "hunger-games-release-order",
+        "hunger-games-chronological"
+      ]
+    },
+    {
+      "slug": "cloverfield",
+      "name": "Cloverfield Franchise",
+      "titles": 3,
+      "favorites": 16,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "godfather",
+      "name": "Godfather Franchise",
+      "titles": 3,
+      "favorites": 16,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "da-vinci-code",
+      "name": "Da Vinci Code Franchise",
+      "titles": 3,
+      "favorites": 15,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "oceans-eleven",
+      "name": "Ocean's Eleven Franchise",
+      "titles": 3,
+      "favorites": 15,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "resident-evil",
+      "name": "Resident Evil Franchise",
+      "titles": 6,
+      "favorites": 15,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "rocky",
+      "name": "Rocky Franchise",
+      "titles": 10,
+      "favorites": 15,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "rocky-release-order"
+      ]
+    },
+    {
+      "slug": "rush-hour",
+      "name": "Rush Hour Franchise",
+      "titles": 3,
+      "favorites": 15,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "taken",
+      "name": "Taken Franchise",
+      "titles": 3,
+      "favorites": 15,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "best-shows-of-2020",
+      "name": "TheTVDB’s Best Shows of 2020",
+      "titles": 40,
+      "favorites": 15,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "toy-story",
+      "name": "Toy Story Franchise",
+      "titles": 7,
+      "favorites": 15,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "twilight",
+      "name": "Twilight Franchise",
+      "titles": 5,
+      "favorites": 15,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ice-age",
+      "name": "Ice Age Franchise",
+      "titles": 6,
+      "favorites": 14,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "independence-day",
+      "name": "Independence Day Franchise",
+      "titles": 2,
+      "favorites": 14,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "saw",
+      "name": "Saw Franchise",
+      "titles": 10,
+      "favorites": 14,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "sherlock-holmes",
+      "name": "Sherlock Holmes Franchise",
+      "titles": 3,
+      "favorites": 14,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "lara-croft",
+      "name": "Lara Croft Franchise",
+      "titles": 2,
+      "favorites": 13,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "red",
+      "name": "RED Franchise",
+      "titles": 2,
+      "favorites": 13,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-expendables",
+      "name": "The Expendables Franchise",
+      "titles": 3,
+      "favorites": 13,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-vampire-diaries",
+      "name": "The Vampire Diaries Franchise",
+      "titles": 3,
+      "favorites": 13,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "wonder-woman",
+      "name": "Wonder Woman Franchise",
+      "titles": 2,
+      "favorites": 13,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "9-1-1",
+      "name": "9-1-1 Franchise",
+      "titles": 3,
+      "favorites": 12,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "beverly-hills-cop",
+      "name": "Beverly Hills Cop Franchise",
+      "titles": 4,
+      "favorites": 12,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "fantastic-four",
+      "name": "Fantastic Four Franchise",
+      "titles": 2,
+      "favorites": 12,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "futurama",
+      "name": "Futurama Franchise",
+      "titles": 6,
+      "favorites": 12,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "herbie",
+      "name": "Herbie Franchise",
+      "titles": 5,
+      "favorites": 12,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "home-alone",
+      "name": "Home Alone Franchise",
+      "titles": 6,
+      "favorites": 12,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "mummy",
+      "name": "Mummy Franchise",
+      "titles": 4,
+      "favorites": 12,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "wolverine",
+      "name": "Wolverine Franchise",
+      "titles": 3,
+      "favorites": 12,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "dick-wolf-fbi",
+      "name": "Dick Wolf's FBI Franchise",
+      "titles": 4,
+      "favorites": 11,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "halloween",
+      "name": "Halloween Franchise",
+      "titles": 11,
+      "favorites": 11,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hangover",
+      "name": "Hangover Franchise",
+      "titles": 3,
+      "favorites": 11,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "meet-the-parents",
+      "name": "Meet the Parents Franchise",
+      "titles": 3,
+      "favorites": 11,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "police-academy",
+      "name": "Police Academy Franchise",
+      "titles": 9,
+      "favorites": 11,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "rambo",
+      "name": "Rambo Franchise",
+      "titles": 5,
+      "favorites": 11,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "stargate",
+      "name": "Stargate Franchise",
+      "titles": 8,
+      "favorites": 11,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "zombieland",
+      "name": "Zombieland Franchise",
+      "titles": 2,
+      "favorites": 11,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bad-boys",
+      "name": "Bad Boys Franchise",
+      "titles": 4,
+      "favorites": 10,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "friday-the-13th",
+      "name": "Friday the 13th Franchise",
+      "titles": 12,
+      "favorites": 10,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "lethal-weapon",
+      "name": "Lethal Weapon",
+      "titles": 4,
+      "favorites": 10,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "monsterverse",
+      "name": "MonsterVerse",
+      "titles": 7,
+      "favorites": 10,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "national-lampoon-s-vacation",
+      "name": "National Lampoon's Vacation Franchise",
+      "titles": 6,
+      "favorites": 10,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "pink-panther",
+      "name": "Pink Panther Franchise",
+      "titles": 11,
+      "favorites": 10,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "speed",
+      "name": "Speed Franchise",
+      "titles": 2,
+      "favorites": 10,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "xxx",
+      "name": "xXx Franchise",
+      "titles": 3,
+      "favorites": 10,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "21-jump-street",
+      "name": "21 Jump Street Franchise",
+      "titles": 4,
+      "favorites": 9,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "cars",
+      "name": "Cars Franchise",
+      "titles": 7,
+      "favorites": 9,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "dirty-harry",
+      "name": "Dirty Harry Franchise",
+      "titles": 5,
+      "favorites": 9,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "divergent",
+      "name": "Divergent Franchise",
+      "titles": 3,
+      "favorites": 9,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "jumanji",
+      "name": "Jumanji Franchise",
+      "titles": 5,
+      "favorites": 9,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "madagascar",
+      "name": "Madagascar Franchise",
+      "titles": 4,
+      "favorites": 9,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "marvels-spider-man",
+      "name": "Marvel's Spider-Man Franchise",
+      "titles": 5,
+      "favorites": 9,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "once-upon-a-time",
+      "name": "Once Upon a Time",
+      "titles": 2,
+      "favorites": 9,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "one-chicago",
+      "name": "One Chicago",
+      "titles": 4,
+      "favorites": 9,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "scream",
+      "name": "Scream Franchise",
+      "titles": 7,
+      "favorites": 9,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-witcher",
+      "name": "The Witcher Franchise",
+      "titles": 3,
+      "favorites": 9,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "thor",
+      "name": "Thor Franchise",
+      "titles": 5,
+      "favorites": 9,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "transporter",
+      "name": "Transporter Franchise",
+      "titles": 5,
+      "favorites": 9,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "underworld",
+      "name": "Underworld Franchise",
+      "titles": 5,
+      "favorites": 9,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "veronica-mars",
+      "name": "Veronica Mars",
+      "titles": 2,
+      "favorites": 9,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "alice-in-wonderland",
+      "name": "Alice in Wonderland Franchise",
+      "titles": 2,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "american-pie",
+      "name": "American Pie Franchise",
+      "titles": 4,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "austin-powers",
+      "name": "Austin Powers Franchise",
+      "titles": 3,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "battlestar-galactica-reboot",
+      "name": "Battlestar Galactica Reboot Franchise",
+      "titles": 3,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "blues-brothers",
+      "name": "Blues Brothers Franchise",
+      "titles": 2,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "buffyverse",
+      "name": "Buffyverse",
+      "titles": 4,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "captain-america",
+      "name": "Captain America Franchise",
+      "titles": 5,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "dc-animated-universe",
+      "name": "DC Animated Universe",
+      "titles": 13,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "fallen",
+      "name": "Fallen Franchise",
+      "titles": 4,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "final-destination",
+      "name": "Final Destination Franchise",
+      "titles": 6,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "final-destination-release-order",
+        "final-destination-chronological"
+      ]
+    },
+    {
+      "slug": "free-willy",
+      "name": "Free Willy Franchise",
+      "titles": 5,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "game-of-thrones",
+      "name": "Game of Thrones Franchise",
+      "titles": 3,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "grease",
+      "name": "Grease Franchise",
+      "titles": 3,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hotel-transylvania",
+      "name": "Hotel Transylvania Franchise",
+      "titles": 6,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "monsters-inc",
+      "name": "Monsters, Inc. Franchise",
+      "titles": 5,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "robocop",
+      "name": "RoboCop Franchise",
+      "titles": 3,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "sony-s-marvel-universe",
+      "name": "Sony’s Marvel Universe",
+      "titles": 6,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "superman",
+      "name": "Superman Franchise",
+      "titles": 7,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-amazing-spider-man",
+      "name": "The Amazing Spider-Man Franchise",
+      "titles": 2,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "riddick",
+      "name": "The Chronicles of Riddick Franchise",
+      "titles": 6,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-lion-king",
+      "name": "The Lion King Franchise",
+      "titles": 3,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-maze-runner",
+      "name": "The Maze Runner Franchise",
+      "titles": 3,
+      "favorites": 8,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ace-ventura",
+      "name": "Ace Ventura Franchise",
+      "titles": 2,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "american-horror-story",
+      "name": "American Horror Story Franchise",
+      "titles": 2,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ant-man",
+      "name": "Ant-Man Franchise",
+      "titles": 3,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "aurora-teagarden-mysteries",
+      "name": "Aurora Teagarden Mysteries Franchise",
+      "titles": 21,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "blade",
+      "name": "Blade Franchise",
+      "titles": 3,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "butterfly-effect",
+      "name": "Butterfly Effect Franchise",
+      "titles": 2,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "csi-crime-scene-investigation",
+      "name": "CSI Franchise",
+      "titles": 6,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "crank",
+      "name": "Crank Franchise",
+      "titles": 2,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "criminal-minds",
+      "name": "Criminal Minds Franchise",
+      "titles": 3,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "despicable-me",
+      "name": "Despicable Me Franchise",
+      "titles": 5,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "disney-channel-original-movies",
+      "name": "Disney Channel Original Movies",
+      "titles": 115,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "finding-nemo",
+      "name": "Finding Nemo",
+      "titles": 2,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "friends",
+      "name": "Friends Franchise",
+      "titles": 3,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ghost-rider",
+      "name": "Ghost Rider Franchise",
+      "titles": 2,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "godzilla",
+      "name": "Godzilla Franchise",
+      "titles": 4,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hellraiser",
+      "name": "Hellraiser Franchise",
+      "titles": 11,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "it",
+      "name": "It Franchise",
+      "titles": 3,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "kick-ass",
+      "name": "Kick-Ass Franchise",
+      "titles": 2,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "maleficent",
+      "name": "Maleficent Franchise",
+      "titles": 2,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "marvels-defenders",
+      "name": "Marvel’s Defenders Franchise",
+      "titles": 5,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "now-you-see-me",
+      "name": "Now You See Me Franchise",
+      "titles": 2,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "pacific-rim",
+      "name": "Pacific Rim Franchise",
+      "titles": 2,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "power",
+      "name": "Power Franchise",
+      "titles": 4,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "shaft",
+      "name": "Shaft Franchise",
+      "titles": 6,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "shrek",
+      "name": "Shrek Franchise",
+      "titles": 7,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "sin-city",
+      "name": "Sin City Franchise",
+      "titles": 2,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "sons-of-anarchy",
+      "name": "Sons of Anarchy Franchise",
+      "titles": 3,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "step-up",
+      "name": "Step Up Franchise",
+      "titles": 5,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ted",
+      "name": "Ted Franchise",
+      "titles": 3,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-naked-gun",
+      "name": "The Naked Gun Franchise",
+      "titles": 4,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-x-files",
+      "name": "The X-Files Franchise",
+      "titles": 5,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "tremors",
+      "name": "Tremors Franchise",
+      "titles": 8,
+      "favorites": 7,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "2001",
+      "name": "2001 Franchise",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "a-quiet-place",
+      "name": "A Quiet Place Franchise",
+      "titles": 3,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "addams-family",
+      "name": "Addams Family Franchise",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "airplane",
+      "name": "Airplane Franchise",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "alien-vs-predator",
+      "name": "Alien vs. Predator",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "alien-predator-release-order",
+        "alien-predator-chronological"
+      ]
+    },
+    {
+      "slug": "bad-moms",
+      "name": "Bad Moms Franchise",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bad-santa",
+      "name": "Bad Santa Franchise",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "battlestar-galactica",
+      "name": "Battlestar Galactica Franchise",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bionic",
+      "name": "Bionic Franchise",
+      "titles": 5,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "cocoon",
+      "name": "Cocoon Franchise",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "dc-animated-movie-universe",
+      "name": "DC Animated Movie Universe",
+      "titles": 23,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "death-race-reboot",
+      "name": "Death Race Reboot Franchise",
+      "titles": 4,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "deep-blue-sea",
+      "name": "Deep Blue Sea Franchise",
+      "titles": 3,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "dune",
+      "name": "Duniverse",
+      "titles": 4,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "escape-plan",
+      "name": "Escape Plan Franchise",
+      "titles": 3,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "firefly",
+      "name": "Firefly Franchise",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "frozen",
+      "name": "Frozen Franchise",
+      "titles": 5,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "fugitive",
+      "name": "Fugitive Franchise",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "grown-ups",
+      "name": "Grown Ups Franchise",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hannibal-lecter",
+      "name": "Hannibal Lecter Franchise",
+      "titles": 4,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "highlander",
+      "name": "Highlander Franchise",
+      "titles": 9,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "jack-ryan",
+      "name": "Jack Ryan Franchise",
+      "titles": 7,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "johnny-english",
+      "name": "Johnny English Franchise",
+      "titles": 3,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "law-and-order",
+      "name": "Law & Order Franchise",
+      "titles": 14,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "legally-blonde",
+      "name": "Legally Blonde Franchise",
+      "titles": 5,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "machete",
+      "name": "Machete Franchise",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "mad-max",
+      "name": "Mad Max Franchise",
+      "titles": 5,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "mad-max-release-order",
+        "mad-max-chronological"
+      ]
+    },
+    {
+      "slug": "mask",
+      "name": "Mask Franchise",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "minions",
+      "name": "Minions Franchise",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "neighbors",
+      "name": "Neighbors Franchise",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "pitch-perfect",
+      "name": "Pitch Perfect Franchise",
+      "titles": 4,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "pixar-sparkshorts",
+      "name": "Pixar SparkShorts",
+      "titles": 11,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "scary-movie",
+      "name": "Scary Movie Franchise",
+      "titles": 5,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "shanghai-noon",
+      "name": "Shanghai Noon Franchise",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "smokey-and-the-bandit",
+      "name": "Smokey and the Bandit Franchise",
+      "titles": 3,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "sniper",
+      "name": "Sniper Franchise",
+      "titles": 12,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "sword-art-online",
+      "name": "Sword Art Online",
+      "titles": 5,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "texas-chainsaw-massacre",
+      "name": "Texas Chainsaw Massacre Franchise",
+      "titles": 3,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-conjuring",
+      "name": "The Conjuring Franchise",
+      "titles": 8,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "conjuring-release-order",
+        "conjuring-chronological"
+      ]
+    },
+    {
+      "slug": "the-incredibles",
+      "name": "The Incredibles Franchise",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "santa-clause",
+      "name": "The Santa Clause Franchise",
+      "titles": 4,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-secret-life-of-pets",
+      "name": "The Secret Life of Pets Franchise",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-shining",
+      "name": "The Shining Franchise",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "shondaverse",
+      "name": "The Shondaverse",
+      "titles": 4,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "tron",
+      "name": "Tron Franchise",
+      "titles": 2,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "westworld",
+      "name": "Westworld Franchise",
+      "titles": 3,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "yellowstone",
+      "name": "Yellowstone Franchise",
+      "titles": 6,
+      "favorites": 6,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "48-hrs",
+      "name": "48 Hrs. Franchise",
+      "titles": 2,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "alex-cross",
+      "name": "Alex Cross",
+      "titles": 3,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "annabelle",
+      "name": "Annabelle",
+      "titles": 3,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "beyblade",
+      "name": "Beyblade Franchise",
+      "titles": 8,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bruce-almighty",
+      "name": "Bruce Almighty Franchise",
+      "titles": 2,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "cheaper-by-the-dozen",
+      "name": "Cheaper by the Dozen Franchise",
+      "titles": 2,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "cheech-chong",
+      "name": "Cheech & Chong Franchise",
+      "titles": 4,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "conan",
+      "name": "Conan Franchise",
+      "titles": 2,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "dexter",
+      "name": "Dexter Franchise",
+      "titles": 4,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "doctor-dolittle",
+      "name": "Doctor Dolittle Franchise",
+      "titles": 3,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "dune-syfy",
+      "name": "Dune (SyFy)",
+      "titles": 2,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "el-mariachi",
+      "name": "El Mariachi Franchise",
+      "titles": 3,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "fear-street",
+      "name": "Fear Street Trilogy",
+      "titles": 3,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "g-i-joe",
+      "name": "G.I. Joe Franchise",
+      "titles": 3,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "good-witch",
+      "name": "Good Witch Franchise",
+      "titles": 13,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "how-to-train-your-dragon",
+      "name": "How to Train Your Dragon Franchise",
+      "titles": 5,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "jack-reacher",
+      "name": "Jack Reacher Franchise",
+      "titles": 2,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "karate-kid",
+      "name": "Karate Kid Franchise",
+      "titles": 5,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "king-kong",
+      "name": "King Kong Franchise",
+      "titles": 8,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "kung-fu-panda",
+      "name": "Kung Fu Panda Franchise",
+      "titles": 3,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "life-on-mars",
+      "name": "Life on Mars Franchise",
+      "titles": 2,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "muppets",
+      "name": "Muppets Franchise",
+      "titles": 8,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "nutty-professor-reboot",
+      "name": "Nutty Professor Reboot Franchise",
+      "titles": 2,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "omen",
+      "name": "Omen Franchise",
+      "titles": 2,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "pretty-little-liars",
+      "name": "Pretty Little Liars Franchise",
+      "titles": 4,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "rio",
+      "name": "Rio Franchise",
+      "titles": 2,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "scooby-doo",
+      "name": "Scooby-Doo Franchise",
+      "titles": 2,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "sister-act",
+      "name": "Sister Act Franchise",
+      "titles": 2,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "spy-kids",
+      "name": "Spy Kids Franchise",
+      "titles": 6,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "tangled",
+      "name": "Tangled Franchise",
+      "titles": 4,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-librarian",
+      "name": "The Librarian Franchise",
+      "titles": 5,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-mechanic",
+      "name": "The Mechanic Franchise",
+      "titles": 2,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "millenium-trilogy",
+      "name": "The Millenium Trilogy",
+      "titles": 3,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "top-gun",
+      "name": "Top Gun Franchise",
+      "titles": 2,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "under-siege",
+      "name": "Under Siege Franchise",
+      "titles": 2,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "wreck-it-ralph",
+      "name": "Wreck-It Ralph Franchise",
+      "titles": 2,
+      "favorites": 5,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "101-dalmatians",
+      "name": "101 Dalmatians Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "12-rounds",
+      "name": "12 Rounds Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "28-days-later",
+      "name": "28 Days Later Franchise",
+      "titles": 4,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "47-meters-down",
+      "name": "47 Meters Down Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "airport",
+      "name": "Airport Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "are-we-there-yet",
+      "name": "Are We There Yet? Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "armour-of-god",
+      "name": "Armour of God Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "arthur",
+      "name": "Arthur and the Invisibles",
+      "titles": 4,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "8116",
+      "name": "Avatar: The Last Airbender Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "band-of-brothers",
+      "name": "Band of Brothers Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "batman-animated-series",
+      "name": "Batman: The Animated Series Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "beethoven",
+      "name": "Beethoven Franchise",
+      "titles": 8,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bring-it-on",
+      "name": "Bring It On Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "cannonball-run",
+      "name": "Cannonball Run Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "child-s-play",
+      "name": "Child's Play Franchise",
+      "titles": 8,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "children-of-the-corn",
+      "name": "Children of the Corn Franchise",
+      "titles": 10,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "clash-of-the-titans",
+      "name": "Clash of the Titans Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "clerks",
+      "name": "Clerks Franchise",
+      "titles": 4,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "criminal",
+      "name": "Criminal Franchise",
+      "titles": 4,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "crocodile-dundee",
+      "name": "Crocodile Dundee Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "darkman",
+      "name": "Darkman Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "death-wish",
+      "name": "Death Wish Franchise",
+      "titles": 5,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "dragonheart",
+      "name": "Dragonheart Franchise",
+      "titles": 5,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "drunken-master",
+      "name": "Drunken Master Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "exorcist",
+      "name": "Exorcist Franchise",
+      "titles": 5,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "family-guy",
+      "name": "Family Guy Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "fifty-shades-of-grey",
+      "name": "Fifty Shades Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "fletch",
+      "name": "Fletch Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "get-shorty",
+      "name": "Get Shorty Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "grumpy-old-men",
+      "name": "Grumpy Old Men Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "guns-of-navarone",
+      "name": "Guns of Navarone Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "halloween-rob-zombie",
+      "name": "Halloween (Rob Zombie) Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hellboy",
+      "name": "Hellboy Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "heroes",
+      "name": "Heroes Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hitman-agent-47",
+      "name": "Hitman: Agent 47 Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "honey-i-shrunk-the-kids",
+      "name": "Honey I Shrunk the Kids Franchise",
+      "titles": 4,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hulk",
+      "name": "Hulk Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "i-know-what-you-did-last-summer",
+      "name": "I Know What You Did Last Summer Franchise",
+      "titles": 4,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "iron-eagle",
+      "name": "Iron Eagle Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "jaws",
+      "name": "Jaws Franchise",
+      "titles": 4,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "joe-dirt",
+      "name": "Joe Dirt Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "joy-ride",
+      "name": "Joy Ride Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "jungle-book",
+      "name": "Jungle Book Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "kill-bill",
+      "name": "Kill Bill Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "lake-placid",
+      "name": "Lake Placid Franchise",
+      "titles": 5,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "lego",
+      "name": "Lego Franchise",
+      "titles": 4,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "leverage",
+      "name": "Leverage",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "madea",
+      "name": "Madea Franchise",
+      "titles": 11,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "magic-mike",
+      "name": "Magic Mike Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "miss-congeniality",
+      "name": "Miss Congeniality Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "mythbusters",
+      "name": "Mythbusters Franchise",
+      "titles": 4,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "nancy-drew",
+      "name": "Nancy Drew Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "paddington",
+      "name": "Paddington Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "paul-blart-mall-cop",
+      "name": "Paul Blart: Mall Cop Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "peter-pan",
+      "name": "Peter Pan Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "planet-of-the-apes-reboot",
+      "name": "Planet of the Apes Reboot Franchise",
+      "titles": 4,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "poltergeist",
+      "name": "Poltergeist Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "porky-s",
+      "name": "Porky's Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "psycho",
+      "name": "Psycho Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "punisher",
+      "name": "Punisher Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ride-along",
+      "name": "Ride Along Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "sex-and-the-city",
+      "name": "Sex and the City Franchise",
+      "titles": 4,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "sharknado",
+      "name": "Sharknado Franchise",
+      "titles": 6,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "skyline",
+      "name": "Skyline Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "starship-troopers",
+      "name": "Starship Troopers Franchise",
+      "titles": 6,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "suits",
+      "name": "Suits Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "teenage-mutant-ninja-turtles",
+      "name": "Teenage Mutant Ninja Turtles Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-big-bang-theory",
+      "name": "The Big Bang Theory Franchise",
+      "titles": 4,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-equalizer",
+      "name": "The Equalizer Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "good-wife",
+      "name": "The Good Wife Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "grudge",
+      "name": "The Grudge Franchise",
+      "titles": 4,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-purge",
+      "name": "The Purge Franchise",
+      "titles": 6,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-sandlot",
+      "name": "The Sandlot Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-simpsons",
+      "name": "The Simpsons Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-smurfs",
+      "name": "The Smurfs Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "view-askewniverse",
+      "name": "View Askewniverse",
+      "titles": 10,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "vikings",
+      "name": "Vikings Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "walker-texas-ranger",
+      "name": "Walker, Texas Ranger Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "welcome-to-the-blumhouse",
+      "name": "Welcome to the Blumhouse",
+      "titles": 4,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "wizard-of-oz",
+      "name": "Wizard of Oz Franchise",
+      "titles": 3,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "young-guns",
+      "name": "Young Guns Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "zoeys-extraordinary-playlist",
+      "name": "Zoey’s Extraordinary Playlist Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "zoolander",
+      "name": "Zoolander Franchise",
+      "titles": 2,
+      "favorites": 4,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "300",
+      "name": "300 Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "a-cinderella-story",
+      "name": "A Cinderella Story Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "a-fish-called-wanda",
+      "name": "A Fish Called Wanda Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "american-ninja",
+      "name": "American Ninja Franchise",
+      "titles": 5,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "american-pie-presents",
+      "name": "American Pie Presents Franchise",
+      "titles": 5,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "amityville",
+      "name": "Amityville Franchise",
+      "titles": 5,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "anaconda",
+      "name": "Anaconda Franchise",
+      "titles": 4,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "angel",
+      "name": "Angel Franchise",
+      "titles": 4,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "archieverse",
+      "name": "Archieverse",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "Atlantis",
+      "name": "Atlantis Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "barbapapa",
+      "name": "Barbapapa Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "barbershop",
+      "name": "Barbershop Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "basic-instinct",
+      "name": "Basic Instinct Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "below-deck",
+      "name": "Below Deck Franchise",
+      "titles": 6,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "benchwarmers",
+      "name": "Benchwarmers Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "big-momma-s-house",
+      "name": "Big Momma's House Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "billy-jack",
+      "name": "Billy Jack Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "black-stallion",
+      "name": "Black Stallion Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bloodrayne",
+      "name": "BloodRayne Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bones",
+      "name": "Bones Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "boogeyman",
+      "name": "Boogeyman Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bridget-jones",
+      "name": "Bridget Jones Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "carrie",
+      "name": "Carrie Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "carry-on",
+      "name": "Carry On Franchise",
+      "titles": 33,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "chinatown",
+      "name": "Chinatown Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "crow",
+      "name": "Crow Franchise",
+      "titles": 6,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "dead-like-me",
+      "name": "Dead Like Me Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "demon-slayer",
+      "name": "Demon Slayer: Kimetsu no Yaiba Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "descendants",
+      "name": "Descendants Franchise",
+      "titles": 4,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "dolphin-tale",
+      "name": "Dolphin Tale Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "escape-from-new-york",
+      "name": "Escape from New York Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "father-of-the-bride",
+      "name": "Father of the Bride Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "flint",
+      "name": "Flint Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "friday",
+      "name": "Friday Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "fright-night",
+      "name": "Fright Night Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "godzilla-showa-era",
+      "name": "Godzilla Shōwa Era",
+      "titles": 15,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "gourmet-detective",
+      "name": "Gourmet Detective",
+      "titles": 5,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "gremlins",
+      "name": "Gremlins Franchise",
+      "titles": 4,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "halloweentown",
+      "name": "Halloweentown Franchise",
+      "titles": 4,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hawkeye",
+      "name": "Hawkeye Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hercules",
+      "name": "Hercules Franchise",
+      "titles": 4,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "horrible-bosses",
+      "name": "Horrible Bosses Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hostel",
+      "name": "Hostel Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hot-tub-time-machine",
+      "name": "Hot Tub Time Machine Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "house-party",
+      "name": "House Party Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "i-can-only-imagine",
+      "name": "I Can Only Imagine Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "i-spit-on-your-grave",
+      "name": "I Spit on Your Grave Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "internal-affairs",
+      "name": "Infernal Affairs Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "insidious",
+      "name": "Insidious Franchise",
+      "titles": 5,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "into-the-blue",
+      "name": "Into the Blue Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "jackass",
+      "name": "Jackass Franchise",
+      "titles": 9,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "jarhead",
+      "name": "Jarhead Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "jesse-stone",
+      "name": "Jesse Stone Franchise",
+      "titles": 9,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "jingle-all-the-way",
+      "name": "Jingle All the Way Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "kenneth-branagh-s-hercule-poirot",
+      "name": "Kenneth Branagh's Hercule Poirot Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "kickboxer-reboot",
+      "name": "Kickboxer Reboot Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "letterkenny",
+      "name": "Letterkenny Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "long-way",
+      "name": "Long Way Franchise",
+      "titles": 4,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "marthas-vineyard-mysteries",
+      "name": "Martha's Vineyard Mysteries",
+      "titles": 4,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "masters-of-the-universe",
+      "name": "Masters of the Universe Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "mean-girls",
+      "name": "Mean Girls Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "monsters",
+      "name": "Monsters Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "my-big-fat-greek-wedding",
+      "name": "My Big Fat Greek Wedding Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "nanny-mcphee",
+      "name": "Nanny McPhee Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "nash-bridges",
+      "name": "Nash Bridges Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "never-back-down",
+      "name": "Never Back Down Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "oh-god",
+      "name": "Oh, God! Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "oscar-winners-2021",
+      "name": "Oscar Winners 2021",
+      "titles": 15,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ouija",
+      "name": "Ouija Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "Paranormal-Activity",
+      "name": "Paranormal Activity",
+      "titles": 6,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "pet-sematary",
+      "name": "Pet Sematary Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "piranha",
+      "name": "Piranha Franchise",
+      "titles": 5,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "pokemon",
+      "name": "Pokémon Franchise",
+      "titles": 34,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "police-story",
+      "name": "Police Story Franchise",
+      "titles": 7,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "problem-child",
+      "name": "Problem Child Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "psych",
+      "name": "Psych Franchise",
+      "titles": 4,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ray-donovan",
+      "name": "Ray Donovan Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ring",
+      "name": "Ring Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "road-trip",
+      "name": "Road Trip Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "romancing-the-stone",
+      "name": "Romancing the Stone Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "swat",
+      "name": "S.W.A.T. Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "saints-and-soldiers",
+      "name": "Saints and Soldiers Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "saturday-night-fever",
+      "name": "Saturday Night Fever Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "short-circuit",
+      "name": "Short Circuit Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "sicario",
+      "name": "Sicario Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "silent-hill",
+      "name": "Silent Hill Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "sinister",
+      "name": "Sinister Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "south-park",
+      "name": "South Park Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "species",
+      "name": "Species Franchise",
+      "titles": 4,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "stakeout",
+      "name": "Stakeout Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "super-troopers",
+      "name": "Super Troopers Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "taxi",
+      "name": "Taxi Franchise",
+      "titles": 5,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "teen-wolf",
+      "name": "Teen Wolf Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "teen-wolf-2011",
+      "name": "Teen Wolf Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "teenage-mutant-ninja-turtles-reboot",
+      "name": "Teenage Mutant Ninja Turtles Reboot Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-angry-birds-movie",
+      "name": "The Angry Birds Movie Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-babysitter",
+      "name": "The Babysitter Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-blacklist",
+      "name": "The Blacklist Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-fox-and-the-hound",
+      "name": "The Fox and the Hound Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-howling",
+      "name": "The Howling Franchise",
+      "titles": 8,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-kissing-booth",
+      "name": "The Kissing Booth Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-mighty-ducks",
+      "name": "The Mighty Ducks Franchise",
+      "titles": 4,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-real-housewives",
+      "name": "The Real Housewives Franchise (USA)",
+      "titles": 12,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-sopranos",
+      "name": "The Sopranos Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-sting",
+      "name": "The Sting Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-thing",
+      "name": "The Thing Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-true-north-trilogy",
+      "name": "The True North Trilogy",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "three-colours",
+      "name": "Three Colours Franchise",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "three-men-and-a-baby",
+      "name": "Three Men and a Baby Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "unbroken",
+      "name": "Unbroken Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "waiting",
+      "name": "Waiting Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "wayne-s-world",
+      "name": "Wayne's World Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "weekend-at-bernie-s",
+      "name": "Weekend at Bernie's Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "willow",
+      "name": "Willow Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "wise-life",
+      "name": "Wise Life",
+      "titles": 3,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "wrong-turn",
+      "name": "Wrong Turn Franchise",
+      "titles": 5,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "zorro",
+      "name": "Zorro Franchise",
+      "titles": 2,
+      "favorites": 3,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "3-ninjas",
+      "name": "3 Ninjas Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "a-chinese-ghost-story",
+      "name": "A Chinese Ghost Story Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "air-bud",
+      "name": "Air Bud Franchise",
+      "titles": 12,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "air-buddies",
+      "name": "Air Buddies Franchise",
+      "titles": 9,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "alarm-for-cobra-11",
+      "name": "Alarm for Cobra 11",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "all-american",
+      "name": "All American Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "all-dogs-go-to-heaven",
+      "name": "All Dogs Go To Heaven Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "alvin-and-the-chipmunks",
+      "name": "Alvin and the Chipmunks Franchise",
+      "titles": 4,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "americas-got-talent",
+      "name": "America's Got Talent Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "american-graffiti",
+      "name": "American Graffiti Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "american-werewolf",
+      "name": "American Werewolf Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "babe",
+      "name": "Babe Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "babysitting",
+      "name": "Babysitting Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bad-ass",
+      "name": "Bad Ass Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bad-news-bears",
+      "name": "Bad News Bears Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "barbie",
+      "name": "Barbie Franchise",
+      "titles": 41,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "pride-and-prejudice",
+      "name": "Based on Jane Austen’s Pride & Prejudice",
+      "titles": 15,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "before-sunrise",
+      "name": "Before Trilogy",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "belle-de-jour",
+      "name": "Belle de Jour Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "belly",
+      "name": "Belly Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "benji",
+      "name": "Benji Franchise",
+      "titles": 5,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "best-of-the-best",
+      "name": "Best of the Best Franchise",
+      "titles": 4,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "beverly-hills-chihuahua",
+      "name": "Beverly Hills Chihuahua Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "big-lebowski",
+      "name": "Big Lebowski Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bill-and-ted-franchise",
+      "name": "Bill & Ted Franchise",
+      "titles": 4,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "blindspotting",
+      "name": "Blindspotting Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bobs-burgers",
+      "name": "Bob's Burgers Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bon-cop-bad-cop",
+      "name": "Bon Cop Bad Cop Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bratz",
+      "name": "Bratz Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bright-eyed-revenge",
+      "name": "Bright-Eyed Revenge Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "brother-bear",
+      "name": "Brother Bear Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "cabin-fever",
+      "name": "Cabin Fever Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "caddyshack",
+      "name": "Caddyshack Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "camping",
+      "name": "Camping Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "candyman",
+      "name": "Candyman Franchise",
+      "titles": 4,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "carlito-s-way",
+      "name": "Carlito's Way Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "charlies-angels",
+      "name": "Charlie's Angels Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "charlies-angels-expanded",
+      "name": "Charlie’s Angels Franchise — Expanded",
+      "titles": 5,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "cities-of-love",
+      "name": "Cities of Love Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "critters",
+      "name": "Critters Franchise",
+      "titles": 6,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "daddy-day-care",
+      "name": "Daddy Day Care Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "daddys-home",
+      "name": "Daddy's Home Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "days-of-our-lives",
+      "name": "Days of Our Lives Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "death-race",
+      "name": "Death Race Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "deuce-bigelow",
+      "name": "Deuce Bigelow Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "dhoom",
+      "name": "Dhoom Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "district-13",
+      "name": "District 13 Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "donnie-darko",
+      "name": "Donnie Darko Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "eating-out",
+      "name": "Eating Out Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "eddie-felson",
+      "name": "Eddie Felson Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "elf",
+      "name": "Elf Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ernest",
+      "name": "Ernest Franchise",
+      "titles": 12,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "every-which-way-but-loose",
+      "name": "Every Which Way But Loose Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "evil-dead",
+      "name": "Evil Dead Franchise",
+      "titles": 5,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "f-x",
+      "name": "F/X Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "fack-ju-g-hte",
+      "name": "Fack ju Göhte Franchise",
+      "titles": 4,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "feast",
+      "name": "Feast Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "flatliners",
+      "name": "Flatliners Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "flicka",
+      "name": "Flicka Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "fort-boyard",
+      "name": "Fort Boyard Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "frances-got-talent",
+      "name": "France's Got Talent",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "fukrey",
+      "name": "Fukrey Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "godzilla-heisei-era",
+      "name": "Godzilla Heisei Era",
+      "titles": 7,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "godzilla-millennium-era",
+      "name": "Godzilla Millennium Era",
+      "titles": 6,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "godzilla-reiwa-anime",
+      "name": "Godzilla Reiwa Anime Franchise",
+      "titles": 4,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "goodnight-for-justice",
+      "name": "Goodnight for Justice Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "goon",
+      "name": "Goon Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "gossip-girl",
+      "name": "Gossip Girl Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hallmark-countdown-to-christmas",
+      "name": "Hallmark Countdown to Christmas",
+      "titles": 305,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "happy-death-day",
+      "name": "Happy Death Day Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "harold-and-kumar",
+      "name": "Harold & Kumar  Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hatchet",
+      "name": "Hatchet Franchise",
+      "titles": 4,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "henry-fool",
+      "name": "Henry Fool Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "honey",
+      "name": "Honey Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hot-shots",
+      "name": "Hot Shots Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "house",
+      "name": "House Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "how-i-met-your-mother",
+      "name": "How I Met Your Mother Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "huntsman",
+      "name": "Huntsman Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "in-the-name-of-the-king",
+      "name": "In the Name of the King Trilogy",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "jeepers-creepers",
+      "name": "Jeepers Creepers Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "k-9",
+      "name": "K-9 Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "kickboxer",
+      "name": "Kickboxer Franchise",
+      "titles": 5,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "killer-tomatoes",
+      "name": "Killer Tomatoes Franchise",
+      "titles": 5,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "kim-possible",
+      "name": "Kim Possible Franchise",
+      "titles": 4,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "leprechaun",
+      "name": "Leprechaun Franchise",
+      "titles": 7,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "look-who-s-talking",
+      "name": "Look Who's Talking Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "lost-boys",
+      "name": "Lost Boys Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "major-league",
+      "name": "Major League Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "malevolence",
+      "name": "Malevolence Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "max",
+      "name": "Max Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "molly-hartley",
+      "name": "Molly Hartley Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "monty-python",
+      "name": "Monty Python Franchise",
+      "titles": 12,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "mortal-kombat",
+      "name": "Mortal Kombat Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "wild-kingdom",
+      "name": "Mutual of Omaha’s Wild Kingdom Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "my-babysitters-a-vampire",
+      "name": "My Babysitter's a Vampire Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "my-girl",
+      "name": "My Girl Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "narcos",
+      "name": "Narcos Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "nitro",
+      "name": "Nitro Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "no-manches-frida",
+      "name": "No Manches Frida Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "odd-couple",
+      "name": "Odd Couple Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "george-a-romero-s-dead-series",
+      "name": "Of The Dead Franchise",
+      "titles": 6,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "open-season",
+      "name": "Open Season Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "peanuts",
+      "name": "Peanuts Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "pee-wee",
+      "name": "Pee-Wee Herman Franchise",
+      "titles": 6,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "phantasm",
+      "name": "Phantasm Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "pippi-longstocking",
+      "name": "Pippi Longstocking Franchise",
+      "titles": 4,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "pulse",
+      "name": "Pulse Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "pure-country",
+      "name": "Pure Country Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "purple-rain",
+      "name": "Purple Rain Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "representations-of-autism",
+      "name": "Representations of Autism",
+      "titles": 9,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "revenge-of-the-nerds",
+      "name": "Revenge of the Nerds Franchise",
+      "titles": 4,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ripley",
+      "name": "Ripley Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "road-to",
+      "name": "Road To … Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "rugrats-movie",
+      "name": "Rugrats Movie Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "sacrifice",
+      "name": "Sacrifice Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "santa-buddies",
+      "name": "Santa Buddies Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "saved-by-the-bell-franchise",
+      "name": "Saved by the Bell Franchise",
+      "titles": 6,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "see-no-evil",
+      "name": "See No Evil Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "shiloh",
+      "name": "Shiloh Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "silent-night-deadly-night",
+      "name": "Silent Night, Deadly Night Franchise",
+      "titles": 5,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "sing",
+      "name": "Sing Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "smoke",
+      "name": "Smoke Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "sonic-the-hedgehog",
+      "name": "Sonic the Hedgehog Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "space-jam",
+      "name": "Space Jam Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "spider-verse",
+      "name": "Spider-Verse",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "state-property",
+      "name": "State Property Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "stomp-the-yard",
+      "name": "Stomp the Yard Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "stuart-little",
+      "name": "Stuart Little Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "swamp-thing",
+      "name": "Swamp Thing Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "swan-princess",
+      "name": "Swan Princess Franchise",
+      "titles": 10,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "teen-titans",
+      "name": "Teen Titans Franchise",
+      "titles": 5,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "terms-of-endearment",
+      "name": "Terms of Endearment Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "that-70s-show",
+      "name": "That '70s Show Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-act-of-killing",
+      "name": "The Act of Killing Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-addams-family-animated",
+      "name": "The Addams Family - Animation Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-adventures-of-young-indiana-jones",
+      "name": "The Adventures of Young Indiana Jones",
+      "titles": 0,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-baztan-trilogy",
+      "name": "The Baztán Trilogy",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-best-man",
+      "name": "The Best Man Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-boss-baby",
+      "name": "The Boss Baby Franchise",
+      "titles": 8,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-boy",
+      "name": "The Boy Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-condemned",
+      "name": "The Condemned Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-emperors-new-groove",
+      "name": "The Emperor's New Groove Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-fosters",
+      "name": "The Fosters Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-land-before-time",
+      "name": "The Land Before Time Franchise",
+      "titles": 15,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-last-exorcism",
+      "name": "The Last Exorcism Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-man-with-the-iron-fists",
+      "name": "The Man With The Iron Fists Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-marine",
+      "name": "The Marine Franchise",
+      "titles": 6,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-missing",
+      "name": "The Missing Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-nut-job",
+      "name": "The Nut Job Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-princess-and-the-frog",
+      "name": "The Princess and the Frog Franchise",
+      "titles": 1,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-strangers",
+      "name": "The Strangers Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "suicide-squad",
+      "name": "The Suicide Squad Franchise",
+      "titles": 4,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-tonight-show",
+      "name": "The Tonight Show Franchise",
+      "titles": 4,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-trip",
+      "name": "The Trip Franchise",
+      "titles": 4,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "think-like-a-man",
+      "name": "Think Like a Man Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "three-flavours-cornetto-trilogy",
+      "name": "Three Flavours Cornetto Trilogy",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "timecop",
+      "name": "Timecop Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "tinker-bell",
+      "name": "Tinker Bell Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "to-all-the-boys",
+      "name": "To All the Boys Franchise",
+      "titles": 4,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "turner-hooch",
+      "name": "Turner & Hooch Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "usa---land-of-opportunities",
+      "name": "USA - Land of Opportunities Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "unbreakable-kimmy-schmidt",
+      "name": "Unbreakable Kimmy Schmidt Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "undisputed",
+      "name": "Undisputed Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "unfriended",
+      "name": "Unfriended Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "universal-soldier",
+      "name": "Universal Soldier Franchise",
+      "titles": 6,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "up",
+      "name": "Up Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "urban-legend",
+      "name": "Urban Legend Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "v-h-s",
+      "name": "V/H/S Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "vacancy",
+      "name": "Vacancy Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "wandavision",
+      "name": "WandaVision Franchise",
+      "titles": 3,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "white-noise",
+      "name": "White Noise Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "why-did-i-get-married",
+      "name": "Why Did I Get Married Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "wild-things",
+      "name": "Wild Things Franchise",
+      "titles": 4,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "wolf-creek",
+      "name": "Wolf Creek Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "x-men-animated-series",
+      "name": "X-Men: The Animated Series Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "zootopia",
+      "name": "Zootopia Franchise",
+      "titles": 2,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "elite",
+      "name": "Élite Franchise",
+      "titles": 8,
+      "favorites": 2,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "365-days",
+      "name": "365 Days",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "a-christmas-prince",
+      "name": "A Christmas Prince",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "a-haunted-house",
+      "name": "A Haunted House Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "a-journey-to-love",
+      "name": "A Journey to Love",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "a-very-english-scandal",
+      "name": "A Very English Scandal",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "aew-ppv",
+      "name": "AEW Pay-Per-Views",
+      "titles": 35,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "aces-go-places",
+      "name": "Aces Go Places Franchise",
+      "titles": 6,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "after",
+      "name": "After Franchise",
+      "titles": 5,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ai-weiwei",
+      "name": "Ai Weiwei Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "alien-nation",
+      "name": "Alien Nation Franchise",
+      "titles": 7,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "alienoid",
+      "name": "Alienoid",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "alone-in-the-dark",
+      "name": "Alone in the Dark Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "along-with-the-gods",
+      "name": "Along With the Gods",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "an-american-tail",
+      "name": "An American Tail Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "an-incurable-case-of-love",
+      "name": "An Incurable Case of Love Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "analyze-this",
+      "name": "Analyze This Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "anchorman",
+      "name": "Anchorman Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ancient-love-poetry",
+      "name": "Ancient Love Poetry",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "immortal-universe",
+      "name": "Anne Rice’s Immortal Universe",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "are-you-afraid-of-the-dark",
+      "name": "Are You Afraid of the Dark? Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "are-you-being-served",
+      "name": "Are You Being Served? Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "army-of-the-dead",
+      "name": "Army of the Dead Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "austen-untold",
+      "name": "Austen Untold",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "avatar",
+      "name": "Avatar Franchise",
+      "titles": 5,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "avatar-release-order"
+      ]
+    },
+    {
+      "slug": "baaghi",
+      "name": "Baaghi Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "baahubali",
+      "name": "Baahubali Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "babar",
+      "name": "Babar Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "baby-geniuses",
+      "name": "Baby Geniuses Franchise",
+      "titles": 5,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bad-guys",
+      "name": "Bad Guys Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "basket-case",
+      "name": "Basket Case Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "batman-66",
+      "name": "Batman 66 Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "battle-royale",
+      "name": "Battle Royale Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "beavis-and-butt-head",
+      "name": "Beavis and Butt-Head Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "belgravia",
+      "name": "Belgravia Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "berserk-the-golden-age",
+      "name": "Berserk: The Golden Age",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "betty-the-ugly",
+      "name": "Betty the Ugly Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "beverly-hills-90210",
+      "name": "Beverly Hills, 90210 Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bhoothnath",
+      "name": "Bhoothnath Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "big-mouth",
+      "name": "Big Mouth Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bird-box",
+      "name": "Bird Box Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "black-panther",
+      "name": "Black Panther Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "blair-witch-project",
+      "name": "Blair Witch Project Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "blue-bloods",
+      "name": "Blue Bloods Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "blue-collar-comedy-tour",
+      "name": "Blue Collar Comedy Tour Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "blue-mountain-state",
+      "name": "Blue Mountain State Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bosch",
+      "name": "Bosch Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "brady-bunch",
+      "name": "Brady Bunch Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "breakin",
+      "name": "Breakin' Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "bridgerton",
+      "name": "Bridgerton Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "Bullets-Bombs-and-Babes",
+      "name": "Bullets, Bombs, and Babes",
+      "titles": 12,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "chud",
+      "name": "C.H.U.D. Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "care-bears",
+      "name": "Care Bears Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "castlevania",
+      "name": "Castlevania Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "cheerleader-massacre",
+      "name": "Cheerleader Massacre Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "cheers",
+      "name": "Cheers Franchise",
+      "titles": 5,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "chief-inspector",
+      "name": "Chief Inspector Franchise",
+      "titles": 1,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "china-obrien",
+      "name": "China O'Brien Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "14516",
+      "name": "Christmas in Evergreen",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "chronicle-mysteries",
+      "name": "Chronicle Mysteries Franchise",
+      "titles": 5,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "citadel",
+      "name": "Citadel Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "class-of-1984",
+      "name": "Class of 1984 Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "class-of-nuke-em-high",
+      "name": "Class of Nuke 'Em High Franchise",
+      "titles": 5,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "code-8",
+      "name": "Code 8 Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "crazy-rich-asians",
+      "name": "Crazy Rich Asians Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "creed",
+      "name": "Creed Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "creepshow",
+      "name": "Creepshow Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "cube",
+      "name": "Cube Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "culpables",
+      "name": "Culpables Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "cunk-on",
+      "name": "Cunk On Franchise",
+      "titles": 7,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "dabangg",
+      "name": "Dabangg Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "dark-rising",
+      "name": "Dark Rising Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "darrow-darrow",
+      "name": "Darrow & Darrow Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "deadlands",
+      "name": "Deadlands Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "death-in-paradise",
+      "name": "Death in Paradise Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "dhamaal",
+      "name": "Dhamaal Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "diary-of-a-wimpy-kid",
+      "name": "Diary of a Wimpy Kid Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "doctor-cha-adaptations",
+      "name": "Doctor Cha Adaptations",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "doctor-foster-adaptations",
+      "name": "Doctor Foster Adaptations",
+      "titles": 10,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "doctor-strange",
+      "name": "Doctor Strange Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "dollman-demonic-toys",
+      "name": "Dollman & Demonic Toys Franchise",
+      "titles": 6,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "domino-challenge",
+      "name": "Domino Challenge",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "downton-abbey",
+      "name": "Downton Abbey Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "dumb-and-dumber",
+      "name": "Dumb and Dumber Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ein-fall-fur-dr-abel",
+      "name": "Ein Fall für Dr. Abel Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "elizabeth",
+      "name": "Elizabeth Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "emma-fielding-mysteries",
+      "name": "Emma Fielding Mysteries Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "everybody-hates-chris",
+      "name": "Everybody Hates Chris Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "evil-bong",
+      "name": "Evil Bong Franchise",
+      "titles": 8,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "exterminator",
+      "name": "Exterminator Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "extraction",
+      "name": "Extraction Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "fated-to-love-you",
+      "name": "Fated to Love You Adaptations",
+      "titles": 6,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "father-christmas",
+      "name": "Father Christmas Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "fire-country",
+      "name": "Fire Country Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "fire-earth-water",
+      "name": "Fire Earth Water Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "fixer-upper-mysteries",
+      "name": "Fixer Upper Mysteries Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "flowers-in-the-attic",
+      "name": "Flowers in the Attic Franchise",
+      "titles": 5,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "fly",
+      "name": "Fly Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "fong-sai-yuk",
+      "name": "Fong Sai-yuk Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "for-all-mankind",
+      "name": "For All Mankind Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "fox-spirit-matchmaker",
+      "name": "Fox Spirit Matchmaker Series",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "fraggle-rock",
+      "name": "Fraggle Rock Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "french-connection",
+      "name": "French Connection Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "from-dusk-till-dawn",
+      "name": "From Dusk Till Dawn Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "full-house",
+      "name": "Full House Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "garage-sale-mysteries",
+      "name": "Garage Sale Mysteries",
+      "titles": 16,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "generation-iron",
+      "name": "Generation Iron Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "gettysburg",
+      "name": "Gettysburg Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ghost-brothers",
+      "name": "Ghost Brothers Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ghosts-uk",
+      "name": "Ghosts (UK)",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ghosts-adaptations",
+      "name": "Ghosts Adaptations",
+      "titles": 5,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ghoulies",
+      "name": "Ghoulies Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "gilmore-girls",
+      "name": "Gilmore Girls Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "gingerdead-man",
+      "name": "Gingerdead Man Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "girlfriends",
+      "name": "Girlfriends Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "gladiator",
+      "name": "Gladiator Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "go-go-squid",
+      "name": "Go Go Squid Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "golden-kamuy",
+      "name": "Golden Kamuy Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "gomorrah",
+      "name": "Gomorrah Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "good-times-bad-times",
+      "name": "Good times, bad times Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "gordon-ramsay-uncharted",
+      "name": "Gordon Ramsay: Uncharted Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hallmark-june-weddings",
+      "name": "Hallmark June Weddings",
+      "titles": 30,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hallmark-spring-fever",
+      "name": "Hallmark Spring Fever",
+      "titles": 67,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "halloween-alternate-reality",
+      "name": "Halloween Alternate Reality",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "halloween-ends",
+      "name": "Halloween Ends Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "halloween-original-timeline",
+      "name": "Halloween Original Timeline",
+      "titles": 5,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "halo",
+      "name": "Halo Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "harley-quinn",
+      "name": "Harley Quinn Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "heartbreak-high",
+      "name": "Heartbreak High",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hey-arnold",
+      "name": "Hey Arnold! Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "high-school-musical",
+      "name": "High School Musical Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hocus-pocus",
+      "name": "Hocus Pocus Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hollow-man",
+      "name": "Hollow Man Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hollyoaks",
+      "name": "Hollyoaks Franchise",
+      "titles": 13,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hoodwinked",
+      "name": "Hoodwinked Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hospital-playlist",
+      "name": "Hospital Playlist Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hot-in-cleveland",
+      "name": "Hot in Cleveland Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "in-the-line-of-duty",
+      "name": "In the Line of Duty Franchise",
+      "titles": 6,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "inside-out",
+      "name": "Inside Out Franchise",
+      "titles": 5,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "inspector-morse",
+      "name": "Inspector Morse Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "into-the-night",
+      "name": "Into The Night Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "iron-sky",
+      "name": "Iron Sky Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "jane-the-virgin-adaptations",
+      "name": "Jane the Virgin Adaptations",
+      "titles": 11,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "johnny-test",
+      "name": "Johnny Test Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "jolly-llb",
+      "name": "Jolly LLB Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "justified",
+      "name": "Justified Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "kaamelott",
+      "name": "Kaamelott Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "kaiji",
+      "name": "Kaiji Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "moving",
+      "name": "Kang Full Universe",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "tk-group",
+      "name": "Kim Eon Hee's TK Group",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "kims-convenience",
+      "name": "Kim’s Convenience Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "knives-out",
+      "name": "Knives Out Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "koi-mil-gaya",
+      "name": "Koi Mil Gaya Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "last-one-laughing",
+      "name": "LOL: Last One Laughing Franchise",
+      "titles": 14,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "last-picture-show",
+      "name": "Last Picture Show Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "lazer-team",
+      "name": "Lazer Team Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "les-boys",
+      "name": "Les Boys Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "life-on-mars-adaptations",
+      "name": "Life on Mars Adaptations",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "love-and-marriage",
+      "name": "Love & Marriage Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "lucky-stars",
+      "name": "Lucky Stars Franchise",
+      "titles": 7,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "luther",
+      "name": "Luther Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "m3gan",
+      "name": "M3GAN Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "macgruber",
+      "name": "MacGruber Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "malcolm-in-the-middle",
+      "name": "Malcolm in the Middle Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "maluco-beleza",
+      "name": "Maluco Beleza Collection",
+      "titles": 6,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "mamma-mia",
+      "name": "Mamma Mia! Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "man-from-snowy-river",
+      "name": "Man from Snowy River Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "man-with-no-name",
+      "name": "Man with No Name Trilogy",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "maniac-cop",
+      "name": "Maniac Cop Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "manifest",
+      "name": "Manifest Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "marvel-anime",
+      "name": "Marvel Anime Collection",
+      "titles": 6,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "marvel-daredevil",
+      "name": "Marvel's Daredevil Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "marvels-the-punisher",
+      "name": "Marvel's The Punisher",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "mary-poppins",
+      "name": "Mary Poppins Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "matchmaker-mysteries",
+      "name": "Matchmaker Mysteries",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "mimic",
+      "name": "Mimic Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "mission-possible",
+      "name": "Mission Possible",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "moana",
+      "name": "Moana Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "money-heist",
+      "name": "Money Heist Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "monster-high",
+      "name": "Monster High Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "morning-show-mysteries",
+      "name": "Morning Show Mysteries Franchise",
+      "titles": 5,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "murder-mystery",
+      "name": "Murder Mystery Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "murder-she-baked",
+      "name": "Murder, She Baked Franchise",
+      "titles": 6,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "mutafukaz",
+      "name": "Mutafukaz Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "my-little-pony",
+      "name": "My Little Pony Franchise",
+      "titles": 9,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "mythica",
+      "name": "Mythica Franchise",
+      "titles": 6,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hidden-love",
+      "name": "Nanwu Trilogy",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "national-treasure",
+      "name": "National Treasure Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "nest-animated-bible-stories",
+      "name": "Nest Animated Bible Stories Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "night-court",
+      "name": "Night Court",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ninja-trilogy",
+      "name": "Ninja Trilogy",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "no-gain-no-love",
+      "name": "No Gain No Love Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "nutty-professor",
+      "name": "Nutty Professor Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "on-my-block",
+      "name": "On My Block Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "once-upon-a-time-in-china",
+      "name": "Once Upon a Time in China Franchise",
+      "titles": 6,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "one-life",
+      "name": "One Life, One Incarnation – Beautiful Bones",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "one-missed-call",
+      "name": "One Missed Call Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "orphan-black",
+      "name": "Orphan Black Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "favorite-tv-moms",
+      "name": "Our Favorite TV Moms",
+      "titles": 24,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "outlander",
+      "name": "Outlander Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "peaky-blinders",
+      "name": "Peaky Blinders Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "pemberley-digital-project",
+      "name": "Pemberley Digital Project",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "penitentiary",
+      "name": "Penitentiary Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "phineas-and-ferb",
+      "name": "Phineas and Ferb Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "primo-appuntamento",
+      "name": "Primo appuntamento Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "princess-agents",
+      "name": "Princess Agents Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "prison-break",
+      "name": "Prison Break Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "private-eyes",
+      "name": "Private Eyes Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "project-a",
+      "name": "Project A Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "punky-brewster",
+      "name": "Punky Brewster Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "pup-star",
+      "name": "Pup Star Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "quantum-leap",
+      "name": "Quantum Leap Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "queer-eye",
+      "name": "Queer Eye Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "queer-as-folk",
+      "name": "Queer as Folk Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "rampage",
+      "name": "Rampage Trilogy",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "re-animator",
+      "name": "Re-Animator Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "reacher",
+      "name": "Reacher Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "rebel-moon",
+      "name": "Rebel Moon Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "rebellion-resistance",
+      "name": "Rebellion Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "rebirth-of-mothra",
+      "name": "Rebirth of Mothra Trilogy",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "red-band-society",
+      "name": "Red Band Society (DE)",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "regular-show",
+      "name": "Regular Show Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "reno-911",
+      "name": "Reno 911! Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "reply",
+      "name": "Reply Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "return-of-the-living-dead",
+      "name": "Return of the Living Dead Franchise",
+      "titles": 5,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "roadhouse",
+      "name": "Road House Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "roseanne",
+      "name": "Roseanne Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "royalteen",
+      "name": "Royalteen Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "17068",
+      "name": "S.W.A.T Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "samurai-cop",
+      "name": "Samurai Cop Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "sarah-plain-tall",
+      "name": "Sarah, Plain & Tall Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "savage-x-fenty-show",
+      "name": "Savage X Fenty Show",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "scanners",
+      "name": "Scanners Franchise",
+      "titles": 5,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "school",
+      "name": "School Franchise",
+      "titles": 8,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "scrubs",
+      "name": "Scrubs Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "secret-forest",
+      "name": "Secret Forest Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "servant-of-the-people",
+      "name": "Servant of the People Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "singham",
+      "name": "Singham Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "sissi",
+      "name": "Sissi",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ski-school",
+      "name": "Ski School Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "slapshot",
+      "name": "Slapshot Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "slumber-party-massacre",
+      "name": "Slumber Party Massacre Trilogy",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "so-young",
+      "name": "So Young",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "soap",
+      "name": "Soap Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "somm",
+      "name": "Somm Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "sorority-house-massacre",
+      "name": "Sorority House Massacre Trilogy",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "soul-food",
+      "name": "Soul Food Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "spanish-affair",
+      "name": "Spanish Affair Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "spooks",
+      "name": "Spooks Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "star-trek-kelvin",
+      "name": "Star Trek: Kelvin Timeline",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "star-trek-release-order",
+        "star-trek-chronological"
+      ]
+    },
+    {
+      "slug": "star-trek-next-generation",
+      "name": "Star Trek: The Next Generation Franchise",
+      "titles": 6,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-skywalker-saga",
+      "name": "Star Wars: The Skywalker Saga",
+      "titles": 9,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "17198",
+      "name": "Strange Chronicles of Tang",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "stranger-things",
+      "name": "Stranger Things Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "stromberg",
+      "name": "Stromberg",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "strong-woman-do-bong-soon",
+      "name": "Strong Woman Do Bong Soon Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "supernatural",
+      "name": "Supernatural Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "susan-ryeland-series",
+      "name": "Susan Ryeland Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "tai-chi-zero",
+      "name": "Tai Chi Zero Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "tales-from-the-crypt",
+      "name": "Tales From The Crypt Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "tanu-weds-manu",
+      "name": "Tanu Weds Manu Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "mtv-teen-mom",
+      "name": "Teen Mom Franchise",
+      "titles": 5,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "tekwar",
+      "name": "TekWar Franchise",
+      "titles": 5,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "teletubbies",
+      "name": "Teletubbies Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "tequila-and-bonetti",
+      "name": "Tequila and Bonetti",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-adventures-of-antoine-doinel",
+      "name": "The Adventures of Antoine Doinel Franchise",
+      "titles": 5,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-art-of-war",
+      "name": "The Art of War Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-artist",
+      "name": "The Artist Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-batman",
+      "name": "The Batman Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-boondock-saints",
+      "name": "The Boondock Saints Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-boys",
+      "name": "The Boys Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "the-boys-release-order"
+      ]
+    },
+    {
+      "slug": "category-6",
+      "name": "The Category Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-charlatan",
+      "name": "The Charlatan",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-closer",
+      "name": "The Closer Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-collector",
+      "name": "The Collector Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-croods",
+      "name": "The Croods Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "la-fin-du-monde",
+      "name": "The End Of The World",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-full-monty",
+      "name": "The Full Monty",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-gentlemen",
+      "name": "The Gentlemen Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "good-wife-adaptations",
+      "name": "The Good Wife Adaptations",
+      "titles": 8,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-handmaids-tale",
+      "name": "The Handmaid's Tale Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": " The-Hunchback-of-Notre-Dame ",
+      "name": "The Hunchback of Notre Dame",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-jane-mysteries",
+      "name": "The Jane Mysteries Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-kids-in-the-hall",
+      "name": "The Kids in the Hall",
+      "titles": 5,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-l-word",
+      "name": "The L Word Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-last-kingdom",
+      "name": "The Last Kingdom Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "14099",
+      "name": "The Late Late Show Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "14098",
+      "name": "The Late Show Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-loud-house",
+      "name": "The Loud House Franchise",
+      "titles": 5,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-meg",
+      "name": "The Meg Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-neighborhood",
+      "name": "The Neighborhood Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-neverending-story",
+      "name": "The NeverEnding Story Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-office",
+      "name": "The Office",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-old-way",
+      "name": "The Old Way Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-outer-limits",
+      "name": "The Outer Limits Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-pirates",
+      "name": "The Pirates Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-princess-switch",
+      "name": "The Princess Switch Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "los-protegidos",
+      "name": "The Protected Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-proud-family",
+      "name": "The Proud Family Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-rookie",
+      "name": "The Rookie Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "15528",
+      "name": "The Roundup Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-saint",
+      "name": "The Saint Franchise",
+      "titles": 8,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-sisterhood-of-the-traveling-pants",
+      "name": "The Sisterhood of the Traveling Pants Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-substitute",
+      "name": "The Substitute Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-terminal-list",
+      "name": "The Terminal List",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "les-trois-mousquetaires",
+      "name": "The Three Musketeers Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-toxic-avenger",
+      "name": "The Toxic Avenger Franchise",
+      "titles": 6,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-treasure",
+      "name": "The Treasure Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-wedding-party",
+      "name": "The Wedding Party Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "the-witch",
+      "name": "The Witch Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "three-color-fantasy",
+      "name": "Three Color Fantasy Trilogy",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "tom-clancys-jack-ryan",
+      "name": "Tom Clancy's Jack Ryan",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "tomorrow-is-ours",
+      "name": "Tomorrow is Ours",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "total-divas",
+      "name": "Total Divas Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "trailer-park-boys",
+      "name": "Trailer Park Boys Franchise",
+      "titles": 13,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "trancers",
+      "name": "Trancers Franchise",
+      "titles": 6,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "transformers-reboot",
+      "name": "Transformers Reboot Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": [
+        "transformers-release-order",
+        "transformers-chronological"
+      ]
+    },
+    {
+      "slug": "transformers-beast-wars",
+      "name": "Transformers: Beast Wars Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "transformers-unicron-trilogy",
+      "name": "Transformers: Unicron Trilogy",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "tyler-perrys-sistas",
+      "name": "Tyler Perry’s Sistas Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "under-wraps",
+      "name": "Under Wraps Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "Undercover",
+      "name": "Undercover Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "veteran",
+      "name": "Veteran",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "wwe-nxt-ppv",
+      "name": "WWE NXT Premium Live Events",
+      "titles": 69,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "wwe-nxt-uk",
+      "name": "WWE NXT UK TakeOvers",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "wwe-ppv",
+      "name": "WWE Premium Live Events",
+      "titles": 495,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "walker",
+      "name": "Walker Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "we-bare-bears",
+      "name": "We Bare Bears Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "when-calls-the-heart",
+      "name": "When Calls the Heart Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "when-heroes-fly",
+      "name": "When Heroes Fly Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "whole-nine-yards",
+      "name": "Whole Nine Yards Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "willard",
+      "name": "Willard Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "winnie-the-pooh",
+      "name": "Winnie the Pooh Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "witch-mountain",
+      "name": "Witch Mountain Franchise",
+      "titles": 4,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "witchcraft",
+      "name": "Witchcraft Franchise",
+      "titles": 16,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "Wizards-of-waverly-place",
+      "name": "Wizards of Waverly Place",
+      "titles": 7,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "wolfcop",
+      "name": "WolfCop Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "world-war-ii-great-air-battles",
+      "name": "World War II: Great Air Battles Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "you-vs-wild",
+      "name": "You vs. Wild Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "zombies",
+      "name": "Z-O-M-B-I-E-S Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "zombie-massacre",
+      "name": "Zombie Massacre Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "black-ish",
+      "name": "black-ish Franchise",
+      "titles": 3,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "icarly",
+      "name": "iCarly Franchise",
+      "titles": 2,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "minions-and-more-1",
+      "name": "minions & more 1",
+      "titles": 9,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "minions-and-more-2",
+      "name": "minions & more 2",
+      "titles": 10,
+      "favorites": 1,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "good-doctor",
+      "name": "Good Doctor Adaptations",
+      "titles": 4,
+      "favorites": 0,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "hana-yori-dango",
+      "name": "Hana Yori Dango Adaptations",
+      "titles": 9,
+      "favorites": 0,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "het-huis-anubis",
+      "name": "Het Huis Anubis Franchise",
+      "titles": 1,
+      "favorites": 0,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "ju-on-grudge",
+      "name": "Ju-on: The Grudge Franchise",
+      "titles": 11,
+      "favorites": 0,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "rupauls-drag-race",
+      "name": "RuPaul’s Drag Race Franchise",
+      "titles": 22,
+      "favorites": 0,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "serial-bad-weddings",
+      "name": "Serial (Bad) Weddings Franchise",
+      "titles": 3,
+      "favorites": 0,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "sundancetv-true-crime-story",
+      "name": "SundanceTV “True Crime Story” Franchise",
+      "titles": 2,
+      "favorites": 0,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    },
+    {
+      "slug": "cember",
+      "name": "Çember Franchise",
+      "titles": 4,
+      "favorites": 0,
+      "firstSeen": "2026-12-23",
+      "lists": []
+    }
+  ]
+}
