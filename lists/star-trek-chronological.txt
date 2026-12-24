@@ -24,12 +24,15 @@ break: 1 week
 @ Star Trek: Short Treks (2018)
 S01E01-E04
 S02E01-E06
+break: 3 days
 @ Star Trek: Strange New Worlds (2022)
 S01E01-E10
+break: 3 days
 S02E01-E10
 S03E01
 break: 3 days
 S03E02-E10
+break: 3 days
 S04E01-E10
 break: 1 week
 @ Star Trek (1966)
@@ -605,10 +608,13 @@ movie: Star Trek: Nemesis (2002) | tmdb:201 | imdb:tt0253754 | nitrate:mv-jf0bwr
 break: 1 month
 @ Star Trek: Lower Decks (2020)
 S01E01-E10
+break: 3 days
 S02E01-E10
+break: 3 days
 S03E01-E10
 break: 3 days
 S04E01-E10
+break: 3 days
 S05E01-E10
 break: 3 days
 @ Star Trek: Prodigy (2021)
@@ -623,12 +629,15 @@ movie: Star Trek Beyond (2016) | tmdb:188927 | imdb:tt2660888 | nitrate:mv-kj4mj
 S01E01-E10
 break: 3 days
 S02E01-E10
+break: 3 days
 S03E01-E10
 break: 1 week
 @ Star Trek: Discovery (2017)
 S03E01-E13
+break: 3 days
 S04E01-E13
 break: 3 days
 S05E01-E10
+break: 1 week
 @ Star Trek: Starfleet Academy (2026)
 S01E01-E10

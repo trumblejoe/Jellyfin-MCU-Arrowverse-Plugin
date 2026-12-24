@@ -8,6 +8,7 @@ breaks: 2026-12-24
 
 @ House of the Dragon (2022)
 S01E01-E10
+break: 3 days
 S02E01-E08
 S03E01-E08
 break: 1 month
@@ -16,9 +17,11 @@ S01E01-E06
 break: 3 days
 @ Game of Thrones (2011)
 S01E01-E10
+break: 3 days
 S02E01-E10
 break: 3 days
 S03E01-E10
+break: 3 days
 S04E01-E10
 break: 3 days
 S05E01-E10

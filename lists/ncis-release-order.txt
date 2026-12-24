@@ -1427,6 +1427,7 @@ S02E22
 break: 1 week
 @ NCIS: Sydney (2023)
 S01E01-E08
+break: 3 days
 @ NCIS (2003)
 S21E01
 @ NCIS: Hawai'i (2021)

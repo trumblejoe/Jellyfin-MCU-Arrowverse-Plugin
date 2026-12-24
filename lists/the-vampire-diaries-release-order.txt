@@ -6,12 +6,14 @@ breaks: 2026-12-24
 
 @ The Vampire Diaries (2009)
 S01E01-E22
+S02E01-E02
 break: 3 days
-S02E01-E22
+S02E03-E22
 break: 3 days
 S03E01-E22
+S04E01-E02
 break: 3 days
-S04E01-E23
+S04E03-E23
 break: 1 week
 S05E01
 @ The Originals (2013)
@@ -264,13 +266,16 @@ S08E01-E16
 break: 1 week
 @ The Originals (2013)
 S04E01-E13
+break: 3 days
 S05E01-E13
 break: 1 week
 @ Legacies (2018)
 S01E01-E16
 break: 3 days
 S02E01-E16
+S03E01-E02
 break: 3 days
-S03E01-E16
+S03E03-E16
+S04E01-E05
 break: 3 days
-S04E01-E20
+S04E06-E20

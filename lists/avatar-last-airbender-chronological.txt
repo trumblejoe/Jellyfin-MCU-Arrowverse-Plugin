@@ -16,9 +16,11 @@ movie: Avatar Aang: The Last Airbender (2026) | The Legend of Aang: The Last Air
 break: 1 month
 @ The Legend of Korra (2012)
 S01E01-E12
+break: 3 days
 S02E01-E14
 break: 1 week
 S03E01-E13
+break: 1 week
 S04E01-E13
 break: 1 month
 @ Avatar: Seven Havens (2026)

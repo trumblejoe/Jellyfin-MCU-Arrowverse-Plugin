@@ -16,8 +16,9 @@ movie: Battlestar Galactica (2003) | Battlestar Galactica: The Miniseries | Batt
 @ Battlestar Galactica (2003)
 S00E01-E02
 S01E01-E13
+S02E01-E07
 break: 3 days
-S02E01-E20
+S02E08-E20
 break: 3 days
 S00E03 | tvdb: S00E23-E32
 S03E01-E20

@@ -17,11 +17,13 @@ S02E01-E05
 movie: Batman: Mask of the Phantasm (1993) | tmdb:14919 | imdb:tt0106364 | nitrate:mv-nnvcdr64
 @ Batman: The Animated Series
 S02E06-E10
+break: 3 days
 S03E01-E10
 S04E01-E05
 break: 1 week
 @ Superman: The Animated Series
 S01E01-E13
+break: 3 days
 S02E01-E05
 @ The New Batman Adventures
 S01E01
@@ -217,6 +219,7 @@ S02E07-E14
 break: 3 days
 @ Justice League
 S01E18-E26
+break: 3 days
 @ Static Shock
 S03E01-E15
 break: 3 days
@@ -233,6 +236,7 @@ S02E24-E26
 break: 1 week
 @ Justice League Unlimited (2004)
 S01E01-E13 | tvdb: Justice League (2001) S03E01-E13
+break: 3 days
 S02E01-E13 | tvdb: Justice League (2001) S04E01-E13
 break: 1 week
 S03E01-E13 | tvdb: Justice League (2001) S05E01-E13

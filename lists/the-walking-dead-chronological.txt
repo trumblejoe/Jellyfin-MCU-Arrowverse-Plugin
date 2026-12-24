@@ -9,7 +9,6 @@ breaks: 2026-12-24
 @ Fear the Walking Dead (2015)
 S01E01-E06
 S02E01-E15
-break: 3 days
 S03E01-E16
 break: 1 week
 @ The Walking Dead (2010)
@@ -25,12 +24,14 @@ S06E01-E16
 S07E01-E08
 break: 3 days
 S07E09-E16
+break: 3 days
 S08E01-E16
 break: 1 week
 @ Fear the Walking Dead (2015)
 S04E01-E16
 break: 3 days
 S05E01-E16
+break: 3 days
 @ Tales of the Walking Dead (2022)
 S01E01-E06
 @ The Walking Dead (2010)
@@ -38,10 +39,12 @@ S09E01-E05
 break: 1 week
 @ Fear the Walking Dead (2015)
 S06E01-E16
+break: 3 days
 S07E01-E16
 break: 3 days
 @ The Walking Dead (2010)
 S09E06-E16
+break: 3 days
 S10E01-E22
 break: 3 days
 @ The Walking Dead: World Beyond (2020)
@@ -53,15 +56,18 @@ S11E01-E24
 break: 1 week
 @ Fear the Walking Dead (2015)
 S08E01-E12
+break: 3 days
 @ The Walking Dead: The Ones Who Live (2024)
 S01E01-E06
 break: 3 days
 @ The Walking Dead: Daryl Dixon (2023)
 S01E01-E06
+break: 3 days
 S02E01-E06
 S03E01-E07
 break: 3 days
 @ The Walking Dead: Dead City (2023)
 S01E01-E06
+break: 3 days
 S02E01-E08
 S03E01-E08

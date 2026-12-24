@@ -13,6 +13,7 @@ S01E01-E13
 S00E02
 break: 3 days
 S02E01-E13
+break: 1 week
 
 @ Torchwood
 S01E01-E11
@@ -29,6 +30,7 @@ break: 3 days
 
 @ Doctor Who (2005)
 S03E01-E13
+break: 3 days
 
 @ The Sarah Jane Adventures
 S01E01-E10
@@ -39,6 +41,7 @@ break: 3 days
 
 @ Torchwood
 S02E01-E13
+break: 3 days
 
 @ Doctor Who (2005)
 S04E01-E13
@@ -46,6 +49,7 @@ break: 1 week
 
 @ The Sarah Jane Adventures
 S02E01-E12
+break: 3 days
 
 @ Doctor Who (2005)
 S00E07 | tvdb: S00E09
@@ -53,6 +57,7 @@ S00E08 | tvdb: S00E13
 
 @ Torchwood
 S03E01-E05
+break: 1 week
 
 @ The Sarah Jane Adventures
 S03E01-E10
@@ -67,6 +72,7 @@ S03E11-E12
 S00E10-E11 | tvdb: S00E16-E17
 break: 1 week
 S05E01-E13
+break: 3 days
 
 @ The Sarah Jane Adventures
 S04E01-E12
@@ -109,12 +115,14 @@ break: 3 days
 S07E01-E05
 S00E23 | tvdb: S00E66
 S07E06-E13
+break: 3 days
 S00E29-E30 | tvdb: S00E83-E84
 S08E01-E12
 S00E31 | tvdb: S00E142
 break: 3 days
 S09E01-E12
 S00E34 | tvdb: S00E148
+break: 3 days
 
 @ Class
 S01E01-E08
@@ -129,7 +137,9 @@ S00E38 | tvdb: S00E156
 break: 3 days
 S12E01-E10
 S00E39 | tvdb: S00E157
+break: 3 days
 S13E01-E06
+break: 3 days
 S00E40-E41 | tvdb: S00E158-E159
 S00E42 | tvdb: S00E161
 
@@ -139,6 +149,7 @@ break: 1 week
 S00E04
 S01E01-E08
 S00E05
+break: 3 days
 S02E01-E08
 
 @ The War Between the Land and the Sea
