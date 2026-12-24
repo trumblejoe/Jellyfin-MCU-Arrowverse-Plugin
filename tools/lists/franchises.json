@@ -226,6 +226,14 @@
         "the-walking-dead-chronological"
       ],
       "ignore": []
+    },
+    "buffyverse": {
+      "lists": [
+        "buffyverse-release-order"
+      ],
+      "ignore": [
+        "slayers-a-buffyverse-story"
+      ]
     }
   },
   "guides": {
