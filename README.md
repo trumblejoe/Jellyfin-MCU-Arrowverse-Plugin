@@ -252,7 +252,7 @@ TheTVDB can miss a title or be late with one, so look over a new list once.
 Each entry is matched to your library in this order:
 
 1. **Series Aliases**, for shows you've set one for.
-2. **Database id** (TheTVDB, TMDB, IMDb or [Nitrate](https://github.com/trumblejoe/nitrate-metadata-db)), if your library item has one. This finds shows and
+2. **Database id** ([Nitrate](https://github.com/trumblejoe/nitrate-metadata-db) first, then TheTVDB, TMDB and IMDb), if your library item has one. This finds shows and
    films whose name in your library is translated or different, and avoids same-named ones.
 3. **Name and year**, for anything without an id. A film with the right title but a different
    database id is not used.

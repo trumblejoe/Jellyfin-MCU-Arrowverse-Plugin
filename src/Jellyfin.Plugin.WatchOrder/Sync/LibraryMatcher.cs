@@ -13,7 +13,7 @@ namespace Jellyfin.Plugin.WatchOrder.Sync;
 
 /// <summary>
 /// Maps watch-order entries to items that actually exist (not virtual/missing) in the library.
-/// Shows and movies match by database id (TheTVDB, TMDB, IMDb or Nitrate) where one is known, which works
+/// Shows and movies match by database id (Nitrate, TheTVDB, TMDB or IMDb, in that order) where one is known, which works
 /// whatever the library calls them, and otherwise by name: episodes on show name + season + episode
 /// number, movies on title + year. Movies are looked for in the Movies library first, then among
 /// shows' specials (a movie filed as Season 0 of a series). A Series Alias beats both.
@@ -291,8 +291,14 @@ public sealed partial class LibraryMatcher
         return entry.SeriesYear is { } premiered ? FindSeriesPremiered(name, premiered) : FindSeries(name, entry.Year);
     }
 
+    /// <summary>The ids in the order they're tried: Nitrate first, as the lists follow its numbering.</summary>
     private static IEnumerable<(string Provider, string Id)> Keys(DatabaseIds ids)
     {
+        if (ids.Nitrate is { } nitrate)
+        {
+            yield return (DatabaseIds.NitrateProvider, nitrate.ToLowerInvariant());
+        }
+
         if (ids.Tvdb is { } tvdb)
         {
             yield return (nameof(MetadataProvider.Tvdb), tvdb.ToString(System.Globalization.CultureInfo.InvariantCulture));
@@ -306,11 +312,6 @@ public sealed partial class LibraryMatcher
         if (ids.Imdb is { } imdb)
         {
             yield return (nameof(MetadataProvider.Imdb), imdb.ToLowerInvariant());
-        }
-
-        if (ids.Nitrate is { } nitrate)
-        {
-            yield return (DatabaseIds.NitrateProvider, nitrate.ToLowerInvariant());
         }
     }
 

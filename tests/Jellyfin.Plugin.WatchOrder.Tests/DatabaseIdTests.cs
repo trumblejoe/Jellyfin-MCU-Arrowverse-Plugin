@@ -92,6 +92,26 @@ public class DatabaseIdTests
     }
 
     [Fact]
+    public void A_Nitrate_id_beats_the_other_ids()
+    {
+        var otherShow = With(new Series { Name = "Show A", ProductionYear = 2023 }, (MetadataProvider.Tvdb, "222"));
+        var show = With(new Series { Name = "Show A", ProductionYear = 2023 });
+        show.SetProviderId("NitrateDb", "tv-0a1b2c3d");
+        var episode = Ep(show);
+        WatchOrderEntry entry = new("Show A", 1, 1, null, 2023, SeriesYear: 2023);
+        Assert.Equal(episode.Id, Matcher([otherShow, show], [Ep(otherShow), episode], []).Match(entry));
+
+        var otherMovie = With(new Movie { Name = "Some Movie", ProductionYear = 2001 }, (MetadataProvider.Tmdb, "12"));
+        var movie = With(new Movie { Name = "Some Movie", ProductionYear = 2001 });
+        movie.SetProviderId("NitrateDb", "mv-0a1b2c3d");
+        var ids = new DatabaseIds(12, Nitrate: "mv-0a1b2c3d");
+        Assert.Equal(movie.Id, Matcher([], [], [otherMovie, movie]).Match(Movie(ids)));
+
+        // Without a Nitrate id in the library, the other ids still decide.
+        Assert.Equal(otherMovie.Id, Matcher([], [], [otherMovie]).Match(Movie(ids)));
+    }
+
+    [Fact]
     public void A_movie_without_ids_still_matches_by_title()
     {
         var movie = With(new Movie { Name = "Some Movie", ProductionYear = 2001 });
