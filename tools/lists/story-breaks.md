@@ -18,21 +18,25 @@ shows running at that point. One look at a season's article serves every list th
 
 Rules, most important first:
 1. Never inside a two-parter, a multi-part story, a crossover event (whatever show it moves to), or a film directly
-   continuing into the next title. Never straight after a cliffhanger that the next few entries pick up. A season's end is
-   still a fair place when one show runs alone, even on a cliffhanger; in a mixed list only when nothing better is near.
+   continuing into the next title. Never straight after a cliffhanger that the next few entries pick up. A season
+   that ends on a cliffhanger can still have a break after it when the next one starts later in the story.
 2. Prefer the point where most of the running shows' stories have settled: ends of seasons, of chapters inside a season,
    mid-season finales that close something, right after a crossover ends. If one show's season ends while another is in the
    last stretch of its own arc, wait for that one too when it's near.
-3. Stretch between breaks: 20 to 40, counting an episode 1, a film 3, a short 0. Up to 48 or down to 14 is fine to reach a
-   clearly better point; outside that only when there's truly no good point, or where a season is that short or a change of
-   era asks for it. A show alone in its list breaks at season ends (seasons of 6 to 10: every one, or every other); long
-   seasons can have one in the middle too. Case-of-the-week shows: at season ends, or where the running shows' longer
-   stories pause. A films-only list follows its own phases or eras, and one short continuing story may need no break at all.
-4. Length: "3 days" after a chapter closes (most of them); "1 week" after a major one (the end of a big season, or an event
+3. The story decides. Where it says nothing either way, the end of a season that runs alone gets a break, to slow down
+   binging, however short the season; unless the next season picks up right where this one stopped (the same scene, night or
+   crisis, with no time passed). There, no break: the next good point after it instead, if one is near.
+4. Stretch between breaks otherwise: 20 to 40, counting an episode 1, a film 3, a short 0. Up to 48 or down to 14 is fine to
+   reach a clearly better point; outside that only when there's truly no good point, or where rule 3 or a change of era asks
+   for it. Two breaks are never closer than 6. Lists that weave many shows together (MCU, Arrowverse) keep to this spacing,
+   not to every season's end. Long seasons can have one in the middle too. Case-of-the-week shows: at season ends, or where
+   the running shows' longer stories pause. A films-only list follows its own phases or eras, and one short continuing
+   story may need no break at all.
+5. Length: "3 days" after a chapter closes (most of them); "1 week" after a major one (the end of a big season, or an event
    the wider story has built to; not more than about a third); "1 month" only at a real change of era, or where a release
    order really waited well over a year and the story pauses there too. Few in any list.
-5. No break after the last entry, nor within the last 8, unless the last ones are a separate, much later work.
-6. The orders of one franchise agree: the same pause after the same title has the same length.
+6. No break after the last entry, nor within the last 8, unless the last ones are a separate, much later work.
+7. The orders of one franchise agree: the same pause after the same title has the same length.
 Keep a current break where it's already right.
 
 ## Check yourself

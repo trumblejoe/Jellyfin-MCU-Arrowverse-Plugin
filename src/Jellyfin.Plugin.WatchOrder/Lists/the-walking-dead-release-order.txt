@@ -15,28 +15,35 @@ S05E01-E16
 break: 1 week
 @ Fear the Walking Dead (2015)
 S01E01-E06
+break: 3 days
 @ The Walking Dead (2010)
 S06E01-E09
 break: 3 days
 S06E10-E16
+break: 3 days
 @ Fear the Walking Dead (2015)
 S02E01-E15
+break: 3 days
 @ The Walking Dead (2010)
 S07E01-E08
 break: 3 days
 S07E09-E16
+break: 3 days
 @ Fear the Walking Dead (2015)
 S03E01-E16
+break: 1 week
 @ The Walking Dead (2010)
 S08E01-E16
 break: 1 week
 @ Fear the Walking Dead (2015)
 S04E01-E16
+break: 3 days
 @ The Walking Dead (2010)
 S09E01-E16
 break: 3 days
 @ Fear the Walking Dead (2015)
 S05E01-E16
+break: 3 days
 @ The Walking Dead (2010)
 S10E01-E16
 break: 3 days
@@ -131,6 +138,7 @@ break: 1 week
 S08E01-E06
 @ The Walking Dead: Dead City (2023)
 S01E01-E06
+break: 3 days
 @ The Walking Dead: Daryl Dixon (2023)
 S01E01-E06
 @ Fear the Walking Dead (2015)
@@ -138,12 +146,15 @@ S08E07-E12
 break: 3 days
 @ The Walking Dead: The Ones Who Live (2024)
 S01E01-E06
+break: 3 days
 @ The Walking Dead: Daryl Dixon (2023)
 S02E01-E06
+break: 3 days
 @ The Walking Dead: Dead City (2023)
 S02E01-E08
 break: 3 days
 @ The Walking Dead: Daryl Dixon (2023)
 S03E01-E07
+break: 3 days
 @ The Walking Dead: Dead City (2023)
 S03E01-E08

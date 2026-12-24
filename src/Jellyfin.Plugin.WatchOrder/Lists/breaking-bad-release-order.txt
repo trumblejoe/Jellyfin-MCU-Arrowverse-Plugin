@@ -9,21 +9,31 @@ breaks: 2026-12-24
 
 @ Breaking Bad
 S01E01-E07
-S02E01-E13
+S02E01-E03
+break: 3 days
+S02E04-E13
 break: 3 days
 S03E01-E13
-S04E01-E13
+S04E01
+break: 3 days
+S04E02-E13
+S05E01
 break: 1 week
-S05E01-E16
+S05E02-E16
 break: 1 month
 @ Better Call Saul
 S01E01-E10
-S02E01-E10
-S03E01-E10
+S02E01
 break: 3 days
-S04E01-E10
+S02E02-E10
+S03E01-E10
+S04E01
+break: 3 days
+S04E02-E10
 movie: El Camino: A Breaking Bad Movie (2019) | El Camino | tmdb:559969 | imdb:tt9243946 | nitrate:mv-38ba1pmd
 break: 3 days
 @ Better Call Saul
 S05E01-E10
-S06E01-E13
+S06E01-E03
+break: 3 days
+S06E04-E13

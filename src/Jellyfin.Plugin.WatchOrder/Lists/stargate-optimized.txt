@@ -14,14 +14,18 @@ movie: Stargate (1994) | tmdb:2164 | imdb:tt0111282 | nitrate:mv-5j1jaah7
 # Part 2
 @ Stargate SG-1
 S01E01-E22
+S02E01
 break: 3 days
-S02E01-E22
+S02E02-E22
+S03E01
 break: 3 days
-S03E01-E22
+S03E02-E22
+S04E01
 break: 3 days
-S04E01-E22
+S04E02-E22
+S05E01-E02
 break: 3 days
-S05E01-E22
+S05E03-E22
 break: 3 days
 S06E01-E22
 break: 3 days
@@ -238,8 +242,9 @@ S01E01-E17
 S00E01-E30 | tvdb: S00E02-E31
 S00E31-E34 | tvdb: S00E33-E36
 S01E18-E20
+S02E01
 break: 3 days
-S02E01-E20
+S02E02-E20
 break: 1 week
 
 # Part 5

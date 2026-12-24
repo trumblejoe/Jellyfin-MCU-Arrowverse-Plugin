@@ -9,8 +9,8 @@ S01E01-E22
 break: 3 days
 S02E01-E10
 S03E01-E20
-break: 1 week
 S04E01
+break: 1 week
 @ Sheriff Country (2025)
 S01E01-E02
 @ Fire Country (2022)

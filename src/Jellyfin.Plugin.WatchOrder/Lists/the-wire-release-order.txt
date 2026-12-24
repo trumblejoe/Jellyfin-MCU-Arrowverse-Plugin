@@ -9,13 +9,16 @@ breaks: 2026-12-24
 
 @ The Corner (2000)
 S01E01-E06
+break: 3 days
 @ The Wire
 S01E01-E13
 break: 3 days
 S02E01-E12
+break: 3 days
 S03E01-E12
 break: 1 week
 S04E01-E13
+break: 3 days
 S05E01-E10
 break: 1 month
 @ We Own This City

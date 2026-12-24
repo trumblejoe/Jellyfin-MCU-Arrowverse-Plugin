@@ -41,6 +41,7 @@ S03E09-E11
 S02E15
 break: 3 days
 S03E12-E22
+break: 3 days
 S04E01-E22
 break: 1 week
 S05E02-E13
@@ -48,6 +49,7 @@ S05E01
 S05E14-E20
 break: 1 week
 S06E01-E13
+break: 1 week
 S07E05-E08
 S07E01-E04
 S07E09-E12
@@ -61,14 +63,17 @@ break: 1 month
 S01E01-E06
 @ Star Wars: Tales of the Underworld
 S01E01-E06
+break: 3 days
 @ Star Wars: The Bad Batch
 S01E01-E16
 break: 3 days
 S02E01-E16
+break: 3 days
 S03E01-E15
 break: 1 week
 @ Star Wars: Maul - Shadow Lord
 S01E01-E10
+break: 3 days
 movie: Solo: A Star Wars Story (2018) | Solo | tmdb:348350 | imdb:tt3778644 | nitrate:mv-a0qgn73n
 @ Obi-Wan Kenobi
 S01E01-E06
@@ -77,6 +82,7 @@ break: 3 days
 # Part 4
 @ Andor
 S01E01-E12
+break: 3 days
 S02E01-E12
 break: 1 week
 @ Star Wars Rebels
@@ -96,14 +102,18 @@ break: 1 month
 # Part 5
 @ The Mandalorian
 S01E01-E08
+break: 3 days
 S02E01-E08
+break: 3 days
 @ The Book of Boba Fett
 S01E01-E07
+break: 3 days
 @ The Mandalorian
 S03E01-E08
 break: 3 days
 @ Ahsoka
 S01E01-E08
+break: 3 days
 @ Star Wars: Skeleton Crew
 S01E01-E08
 movie: The Mandalorian and Grogu (2026) | The Mandalorian & Grogu | tmdb:1228710 | imdb:tt30825738 | nitrate:mv-ncnf5gp0
@@ -112,7 +122,6 @@ break: 1 week
 # Part 6
 @ Star Wars Resistance
 S01E01-E21 | tvdb: S01E01-E20
-break: 3 days
 S02E01-E19 | tvdb: S02E01-E18
 movie: Star Wars: The Force Awakens (2015) | Star Wars: Episode VII - The Force Awakens | tmdb:140607 | imdb:tt2488496 | nitrate:mv-150awjq7
 movie: Star Wars: The Last Jedi (2017) | Star Wars: Episode VIII - The Last Jedi | tmdb:181808 | imdb:tt2527336 | nitrate:mv-yvrzsm3g

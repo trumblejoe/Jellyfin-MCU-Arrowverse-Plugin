@@ -8,16 +8,21 @@ breaks: 2026-12-24
 S01E01-E16
 break: 3 days
 S02E01-E13
+break: 3 days
 S03E01-E13
 break: 1 week
 S04E01-E13
+break: 3 days
 S05E01-E12
 break: 3 days
 S06E01-E08
-S07E01-E16
+S07E01-E03
+break: 3 days
+S07E04-E16
 break: 3 days
 @ Outlander: Blood of My Blood (2025)
 S01E01-E10
+break: 3 days
 @ Outlander (2014)
 S08E01-E10
 break: 1 week

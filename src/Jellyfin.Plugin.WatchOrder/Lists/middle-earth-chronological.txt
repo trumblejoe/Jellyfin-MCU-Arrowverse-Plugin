@@ -11,6 +11,7 @@ upcoming: movie: The Lord of the Rings: The Hunt for Gollum (2027-12-17) | alt: 
 @ The Lord of the Rings: The Rings of Power
 S01E01-E08
 S02E01-E08
+break: 1 week
 S03E01-E04
 S03E05-E06
 S03E07-E08
