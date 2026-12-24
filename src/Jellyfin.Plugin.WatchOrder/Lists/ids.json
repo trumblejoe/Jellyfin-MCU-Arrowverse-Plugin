@@ -1,6 +1,6 @@
 {
   "shows": {
-    "1883 (2021)": {"tmdb": 118357, "imdb": "tt13991232", "tvdb": 396390},
+    "1883 (2021)": {"tmdb": 118357, "imdb": "tt13991232", "tvdb": 396390, "nitrate": "tv-z4s324bv"},
     "1923 (2022)": {"tmdb": 157744, "imdb": "tt18335752", "tvdb": 416491},
     "A Knight of the Seven Kingdoms (2026)": {"tmdb": 224372, "imdb": "tt27497448", "tvdb": 433631, "nitrate": "tv-pv650bg4"},
     "Agatha All Along (2024)": {"tmdb": 138501, "imdb": "tt15571732", "tvdb": 412429, "nitrate": "tv-z5pq0bxh"},
@@ -43,7 +43,7 @@
     "Echo (2024)": {"tmdb": 122226, "imdb": "tt13966962", "tvdb": 412431, "nitrate": "tv-gb234get"},
     "Eyes of Wakanda (2025)": {"tmdb": 241388, "imdb": "tt13968252", "tvdb": 443358, "nitrate": "tv-mmdxgkxk"},
     "FBI (2018)": {"tmdb": 80748, "imdb": "tt7491982", "tvdb": 350071, "nitrate": "tv-bjwzjk05"},
-    "FBI: International (2021)": {"tmdb": 121658, "imdb": "tt14449470", "tvdb": 399863},
+    "FBI: International (2021)": {"tmdb": 121658, "imdb": "tt14449470", "tvdb": 399863, "nitrate": "tv-asq6b4rd"},
     "FBI: Most Wanted (2020)": {"tmdb": 94372, "imdb": "tt9742936", "tvdb": 364088, "nitrate": "tv-phhdy4kh"},
     "Fear the Walking Dead (2015)": {"tmdb": 62286, "imdb": "tt3743822", "tvdb": 290853, "nitrate": "tv-0e9epz92"},
     "Freedom Fighters: The Ray (2017)": {"tmdb": 75486, "imdb": "tt5957358", "tvdb": 328982, "nitrate": "tv-93qvaynh"},
@@ -143,7 +143,7 @@
     "The Walking Dead (2010)": {"tmdb": 1402, "imdb": "tt1520211", "tvdb": 153021, "nitrate": "tv-xxstdhzh"},
     "The Walking Dead: Daryl Dixon (2023)": {"tmdb": 211684, "imdb": "tt13062500", "tvdb": 427464, "nitrate": "tv-0194gdm5"},
     "The Walking Dead: Dead City (2023)": {"tmdb": 194583, "imdb": "tt18546730", "tvdb": 417549, "nitrate": "tv-37ma5zwz"},
-    "The Walking Dead: The Ones Who Live (2024)": {"tmdb": 206586, "imdb": "tt9859436", "tvdb": 427202},
+    "The Walking Dead: The Ones Who Live (2024)": {"tmdb": 206586, "imdb": "tt9859436", "tvdb": 427202, "nitrate": "tv-2b2e3eg8"},
     "The Walking Dead: World Beyond (2020)": {"tmdb": 94305, "imdb": "tt10148174", "tvdb": 372787, "nitrate": "tv-fz4ra6rx"},
     "The War Between the Land and the Sea (2025)": {"tmdb": 259886, "imdb": "tt30645193", "tvdb": 444613, "nitrate": "tv-yzpy6hk5"},
     "The Wire (2002)": {"tmdb": 1438, "imdb": "tt0306414", "tvdb": 79126, "nitrate": "tv-7wk9hzjf"},
