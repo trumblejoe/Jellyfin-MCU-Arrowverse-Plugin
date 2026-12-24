@@ -663,7 +663,9 @@
       "titles": 4,
       "favorites": 11,
       "firstSeen": "2026-12-23",
-      "lists": []
+      "lists": [
+        "fbi-release-order"
+      ]
     },
     {
       "slug": "halloween",
