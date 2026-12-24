@@ -1,0 +1,23 @@
+# Yellowstone - Chronological Order
+# Episode numbering and ids from TheTVDB, story order per Screen Rant. No episode titles or notes here, to keep the list spoiler-free.
+
+playlist: Yellowstone Chronological
+description: The Yellowstone series in story order, from 1883 to the present day. Best for a rewatch.
+updates: ongoing
+
+@ 1883 (2021)
+S01E01-E10
+@ 1923 (2022)
+S01E01-E08
+S02E01-E07
+@ Yellowstone (2018)
+S01E01-E09
+S02E01-E10
+S03E01-E10
+S04E01-E10
+S05E01-E14
+@ Dutton Ranch (2026)
+S01E01-E09
+@ Marshals (2026)
+S01E01-E13
+S02E01-E09

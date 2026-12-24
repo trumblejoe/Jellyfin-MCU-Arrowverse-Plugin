@@ -1,6 +1,6 @@
 # Yellowstone in release order, built from https://thetvdb.com/lists/yellowstone
 playlist: Yellowstone Release
-description: The Yellowstone franchise in release order (6 series). Good for a first watch.
+description: The Yellowstone franchise in release order (5 series). Good for a first watch.
 updates: auto
 
 @ Yellowstone (2018)
@@ -26,8 +26,6 @@ S01E01-E02
 S05E08
 @ 1923 (2022)
 S01E03-E08
-@ Lawmen: Bass Reeves (2023)
-S01E01-E08
 @ Yellowstone (2018)
 S05E09-E14
 @ 1923 (2022)

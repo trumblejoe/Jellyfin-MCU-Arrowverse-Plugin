@@ -1,0 +1,27 @@
+# Babylon 5 - Chronological Order
+# Episode numbering and ids from TheTVDB. Published orders differ on where some films go. No episode titles or notes here, to keep the list spoiler-free.
+
+playlist: Babylon 5 Chronological
+description: Babylon 5, Crusade and the films in story order. Best for a rewatch.
+updates: ongoing
+
+movie: Babylon 5: In the Beginning (1998) | In the Beginning
+movie: Babylon 5: The Gathering (1993) | The Gathering
+@ Babylon 5 (1994)
+S01E01-E22
+S02E01-E22
+S03E01-E22
+S04E01-E08
+movie: Babylon 5: Thirdspace (1998) | Thirdspace
+@ Babylon 5 (1994)
+S04E09-E22
+S05E01-E21
+movie: Babylon 5: The Road Home (2023) | tmdb:1121575 | imdb:tt27712788
+movie: Babylon 5: The River of Souls (1998) | The River of Souls
+movie: Babylon 5: The Legend of the Rangers - To Live and Die in Starlight (2002) | tmdb:16068 | imdb:tt0280453
+movie: Babylon 5: A Call to Arms (1999) | A Call to Arms
+@ Crusade (1999)
+S01E01-E13
+movie: Babylon 5: The Lost Tales (2007) | tmdb:15289 | imdb:tt0871427
+@ Babylon 5 (1994)
+S05E22
