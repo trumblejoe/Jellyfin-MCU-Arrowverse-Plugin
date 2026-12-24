@@ -1,0 +1,22 @@
+# Game of Thrones - Chronological Order
+# Episode numbering and ids from TheTVDB, story order per Empire and JustWatch. No episode titles or notes here, to keep the list spoiler-free.
+
+playlist: Game of Thrones Chronological
+description: The Game of Thrones series in story order: House of the Dragon, A Knight of the Seven Kingdoms, then Game of Thrones. Best for a rewatch.
+updates: ongoing
+
+@ House of the Dragon (2022)
+S01E01-E10
+S02E01-E08
+S03E01-E08
+@ A Knight of the Seven Kingdoms (2026)
+S01E01-E06
+@ Game of Thrones (2011)
+S01E01-E10
+S02E01-E10
+S03E01-E10
+S04E01-E10
+S05E01-E10
+S06E01-E10
+S07E01-E07
+S08E01-E06

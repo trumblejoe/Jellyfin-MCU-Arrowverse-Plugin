@@ -124,15 +124,19 @@ releases, or between releases if a **Backup data URL** is set (see
 | Alien & Predator Release / Chronological | The Alien and Predator films, the AVP crossovers, Prey, Killer of Killers, Badlands and Alien: Earth, in release order and in story order |
 | Avatar Release | James Cameron's Avatar films (release order is also story order) |
 | Avatar: The Last Airbender Release / Chronological | The animated Avatar series and film, in release order and in story order; the live-action remakes are left out |
+| Babylon 5 Release / Chronological | Babylon 5, Crusade and the 8 films, in release order and in story order (published orders differ on some films) |
 | Batman TAS Fan Order | A fan-curated order across Batman: The Animated Series (including its two movies) and The New Batman Adventures; 111 items |
 | Battlestar Galactica Release | The 2003 miniseries, the 2004 series, its webisodes/minisodes, Razor, The Plan, Caprica and Blood & Chrome, by release date; 102 entries (each webisode series is one special in Nitrate) (the miniseries and Razor are listed both as movies and as TVDB specials, so either library layout works) |
 | Breaking Bad Release | Breaking Bad, Better Call Saul and El Camino, by air date; 126 items |
+| Buffyverse Release | Buffy the Vampire Slayer and Angel, by air date |
 | DCAU Release | Every DC Animated Universe series (Batman TAS, Superman TAS, The New Batman Adventures, Batman Beyond, Static Shock, The Zeta Project, Justice League and Unlimited) and its 5 movies, by air date; 389 items |
 | DCU Release | DC Studios' DCU in release order, per [JustWatch's guide](https://guides.justwatch.com/us/james-gunn-dcu-in-order) (Sept 2026); 35 items. Needs updating as new titles release |
 | DCEU Release / Chronological | The DC Extended Universe films, with both versions of Justice League, and Peacemaker season 1, in release order and in story order |
 | Doctor Who Release | The modern era (2005 on) with Torchwood, The Sarah Jane Adventures, Class and The War Between the Land and the Sea, by air date, with the full-length specials; 303 items. TheTVDB files 2023 onward as a separate series, "Doctor Who (2023)", so your library needs it as its own show |
 | Fast & Furious Release / Chronological | The 11 films (including Hobbs & Shaw), in release order and in the widely used story order |
+| FBI Release | FBI, Most Wanted, International and CIA, by air date |
 | Final Destination Release / Chronological | The Final Destination films, in release order and in story order |
+| Game of Thrones Release / Chronological | Game of Thrones, House of the Dragon and A Knight of the Seven Kingdoms, in release order and in story order |
 | Hunger Games Release / Chronological | The Hunger Games films; story order starts with The Ballad of Songbirds & Snakes (Sunrise on the Reaping is added when it releases) |
 | Harry Potter Release | The 8 films in release order |
 | Indiana Jones Release / Chronological | The 5 films and The Young Indiana Jones Chronicles, in release order and in story order |
@@ -142,6 +146,7 @@ releases, or between releases if a **Backup data URL** is set (see
 | Mad Max Release / Chronological | The 5 Mad Max films, in release order and in story order |
 | Middle-earth Release / Chronological | The Lord of the Rings and Hobbit films, The War of the Rohirrim and The Rings of Power, in release order and in story order |
 | Mission: Impossible Release | The 8 films in release order |
+| NCIS Release | JAG and every NCIS series, by air date |
 | One Chicago Release | Chicago Fire, P.D., Med and Justice plus the Law & Order: SVU crossover episodes, in broadcast order down to the time slot so crossover nights play correctly; 810 items |
 | Outlander Release | Outlander and Blood of My Blood, by air date |
 | Rocky & Creed Release | The Rocky films, then the Creed films |
@@ -154,10 +159,12 @@ releases, or between releases if a **Backup data URL** is set (see
 | The Boys Release | The Boys, Diabolical and Gen V in release order; 64 items |
 | The Conjuring Release / Chronological | The 10 Conjuring Universe films, in release order and in story order |
 | The Matrix Release / Chronological | The Matrix films and The Animatrix, in release order and in story order |
+| The Vampire Diaries Release | The Vampire Diaries, The Originals and Legacies, by air date |
 | The Walking Dead Release / Chronological | The Walking Dead, Fear the Walking Dead, World Beyond, Tales of the Walking Dead, Dead City, Daryl Dixon and The Ones Who Live, in release order and in story order (published timelines differ on some seasons) |
 | The Wire Release | David Simon's Baltimore: The Corner, The Wire, then We Own This City; 72 episodes |
 | Transformers Release / Chronological | The live-action films and Transformers One; story order starts with Transformers One, Bumblebee and Rise of the Beasts |
 | Wizarding World Release / Chronological | The Harry Potter and Fantastic Beasts films, in release order and in story order |
+| Yellowstone Release / Chronological | Yellowstone, 1883, 1923, Marshals and Dutton Ranch, in release order and in story order |
 | X-Men Release / Chronological | Fox's X-Men films with Deadpool and Logan, in release order and in story order |
 
 A year on a show line, as in `@ Doctor Who (2023)`, is strict: only a series whose year (in its

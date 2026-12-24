@@ -232,7 +232,8 @@
         "buffyverse-release-order"
       ],
       "ignore": [
-        "slayers-a-buffyverse-story"
+        "slayers-a-buffyverse-story",
+        "buffy-the-vampire-slayer-the-motion-comic"
       ]
     },
     "jag-ncis": {
@@ -255,21 +256,26 @@
     },
     "babylon-5": {
       "lists": [
-        "babylon-5-release-order"
+        "babylon-5-release-order",
+        "babylon-5-chronological"
       ],
       "ignore": []
     },
     "game-of-thrones": {
       "lists": [
-        "game-of-thrones-release-order"
+        "game-of-thrones-release-order",
+        "game-of-thrones-chronological"
       ],
       "ignore": []
     },
     "yellowstone": {
       "lists": [
-        "yellowstone-release-order"
+        "yellowstone-release-order",
+        "yellowstone-chronological"
       ],
-      "ignore": []
+      "ignore": [
+        "bass-reeves"
+      ]
     }
   },
   "guides": {
