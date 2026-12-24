@@ -10,9 +10,11 @@ import shutil
 import sqlite3
 import tempfile
 import urllib.request
+from datetime import timedelta
 
 RELEASE = "https://github.com/trumblejoe/nitrate-metadata-db/releases/latest/download/"
 SOURCES = ("tmdb", "imdb", "tvdb")
+GRACE_DAYS = 14   # Nitrate refreshes running shows weekly, so a new episode can take a while to get there
 
 
 class Database:
@@ -74,10 +76,11 @@ class Database:
         return self._aired.get(entry, {})
 
 
-def check(lists, today, partial=None):
+def check(lists, today, partial=None, air_dates=None):
     """Notes on shows whose episode codes in the lists aren't the Nitrate database's, whose numbering
     the lists follow: codes it doesn't have, and aired episodes of a listed season the list lacks.
-    'partial' ({playlist: [shows]}) names shows a list has only some episodes of."""
+    'partial' ({playlist: [shows]}) names shows a list has only some episodes of.
+    'air_dates' (show -> {(season, number): date}) lets episodes of the last GRACE_DAYS wait for Nitrate."""
     try:
         db = Database()
     except OSError as e:
@@ -103,6 +106,9 @@ def check(lists, today, partial=None):
             if not theirs:
                 continue
             unknown = sorted(listed - theirs.keys())
+            if unknown and air_dates:
+                dates = air_dates(show)
+                unknown = [c for c in unknown if c not in dates or dates[c] < today - timedelta(days=GRACE_DAYS)]
             seasons = {s for s, _ in listed if s > 0}
             lacking = sorted(c for c, aired in theirs.items() if c[0] in seasons and c not in listed and aired and aired <= today.isoformat())
             if show in (partial or {}).get(playlist, []):

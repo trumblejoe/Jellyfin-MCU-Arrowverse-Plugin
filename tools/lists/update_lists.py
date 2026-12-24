@@ -204,6 +204,12 @@ def process(lf, today, partial, changes, notes):
         changes.append(f"- **{lf.field('playlist')}**: added movie {title}")
 
 
+def air_dates(show):
+    """{(season, episode): air date} of a show's regular episodes on TheTVDB, or {} if it isn't in shows.json."""
+    slug = CONFIG["slugs"].get(show)
+    return {(int(c[1:3]), int(c[4:6])): to_date(d) for c, d in tvdb.episodes(slug) if d} if slug else {}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -235,7 +241,7 @@ def main():
         if notes:
             report.append(f"### {lf.field('playlist')}\n" + "\n".join(f"- {n}" for n in notes))
 
-    notes = nitrate.check(LISTS, today, CONFIG.get("partial", {}))
+    notes = nitrate.check(LISTS, today, CONFIG.get("partial", {}), air_dates)
     if notes:
         report.append("### Numbering that no longer matches the Nitrate database\n" + "\n".join(f"- {n}" for n in notes))
 
