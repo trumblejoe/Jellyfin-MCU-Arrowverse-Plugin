@@ -1731,7 +1731,9 @@
       "titles": 6,
       "favorites": 6,
       "firstSeen": "2026-12-23",
-      "lists": []
+      "lists": [
+        "yellowstone-release-order"
+      ]
     },
     {
       "slug": "48-hrs",
