@@ -213,6 +213,12 @@
         "x-men-chronological"
       ],
       "ignore": []
+    },
+    "outlander": {
+      "lists": [
+        "outlander-release-order"
+      ],
+      "ignore": []
     }
   },
   "guides": {
