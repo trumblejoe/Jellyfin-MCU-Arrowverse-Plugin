@@ -252,6 +252,12 @@
         "fbi-release-order"
       ],
       "ignore": []
+    },
+    "babylon-5": {
+      "lists": [
+        "babylon-5-release-order"
+      ],
+      "ignore": []
     }
   },
   "guides": {
