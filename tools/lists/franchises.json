@@ -234,6 +234,12 @@
       "ignore": [
         "slayers-a-buffyverse-story"
       ]
+    },
+    "jag-ncis": {
+      "lists": [
+        "ncis-release-order"
+      ],
+      "ignore": []
     }
   },
   "guides": {
