@@ -4,6 +4,7 @@
 playlist: Star Wars Machete
 description: The fan-made Machete order: five films, with the prequels as a flashback in the middle of the original trilogy. Good for a first watch that keeps the original surprises.
 updates: finished
+breaks: 2026-12-24
 
 movie: Star Wars (1977) | Star Wars: Episode IV - A New Hope | A New Hope | tmdb:11 | imdb:tt0076759 | nitrate:mv-rq0kjqmj
 movie: The Empire Strikes Back (1980) | Star Wars: Episode V - The Empire Strikes Back | tmdb:1891 | imdb:tt0080684 | nitrate:mv-2wzraksf

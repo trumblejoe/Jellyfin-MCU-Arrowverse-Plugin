@@ -5,6 +5,7 @@
 playlist: Wizarding World Chronological
 description: The Wizarding World in story order: Fantastic Beasts, then Harry Potter, then HBO's Harry Potter series as it airs.
 updates: ongoing
+breaks: 2026-12-24
 
 movie: Fantastic Beasts and Where to Find Them (2016) | tmdb:259316 | imdb:tt3183660 | nitrate:mv-y62006h0
 movie: Fantastic Beasts: The Crimes of Grindelwald (2018) | tmdb:338952 | imdb:tt4123430 | nitrate:mv-2pnn0sy9

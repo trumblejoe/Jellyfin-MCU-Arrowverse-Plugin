@@ -4,6 +4,7 @@
 playlist: Harry Potter Release
 description: The eight Harry Potter films in order.
 updates: finished
+breaks: 2026-12-24
 
 movie: Harry Potter and the Philosopher's Stone (2001) | Harry Potter and the Sorcerer's Stone | tmdb:671 | imdb:tt0241527 | nitrate:mv-v9p28kqb
 movie: Harry Potter and the Chamber of Secrets (2002) | tmdb:672 | imdb:tt0295297 | nitrate:mv-p44xnkzs

@@ -5,14 +5,21 @@
 playlist: The Wire Release
 description: David Simon's Baltimore: The Corner, The Wire, then We Own This City.
 updates: finished
+breaks: 2026-12-24
 
 @ The Corner (2000)
 S01E01-E06
+break: 1 month
 @ The Wire
 S01E01-E13
+break: 1 week
 S02E01-E12
+break: 1 month
 S03E01-E12
+break: 1 month
 S04E01-E13
+break: 1 month
 S05E01-E10
+break: 1 month
 @ We Own This City
 S01E01-E06

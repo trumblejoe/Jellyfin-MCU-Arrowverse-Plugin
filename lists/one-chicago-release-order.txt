@@ -6,9 +6,11 @@
 playlist: One Chicago Release
 description: Chicago Fire, P.D., Med and Justice, plus the SVU crossover episodes, in broadcast order down to the time slot, so crossover nights play correctly.
 updates: auto
+breaks: 2026-12-24
 
 @ Chicago Fire
 S01E01-E24
+break: 3 days
 S02E01-E11
 
 @ Chicago P.D.
@@ -76,6 +78,7 @@ S02E22
 
 @ Chicago P.D.
 S01E14-E15
+break: 3 days
 
 @ Chicago Fire
 S03E01
@@ -196,6 +199,7 @@ S03E23
 
 @ Chicago P.D.
 S02E22-E23
+break: 3 days
 S03E01-E02
 
 @ Chicago Fire
@@ -362,6 +366,7 @@ S03E21
 
 @ Chicago Med
 S01E18
+break: 3 days
 
 @ Chicago Fire
 S04E23
@@ -579,6 +584,7 @@ S04E22
 
 @ Chicago Med
 S02E23
+break: 3 days
 
 @ Chicago Justice
 S01E13
@@ -757,6 +763,7 @@ S03E19
 
 @ Chicago P.D.
 S05E22
+break: 3 days
 
 @ Chicago Fire
 S06E22-E23
@@ -953,6 +960,7 @@ S06E21
 
 @ Chicago Med
 S04E22
+break: 3 days
 
 @ Chicago Fire
 S07E22
@@ -1133,6 +1141,7 @@ S07E19
 
 @ Chicago Med
 S05E20
+break: 3 days
 
 @ Chicago Fire
 S08E20
@@ -1283,6 +1292,7 @@ S09E16
 
 @ Chicago P.D.
 S08E16
+break: 3 days
 
 @ Chicago Med
 S07E01
@@ -1475,6 +1485,7 @@ S09E21
 
 @ Chicago Med
 S07E22
+break: 3 days
 
 @ Chicago Fire
 S10E22
@@ -1673,6 +1684,7 @@ S10E21
 
 @ Chicago Med
 S08E22
+break: 3 days
 
 @ Chicago Fire
 S11E22
@@ -1796,6 +1808,7 @@ S12E13
 
 @ Chicago P.D.
 S11E13
+break: 3 days
 
 @ Chicago Med
 S10E01
@@ -1988,6 +2001,7 @@ S12E21
 
 @ Chicago Med
 S10E22
+break: 3 days
 
 @ Chicago Fire
 S13E22
@@ -2177,6 +2191,7 @@ S13E20
 
 @ Chicago Med
 S11E21
+break: 3 days
 
 @ Chicago Fire
 S14E21

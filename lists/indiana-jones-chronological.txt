@@ -4,10 +4,12 @@
 playlist: Indiana Jones Chronological
 description: The Young Indiana Jones Chronicles, then the films in story order. Best for a rewatch.
 updates: finished
+breaks: 2026-12-24
 
 @ The Young Indiana Jones Chronicles (1992)
 S01E01-E06 | tvdb: S01E01-E07
 S02E01-E22 | tvdb: S02E01-E21
+break: 1 week
 S00E01-E04 | tvdb: S03E01-E08
 movie: Indiana Jones and the Temple of Doom (1984) | tmdb:87 | imdb:tt0087469 | nitrate:mv-ca2rmsce
 movie: Raiders of the Lost Ark (1981) | Indiana Jones and the Raiders of the Lost Ark | tmdb:85 | imdb:tt0082971 | nitrate:mv-22913sc5

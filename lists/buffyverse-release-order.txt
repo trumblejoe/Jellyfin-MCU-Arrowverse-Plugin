@@ -2,11 +2,15 @@
 playlist: Buffyverse Release
 description: Buffy the Vampire Slayer and Angel in release order (2 series). Good for a first watch.
 updates: auto
+breaks: 2026-12-24
 
 @ Buffy the Vampire Slayer (1997)
 S01E01-E12
+break: 3 days
 S02E01-E22
+break: 3 days
 S03E01-E22
+break: 3 days
 S04E01
 @ Angel (1999)
 S01E01
@@ -94,6 +98,7 @@ S01E21
 S04E22
 @ Angel (1999)
 S01E22
+break: 3 days
 @ Buffy the Vampire Slayer (1997)
 S05E01
 @ Angel (1999)
@@ -182,6 +187,7 @@ S02E21
 S05E22
 @ Angel (1999)
 S02E22
+break: 3 days
 S03E01-E02
 @ Buffy the Vampire Slayer (1997)
 S06E01-E02
@@ -249,6 +255,7 @@ S06E20
 S03E22
 @ Buffy the Vampire Slayer (1997)
 S06E21-E22
+break: 3 days
 S07E01-E02
 @ Angel (1999)
 S04E01
@@ -310,5 +317,6 @@ S07E20
 S04E22
 @ Buffy the Vampire Slayer (1997)
 S07E21-E22
+break: 3 days
 @ Angel (1999)
 S05E01-E22

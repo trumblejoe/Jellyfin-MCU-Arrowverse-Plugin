@@ -4,6 +4,7 @@
 playlist: Final Destination Chronological
 description: The Final Destination films in story order. Best for a rewatch.
 updates: ongoing
+breaks: 2026-12-24
 
 movie: Final Destination 5 (2011) | tmdb:55779 | imdb:tt1622979 | nitrate:mv-94zhhsgj
 movie: Final Destination (2000) | tmdb:9532 | imdb:tt0195714 | nitrate:mv-babpbmpc

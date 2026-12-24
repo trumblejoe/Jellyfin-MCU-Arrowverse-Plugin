@@ -2,18 +2,28 @@
 playlist: Outlander Release
 description: The Outlander franchise in release order (2 series). Good for a first watch.
 updates: auto
+breaks: 2026-12-24
 
 @ Outlander (2014)
 S01E01-E16
+break: 1 week
 S02E01-E13
+break: 1 month
 S03E01-E13
+break: 1 week
 S04E01-E13
+break: 1 month
 S05E01-E12
+break: 1 month
 S06E01-E08
+break: 1 month
 S07E01-E16
+break: 1 week
 @ Outlander: Blood of My Blood (2025)
 S01E01-E10
+break: 3 days
 @ Outlander (2014)
 S08E01-E10
+break: 3 days
 @ Outlander: Blood of My Blood (2025)
 S02E01-E10

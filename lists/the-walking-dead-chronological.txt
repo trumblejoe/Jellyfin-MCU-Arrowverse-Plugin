@@ -4,47 +4,62 @@
 playlist: The Walking Dead Chronological
 description: Every Walking Dead series in story order. Seasons are kept together where possible, so shows set at the same time may overlap. Best for a rewatch.
 updates: ongoing
+breaks: 2026-12-24
 
 @ Fear the Walking Dead (2015)
 S01E01-E06
 S02E01-E15
+break: 1 week
 S03E01-E16
 @ The Walking Dead (2010)
 S01E01-E06
+break: 1 week
 S02E01-E13
 S03E01-E16
+break: 1 week
 S04E01-E16
 S05E01-E16
+break: 1 week
 S06E01-E16
 S07E01-E16
+break: 1 week
 S08E01-E16
 @ Fear the Walking Dead (2015)
 S04E01-E16
+break: 1 week
 S05E01-E16
 @ Tales of the Walking Dead (2022)
 S01E01-E06
+break: 1 week
 @ The Walking Dead (2010)
 S09E01-E05
 @ Fear the Walking Dead (2015)
 S06E01-E16
+break: 1 week
 S07E01-E16
 @ The Walking Dead (2010)
 S09E06-E16
+break: 1 week
 S10E01-E22
+break: 1 week
 @ The Walking Dead: World Beyond (2020)
 S01E01-E10
 S02E01-E10
+break: 1 week
 @ The Walking Dead (2010)
 S11E01-E24
+break: 1 week
 @ Fear the Walking Dead (2015)
 S08E01-E12
 @ The Walking Dead: The Ones Who Live (2024)
 S01E01-E06
 @ The Walking Dead: Daryl Dixon (2023)
 S01E01-E06
+break: 1 week
 S02E01-E06
 S03E01-E07
 @ The Walking Dead: Dead City (2023)
 S01E01-E06
 S02E01-E08
+break: 1 week
 S03E01-E08

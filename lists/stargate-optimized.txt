@@ -5,6 +5,7 @@
 playlist: Stargate Optimized
 description: GateWorld's Optimized Stargate order: the films, SG-1, Atlantis and Universe, with the shows that ran at the same time interleaved for the crossovers.
 updates: ongoing
+breaks: 2026-12-24
 upcoming: New Stargate series (Amazon) - add once it has aired episodes (2027-01-01)
 
 # Part 1
@@ -13,12 +14,19 @@ movie: Stargate (1994) | tmdb:2164 | imdb:tt0111282 | nitrate:mv-5j1jaah7
 # Part 2
 @ Stargate SG-1
 S01E01-E22
+break: 1 week
 S02E01-E22
+break: 1 week
 S03E01-E22
+break: 1 week
 S04E01-E22
+break: 1 week
 S05E01-E22
+break: 1 week
 S06E01-E22
+break: 1 week
 S07E01-E22
+break: 1 week
 
 # Part 3
 @ Stargate SG-1
@@ -76,6 +84,7 @@ S01E15
 @ Stargate SG-1
 S08E13
 S08E16-E20
+break: 1 week
 @ Stargate Atlantis
 S01E16-E20
 S02E01
@@ -207,14 +216,17 @@ S10E19
 S03E19
 @ Stargate SG-1
 S10E20
+break: 1 week
 movie: Stargate: The Ark of Truth (2008) | tmdb:13001 | imdb:tt0942903 | nitrate:mv-6as83663
 @ Stargate Atlantis
 S03E20
 S04E01-E20
+break: 1 week
 S05E01
 movie: Stargate: Continuum (2008) | tmdb:12914 | imdb:tt0929629 | nitrate:mv-50f8vd8s
 @ Stargate Atlantis
 S05E02-E20
+break: 1 week
 
 # Part 4
 @ Stargate Universe
@@ -222,7 +234,9 @@ S01E01-E17
 S00E01-E30 | tvdb: S00E02-E31
 S00E31-E34 | tvdb: S00E33-E36
 S01E18-E20
+break: 1 week
 S02E01-E20
+break: 1 week
 
 # Part 5
 movie: Stargate Origins: Catherine (2018)

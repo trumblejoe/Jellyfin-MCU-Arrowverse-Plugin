@@ -1,0 +1,21 @@
+# Breaks of the playlist 'arrowverse'. See tools/lists/breaks.py and Sources/GuideBreaks.cs.
+# Movies are named by a hash, so this file holds no titles.
+
+breaks: 2026-12-24
+after Arrow S01E23: 3 days
+after Arrow S02E23: 3 days
+after Arrow S03E23: 3 days
+after Supergirl S01E20: 3 days
+after Arrow S04E23: 3 days
+after DC's Legends of Tomorrow S02E17: 3 days
+after Arrow S05E23: 3 days
+after Freedom Fighters: The Ray S01E06: 3 days
+after Arrow S06E23: 3 days
+after Black Lightning S02E16: 3 days
+after DC's Legends of Tomorrow S04E16: 3 days
+after Arrow S08E10: 3 days
+after Stargirl S01E13: 3 days
+after Black Lightning S04E13: 3 days
+after Stargirl S02E13: 3 days
+after Superman & Lois S02E15: 3 days
+after Superman & Lois S03E13: 1 month

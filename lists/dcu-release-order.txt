@@ -5,16 +5,19 @@
 playlist: DCU Release
 description: DC Studios' new DC Universe in the order it came out. Updated as new titles release.
 updates: auto
+breaks: 2026-12-24
 upcoming: movie: Man of Tomorrow (2027-07-09)
 
 @ Peacemaker
 S01E01-E08
+break: 1 month
 movie: Blue Beetle (2023) | tmdb:565770 | imdb:tt9362930 | nitrate:mv-5nb62cyy
 @ Creature Commandos
 S01E01-E07
 movie: Superman (2025) | tmdb:1061474 | imdb:tt5950044 | nitrate:mv-agpn5cb6
 @ Peacemaker
 S02E01-E08
+break: 3 days
 movie: Supergirl (2026) | Supergirl: Woman of Tomorrow | tmdb:1081003 | imdb:tt8814476 | nitrate:mv-12pmdw67
 @ Lanterns
 S01E01-E08

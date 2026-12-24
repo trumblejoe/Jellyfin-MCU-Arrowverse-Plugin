@@ -4,6 +4,7 @@
 playlist: DCEU Release
 description: The DC Extended Universe (Man of Steel to Aquaman and the Lost Kingdom) with Peacemaker season 1, in release order, including both versions of Justice League. Good for a first watch.
 updates: finished
+breaks: 2026-12-24
 
 movie: Man of Steel (2013) | tmdb:49521 | imdb:tt0770828 | nitrate:mv-ksv9shsv
 movie: Batman v Superman: Dawn of Justice (2016) | tmdb:209112 | imdb:tt2975590 | nitrate:mv-0pq7djcr
@@ -18,6 +19,7 @@ movie: Zack Snyder's Justice League (2021) | tmdb:791373 | imdb:tt12361974 | nit
 movie: The Suicide Squad (2021) | tmdb:436969 | imdb:tt6334354 | nitrate:mv-2tezkb7r
 @ Peacemaker (2022)
 S01E01-E08
+break: 3 days
 movie: Black Adam (2022) | tmdb:436270 | imdb:tt6443346 | nitrate:mv-xpn31gm9
 movie: Shazam! Fury of the Gods (2023) | tmdb:594767 | imdb:tt10151854 | nitrate:mv-qa63nw3w
 movie: The Flash (2023) | tmdb:298618 | imdb:tt0439572 | nitrate:mv-kygqs96f

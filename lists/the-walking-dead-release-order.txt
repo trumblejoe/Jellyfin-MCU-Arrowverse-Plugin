@@ -2,29 +2,39 @@
 playlist: The Walking Dead Release
 description: The Walking Dead franchise in release order (7 series). Good for a first watch.
 updates: auto
+breaks: 2026-12-24
 
 @ The Walking Dead (2010)
 S01E01-E06
+break: 1 week
 S02E01-E13
+break: 1 week
 S03E01-E16
+break: 1 week
 S04E01-E16
+break: 1 week
 S05E01-E16
+break: 3 days
 @ Fear the Walking Dead (2015)
 S01E01-E06
 @ The Walking Dead (2010)
 S06E01-E16
+break: 3 days
 @ Fear the Walking Dead (2015)
 S02E01-E15
 @ The Walking Dead (2010)
 S07E01-E16
+break: 3 days
 @ Fear the Walking Dead (2015)
 S03E01-E16
 @ The Walking Dead (2010)
 S08E01-E16
+break: 3 days
 @ Fear the Walking Dead (2015)
 S04E01-E16
 @ The Walking Dead (2010)
 S09E01-E16
+break: 3 days
 @ Fear the Walking Dead (2015)
 S05E01-E16
 @ The Walking Dead (2010)
@@ -59,6 +69,7 @@ S01E07
 S06E07
 @ The Walking Dead: World Beyond (2020)
 S01E08-E10
+break: 3 days
 @ The Walking Dead (2010)
 S10E17-E22
 @ Fear the Walking Dead (2015)
@@ -109,10 +120,12 @@ S07E08
 S11E09-E16
 @ Fear the Walking Dead (2015)
 S07E09-E16
+break: 3 days
 @ Tales of the Walking Dead (2022)
 S01E01-E06
 @ The Walking Dead (2010)
 S11E17-E24
+break: 3 days
 @ Fear the Walking Dead (2015)
 S08E01-E06
 @ The Walking Dead: Dead City (2023)
@@ -121,13 +134,16 @@ S01E01-E06
 S01E01-E06
 @ Fear the Walking Dead (2015)
 S08E07-E12
+break: 3 days
 @ The Walking Dead: The Ones Who Live (2024)
 S01E01-E06
 @ The Walking Dead: Daryl Dixon (2023)
 S02E01-E06
+break: 1 week
 @ The Walking Dead: Dead City (2023)
 S02E01-E08
 @ The Walking Dead: Daryl Dixon (2023)
 S03E01-E07
+break: 1 week
 @ The Walking Dead: Dead City (2023)
 S03E01-E08

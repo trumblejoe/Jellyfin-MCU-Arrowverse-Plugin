@@ -4,6 +4,7 @@
 playlist: X-Men Chronological
 description: Fox's X-Men films, with Deadpool and Logan, in story order. Best for a rewatch.
 updates: finished
+breaks: 2026-12-24
 
 movie: X-Men: First Class (2011) | tmdb:49538 | imdb:tt1270798 | nitrate:mv-baehaafk
 movie: X-Men Origins: Wolverine (2009) | tmdb:2080 | imdb:tt0458525 | nitrate:mv-8rpebkfd

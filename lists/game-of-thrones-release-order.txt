@@ -2,19 +2,30 @@
 playlist: Game of Thrones Release
 description: The Game of Thrones franchise in release order (3 series). Good for a first watch.
 updates: auto
+breaks: 2026-12-24
 
 @ Game of Thrones (2011)
 S01E01-E10
+break: 1 week
 S02E01-E10
+break: 1 week
 S03E01-E10
+break: 1 week
 S04E01-E10
+break: 1 week
 S05E01-E10
+break: 1 week
 S06E01-E10
+break: 1 month
 S07E01-E07
+break: 1 month
 S08E01-E06
+break: 1 month
 @ House of the Dragon (2022)
 S01E01-E10
+break: 1 month
 S02E01-E08
+break: 1 month
 @ A Knight of the Seven Kingdoms (2026)
 S01E01-E06
 @ House of the Dragon (2022)

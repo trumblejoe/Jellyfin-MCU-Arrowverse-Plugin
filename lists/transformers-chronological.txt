@@ -5,6 +5,7 @@
 playlist: Transformers Chronological
 description: The Transformers films in story order, starting with Transformers One. Best for a rewatch.
 updates: ongoing
+breaks: 2026-12-24
 
 movie: Transformers One (2024) | tmdb:698687 | imdb:tt8864596 | nitrate:mv-1krxw6vb
 movie: Bumblebee (2018) | tmdb:424783 | imdb:tt4701182 | nitrate:mv-ymypvcnt

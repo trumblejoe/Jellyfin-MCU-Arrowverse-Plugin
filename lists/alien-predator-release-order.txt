@@ -5,6 +5,7 @@
 playlist: Alien & Predator Release
 description: The Alien and Predator films, the AVP crossovers and Alien: Earth in the order they came out. Best for a first watch.
 updates: auto
+breaks: 2026-12-24
 
 movie: Alien (1979) | tmdb:348 | imdb:tt0078748 | nitrate:mv-8v72h08g
 movie: Aliens (1986) | tmdb:679 | imdb:tt0090605 | nitrate:mv-9eaacfqd
@@ -23,4 +24,5 @@ movie: Alien: Romulus (2024) | tmdb:945961 | imdb:tt18412256 | nitrate:mv-637yzg
 movie: Predator: Killer of Killers (2025) | tmdb:1376434 | imdb:tt36463894 | nitrate:mv-83st4s4z
 @ Alien: Earth
 S01E01-E08
+break: 3 days
 movie: Predator: Badlands (2025) | tmdb:1242898 | imdb:tt31227572 | nitrate:mv-nem83mn6

@@ -7,6 +7,7 @@
 playlist: Batman TAS Fan Order
 description: A fan-curated order for Batman: The Animated Series, its two movies and The New Batman Adventures, grouped into six story arcs that keep each villain's episodes in sensible order.
 updates: finished
+breaks: 2026-12-24
 
 # Part 1 - "Batman Begins"
 @ Batman: The Animated Series
@@ -80,6 +81,7 @@ S01E35
 S01E60
 S01E57
 S01E58
+break: 1 week
 
 # Part 5 - "Batman Forever"
 @ Batman: The Animated Series
@@ -135,4 +137,5 @@ S02E10
 S02E09
 S02E05
 S02E11
+break: 1 week
 S01E11

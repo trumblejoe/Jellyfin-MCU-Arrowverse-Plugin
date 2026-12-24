@@ -5,19 +5,29 @@
 playlist: Breaking Bad Release
 description: Breaking Bad, Better Call Saul and El Camino in the order they came out. Best for a first watch.
 updates: finished
+breaks: 2026-12-24
 
 @ Breaking Bad
 S01E01-E07
+break: 1 week
 S02E01-E13
+break: 1 week
 S03E01-E13
+break: 1 month
 S04E01-E13
+break: 1 week
 S05E01-E16
+break: 1 month
 @ Better Call Saul
 S01E01-E10
+break: 1 week
 S02E01-E10
+break: 1 week
 S03E01-E10
+break: 1 month
 S04E01-E10
 movie: El Camino: A Breaking Bad Movie (2019) | El Camino | tmdb:559969 | imdb:tt9243946 | nitrate:mv-38ba1pmd
 @ Better Call Saul
 S05E01-E10
+break: 1 month
 S06E01-E13
