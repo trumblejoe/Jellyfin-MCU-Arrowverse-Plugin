@@ -2,11 +2,15 @@
 playlist: Fire Country Release
 description: The Fire Country franchise in release order (2 series). Good for a first watch.
 updates: auto
+breaks: 2026-12-24
 
 @ Fire Country (2022)
 S01E01-E22
+break: 1 week
 S02E01-E10
+break: 3 days
 S03E01-E20
+break: 3 days
 S04E01
 @ Sheriff Country (2025)
 S01E01-E02
@@ -84,6 +88,7 @@ S04E19
 S01E20
 @ Fire Country (2022)
 S04E20
+break: 3 days
 @ Sheriff Country (2025)
 S02E01
 @ Fire Country (2022)
