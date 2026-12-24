@@ -1008,7 +1008,9 @@
       "titles": 3,
       "favorites": 8,
       "firstSeen": "2026-12-23",
-      "lists": []
+      "lists": [
+        "game-of-thrones-release-order"
+      ]
     },
     {
       "slug": "grease",
