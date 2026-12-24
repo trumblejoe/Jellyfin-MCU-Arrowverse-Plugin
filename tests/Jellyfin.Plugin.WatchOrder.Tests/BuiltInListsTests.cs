@@ -206,7 +206,7 @@ public class BuiltInListsTests
     public void Release_versions_cover_everything_in_chronological_versions()
     {
         foreach (var franchise in new[] { "Middle-earth", "Wizarding World", "Fast & Furious", "Alien & Predator", "Transformers", "Hunger Games",
-                     "Jurassic Park", "John Wick", "Indiana Jones", "The Matrix", "X-Men", "DCEU", "The Conjuring", "Final Destination", "Mad Max", "Star Trek", "Avatar: The Last Airbender" })
+                     "Jurassic Park", "John Wick", "Indiana Jones", "The Matrix", "X-Men", "DCEU", "The Conjuring", "Final Destination", "Mad Max", "Star Trek", "Avatar: The Last Airbender", "The Walking Dead" })
         {
             var release = List(franchise + " Release").Entries.Select(e => e.IsEpisode ? $"{e.SeriesName}|{e.Season}|{e.Episode}" : e.MovieTitle!).Order();
             var chrono = List(franchise + " Chronological").Entries.Select(e => e.IsEpisode ? $"{e.SeriesName}|{e.Season}|{e.Episode}" : e.MovieTitle!).Order();

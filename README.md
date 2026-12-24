@@ -143,6 +143,7 @@ releases, or between releases if a **Backup data URL** is set (see
 | Middle-earth Release / Chronological | The Lord of the Rings and Hobbit films, The War of the Rohirrim and The Rings of Power, in release order and in story order |
 | Mission: Impossible Release | The 8 films in release order |
 | One Chicago Release | Chicago Fire, P.D., Med and Justice plus the Law & Order: SVU crossover episodes, in broadcast order down to the time slot so crossover nights play correctly; 810 items |
+| Outlander Release | Outlander and Blood of My Blood, by air date |
 | Rocky & Creed Release | The Rocky films, then the Creed films |
 | Saved by the Bell Chronological | Chronological (production) order from IJBall's Saved by the Bell FAQ, including the Hawaiian Style TV movie; 87 items |
 | Star Trek Release / Chronological | Every Star Trek series and film, in release order and in story order; shows that ran at the same time are interleaved; 984 items |
@@ -153,6 +154,7 @@ releases, or between releases if a **Backup data URL** is set (see
 | The Boys Release | The Boys, Diabolical and Gen V in release order; 64 items |
 | The Conjuring Release / Chronological | The 10 Conjuring Universe films, in release order and in story order |
 | The Matrix Release / Chronological | The Matrix films and The Animatrix, in release order and in story order |
+| The Walking Dead Release / Chronological | The Walking Dead, Fear the Walking Dead, World Beyond, Tales of the Walking Dead, Dead City, Daryl Dixon and The Ones Who Live, in release order and in story order (published timelines differ on some seasons) |
 | The Wire Release | David Simon's Baltimore: The Corner, The Wire, then We Own This City; 72 episodes |
 | Transformers Release / Chronological | The live-action films and Transformers One; story order starts with Transformers One, Bumblebee and Rise of the Beasts |
 | Wizarding World Release / Chronological | The Harry Potter and Fantastic Beasts films, in release order and in story order |

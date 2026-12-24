@@ -222,7 +222,8 @@
     },
     "the-walking-dead": {
       "lists": [
-        "the-walking-dead-release-order"
+        "the-walking-dead-release-order",
+        "the-walking-dead-chronological"
       ],
       "ignore": []
     }

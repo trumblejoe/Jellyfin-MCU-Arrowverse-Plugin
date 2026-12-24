@@ -210,7 +210,7 @@ def add(slug, name, today):
         [f"{len(new_shows)} series"] if new_shows else [])
     header = [f"# {name} in release order, built from https://thetvdb.com/lists/{slug}",
               f"playlist: {name} Release",
-              f"description: The {name} franchise in release order ({' and '.join(parts)}). Good for a first watch.",
+              f"description: The {name.removeprefix('The ')} franchise in release order ({' and '.join(parts)}). Good for a first watch.",
               "updates: auto", ""]
     open(path, "w", encoding="utf-8", newline="\n").write("\n".join(header + lines) + "\n")
     shows["slugs"] = dict(sorted({**shows["slugs"], **new_shows}.items()))

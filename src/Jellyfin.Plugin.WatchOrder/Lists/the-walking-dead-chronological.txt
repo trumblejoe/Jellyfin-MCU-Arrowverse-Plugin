@@ -1,0 +1,50 @@
+# The Walking Dead - Chronological Order
+# Episode numbering and ids from TheTVDB, story order compared across published timelines (JustWatch, Pocket-lint, Startefacts, Game Rant), which differ on some seasons. No episode titles or notes here, to keep the list spoiler-free.
+
+playlist: The Walking Dead Chronological
+description: Every Walking Dead series in story order. Seasons are kept together where possible, so shows set at the same time may overlap. Best for a rewatch.
+updates: ongoing
+
+@ Fear the Walking Dead (2015)
+S01E01-E06
+S02E01-E15
+S03E01-E16
+@ The Walking Dead (2010)
+S01E01-E06
+S02E01-E13
+S03E01-E16
+S04E01-E16
+S05E01-E16
+S06E01-E16
+S07E01-E16
+S08E01-E16
+@ Fear the Walking Dead (2015)
+S04E01-E16
+S05E01-E16
+@ Tales of the Walking Dead (2022)
+S01E01-E06
+@ The Walking Dead (2010)
+S09E01-E05
+@ Fear the Walking Dead (2015)
+S06E01-E16
+S07E01-E16
+@ The Walking Dead (2010)
+S09E06-E16
+S10E01-E22
+@ The Walking Dead: World Beyond (2020)
+S01E01-E10
+S02E01-E10
+@ The Walking Dead (2010)
+S11E01-E24
+@ Fear the Walking Dead (2015)
+S08E01-E12
+@ The Walking Dead: The Ones Who Live (2024)
+S01E01-E06
+@ The Walking Dead: Daryl Dixon (2023)
+S01E01-E06
+S02E01-E06
+S03E01-E07
+@ The Walking Dead: Dead City (2023)
+S01E01-E06
+S02E01-E08
+S03E01-E08
