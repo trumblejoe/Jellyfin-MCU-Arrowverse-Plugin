@@ -1,5 +1,6 @@
 {
   "shows": {
+    "A Knight of the Seven Kingdoms (2026)": {"tmdb": 224372, "imdb": "tt27497448", "tvdb": 433631, "nitrate": "tv-pv650bg4"},
     "Agatha All Along (2024)": {"tmdb": 138501, "imdb": "tt15571732", "tvdb": 412429, "nitrate": "tv-z5pq0bxh"},
     "Agent Carter (2015)": {"tmdb": 61550, "imdb": "tt3475734", "tvdb": 281485, "nitrate": "tv-hh3tgatn"},
     "Agents of S.H.I.E.L.D. (2013)": {"tmdb": 1403, "imdb": "tt2364582", "tvdb": 263365, "nitrate": "tv-6b5gpc2b"},
@@ -44,10 +45,12 @@
     "FBI: Most Wanted (2020)": {"tmdb": 94372, "imdb": "tt9742936", "tvdb": 364088, "nitrate": "tv-phhdy4kh"},
     "Fear the Walking Dead (2015)": {"tmdb": 62286, "imdb": "tt3743822", "tvdb": 290853, "nitrate": "tv-0e9epz92"},
     "Freedom Fighters: The Ray (2017)": {"tmdb": 75486, "imdb": "tt5957358", "tvdb": 328982, "nitrate": "tv-93qvaynh"},
+    "Game of Thrones (2011)": {"tmdb": 1399, "imdb": "tt0944947", "tvdb": 121361, "nitrate": "tv-mjedy639"},
     "Gen V (2023)": {"tmdb": 205715, "imdb": "tt13159924", "tvdb": 417909, "nitrate": "tv-fzc0ak5b"},
     "Harry Potter (2026)": {"tmdb": 224377, "imdb": "tt13918446", "tvdb": 433637, "nitrate": "tv-k9az0h8y"},
     "Hawkeye (2021)": {"tmdb": 88329, "imdb": "tt10160804", "tvdb": 367146, "nitrate": "tv-6ex9s2c6"},
     "Helstrom (2020)": {"tmdb": 88987, "imdb": "tt10266874", "tvdb": 364038, "nitrate": "tv-xm5dk97m"},
+    "House of the Dragon (2022)": {"tmdb": 94997, "imdb": "tt11198330", "tvdb": 371572, "nitrate": "tv-2r1v8t0n"},
     "I Am Groot (2022)": {"imdb": "tt13623148", "tvdb": 393201, "nitrate": "tv-9qx82zgj"},
     "Inhumans (2017)": {"tmdb": 68716, "imdb": "tt4154858", "tvdb": 320558, "nitrate": "tv-dnh7q8ga"},
     "Iron Fist (2017)": {"tmdb": 62127, "imdb": "tt3322310", "tvdb": 317953, "nitrate": "tv-wmmq36yy"},

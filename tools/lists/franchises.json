@@ -258,6 +258,12 @@
         "babylon-5-release-order"
       ],
       "ignore": []
+    },
+    "game-of-thrones": {
+      "lists": [
+        "game-of-thrones-release-order"
+      ],
+      "ignore": []
     }
   },
   "guides": {

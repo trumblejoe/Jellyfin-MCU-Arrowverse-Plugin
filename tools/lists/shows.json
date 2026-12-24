@@ -1,6 +1,7 @@
 {
   "_comment": "TheTVDB slug for every show named on an '@' line in a list marked 'updates: auto' or 'updates: ongoing'. 'partial' = shows a list only includes some episodes of (never auto-added).",
   "slugs": {
+    "A Knight of the Seven Kingdoms (2026)": "a-knight-of-the-seven-kingdoms-the-hedge-knight",
     "Ahsoka": "ahsoka",
     "Alien: Earth": "alien-earth",
     "Andor": "andor",
@@ -24,8 +25,10 @@
     "FBI: International (2021)": "fbi-international",
     "FBI: Most Wanted (2020)": "fbi-most-wanted",
     "Fear the Walking Dead (2015)": "fear-the-walking-dead",
+    "Game of Thrones (2011)": "game-of-thrones",
     "Gen V (2023)": "varsity",
     "Harry Potter (2026)": "harry-potter",
+    "House of the Dragon (2022)": "house-of-the-dragon",
     "JAG (1995)": "jag",
     "Jurassic World: Camp Cretaceous (2020)": "jurassic-world-camp-cretaceous",
     "Jurassic World: Chaos Theory (2024)": "jurassic-world-chaos-theory",
