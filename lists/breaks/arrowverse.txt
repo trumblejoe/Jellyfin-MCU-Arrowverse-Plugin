@@ -3,19 +3,34 @@
 
 breaks: 2026-12-24
 after Arrow S01E23: 3 days
-after Arrow S02E23: 3 days
-after Arrow S03E23: 3 days
-after Supergirl S01E20: 3 days
-after Arrow S04E23: 3 days
-after DC's Legends of Tomorrow S02E17: 3 days
-after Arrow S05E23: 3 days
-after Freedom Fighters: The Ray S01E06: 3 days
-after Arrow S06E23: 3 days
-after Black Lightning S02E16: 3 days
-after DC's Legends of Tomorrow S04E16: 3 days
-after Arrow S08E10: 3 days
-after Stargirl S01E13: 3 days
-after Black Lightning S04E13: 3 days
-after Stargirl S02E13: 3 days
-after Superman & Lois S02E15: 3 days
+after Arrow S02E23: 1 week
+after Constantine S01E07: 3 days
+after Arrow S03E14: 3 days
+after Arrow S04E02: 3 days
+after Arrow S04E08: 3 days
+after DC's Legends of Tomorrow S01E07: 3 days
+after The Flash S03E01: 1 week
+after DC's Legends of Tomorrow S02E07: 3 days
+after DC's Legends of Tomorrow S02E14: 3 days
+after Supergirl S03E03: 1 week
+after DC's Legends of Tomorrow S03E08: 3 days
+after Arrow S06E13: 3 days
+after Black Lightning S01E13: 3 days
+after Supergirl S03E23: 1 week
+after Arrow S07E05: 3 days
+after Supergirl S04E09: 3 days
+after The Flash S05E15: 3 days
+after DC's Legends of Tomorrow S04E16: 1 week
+after Black Lightning S03E05: 3 days
+after DC's Legends of Tomorrow S05E01: 1 month
+after Supergirl S05E15: 3 days
+after Stargirl S01E13: 1 week
+after Batwoman S02E09: 3 days
+after Batwoman S02E15: 3 days
+after DC's Legends of Tomorrow S06E15: 3 days
+after Supergirl S06E20: 1 week
+after Superman & Lois S02E07: 3 days
+after The Flash S08E20: 1 week
+after The Flash S09E05: 3 days
+after The Flash S09E13: 1 week
 after Superman & Lois S03E13: 1 month
