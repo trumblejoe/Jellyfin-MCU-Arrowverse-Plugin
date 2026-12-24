@@ -9,19 +9,19 @@ updates: finished
 breaks: 2026-12-24
 
 @ Batman: The Animated Series
-S01E01-E60
+S01E01-E30
+break: 3 days
+S01E31-E60
 break: 3 days
 S02E01-E05
 movie: Batman: Mask of the Phantasm (1993) | tmdb:14919 | imdb:tt0106364 | nitrate:mv-nnvcdr64
-break: 1 week
 @ Batman: The Animated Series
 S02E06-E10
 S03E01-E10
-break: 1 week
 S04E01-E05
+break: 1 week
 @ Superman: The Animated Series
 S01E01-E13
-break: 1 week
 S02E01-E05
 @ The New Batman Adventures
 S01E01
@@ -30,7 +30,9 @@ S02E06-E09
 @ The New Batman Adventures
 S01E02
 @ Superman: The Animated Series
-S02E10-E21
+S02E10-E18
+break: 3 days
+S02E19-E21
 @ The New Batman Adventures
 S01E03
 @ Superman: The Animated Series
@@ -160,6 +162,7 @@ S01E08-E10
 S01E13
 @ The Zeta Project
 S01E11-E12
+break: 1 week
 @ Justice League
 S01E01-E07
 @ Batman Beyond
@@ -184,6 +187,7 @@ S02E07
 S01E12-E13
 @ Static Shock
 S02E08
+break: 3 days
 @ The Zeta Project
 S02E01-E02
 @ Static Shock
@@ -221,14 +225,16 @@ S02E01-E08
 movie: Batman: Mystery of the Batwoman (2003) | tmdb:21683 | imdb:tt0346578 | nitrate:mv-ndzk7akz
 @ Justice League
 S02E09-E23
+break: 3 days
 @ Static Shock
 S04E01-E13
-break: 3 days
 @ Justice League
 S02E24-E26
+break: 1 week
 @ Justice League Unlimited (2004)
 S01E01-E13 | tvdb: Justice League (2001) S03E01-E13
 S02E01-E13 | tvdb: Justice League (2001) S04E01-E13
-break: 3 days
+break: 1 week
 S03E01-E13 | tvdb: Justice League (2001) S05E01-E13
+break: 1 month
 movie: Justice League vs. the Fatal Five (2019) | tmdb:537059 | imdb:tt8752474 | nitrate:mv-p3c2hms5

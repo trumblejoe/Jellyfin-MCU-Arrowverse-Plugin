@@ -12,34 +12,36 @@ break: 3 days
 S02E01-E26
 break: 3 days
 S03E01-E24
-break: 1 month
+break: 1 week
 @ Star Trek: The Animated Series (1973)
 S01E01-E16
-break: 1 week
 S02E01-E06
 break: 1 month
 movie: Star Trek: The Motion Picture (1979) | tmdb:152 | imdb:tt0079945 | nitrate:mv-49ams5cp
 movie: Star Trek II: The Wrath of Khan (1982) | tmdb:154 | imdb:tt0084726 | nitrate:mv-phzrjt27
 movie: Star Trek III: The Search for Spock (1984) | tmdb:157 | imdb:tt0088170 | nitrate:mv-scg1s9bw
 movie: Star Trek IV: The Voyage Home (1986) | tmdb:168 | imdb:tt0092007 | nitrate:mv-f805k27x
+break: 1 week
 @ Star Trek: The Next Generation (1987)
 S01E01-E26
-break: 1 week
+break: 3 days
 S02E01-E18
 movie: Star Trek V: The Final Frontier (1989) | tmdb:172 | imdb:tt0098382 | nitrate:mv-czwh3crt
 @ Star Trek: The Next Generation (1987)
 S02E19-E22
 break: 3 days
 S03E01-E26
+S04E01-E02
 break: 3 days
-S04E01-E26
+S04E03-E26
+S05E01
 break: 3 days
-S05E01-E09
+S05E02-E09
 movie: Star Trek VI: The Undiscovered Country (1991) | tmdb:174 | imdb:tt0102975 | nitrate:mv-01g8xhr6
 @ Star Trek: The Next Generation (1987)
 S05E10-E26
-break: 3 days
 S06E01-E11
+break: 3 days
 @ Star Trek: Deep Space Nine (1993)
 S01E01-E05
 @ Star Trek: The Next Generation (1987)
@@ -92,8 +94,8 @@ S06E25
 S01E20
 @ Star Trek: The Next Generation (1987)
 S06E26
-break: 3 days
 S07E01
+break: 3 days
 @ Star Trek: Deep Space Nine (1993)
 S02E01
 @ Star Trek: The Next Generation (1987)
@@ -134,6 +136,7 @@ S07E10
 S02E10
 @ Star Trek: The Next Generation (1987)
 S07E11
+break: 3 days
 @ Star Trek: Deep Space Nine (1993)
 S02E11-E12
 @ Star Trek: The Next Generation (1987)
@@ -186,13 +189,14 @@ S07E24
 S02E24
 @ Star Trek: The Next Generation (1987)
 S07E25-E26
-break: 3 days
+break: 1 week
 @ Star Trek: Deep Space Nine (1993)
 S02E25-E26
 S03E01-E08
 movie: Star Trek: Generations (1994) | Star Trek VII: Generations | tmdb:193 | imdb:tt0111280 | nitrate:mv-wen43dt1
 @ Star Trek: Deep Space Nine (1993)
 S03E09-E12
+break: 3 days
 @ Star Trek: Voyager (1995)
 S01E01-E03
 @ Star Trek: Deep Space Nine (1993)
@@ -241,6 +245,7 @@ S03E24
 S01E16
 @ Star Trek: Deep Space Nine (1993)
 S03E25-E26
+break: 3 days
 @ Star Trek: Voyager (1995)
 S02E01-E05
 @ Star Trek: Deep Space Nine (1993)
@@ -273,6 +278,7 @@ S04E10
 S02E12
 @ Star Trek: Deep Space Nine (1993)
 S04E11-E12
+break: 3 days
 @ Star Trek: Voyager (1995)
 S02E13-E14
 @ Star Trek: Deep Space Nine (1993)
@@ -315,13 +321,13 @@ S02E25
 S04E24
 @ Star Trek: Voyager (1995)
 S02E26
-break: 3 days
 @ Star Trek: Deep Space Nine (1993)
 S04E25-E26
 @ Star Trek: Voyager (1995)
 S03E01-E04
 @ Star Trek: Deep Space Nine (1993)
 S05E01
+break: 3 days
 @ Star Trek: Voyager (1995)
 S03E05
 @ Star Trek: Deep Space Nine (1993)
@@ -367,6 +373,7 @@ S05E14
 S03E17
 @ Star Trek: Deep Space Nine (1993)
 S05E15
+break: 3 days
 @ Star Trek: Voyager (1995)
 S03E18
 @ Star Trek: Deep Space Nine (1993)
@@ -397,7 +404,6 @@ S03E25
 S05E24
 @ Star Trek: Voyager (1995)
 S03E26
-break: 3 days
 @ Star Trek: Deep Space Nine (1993)
 S05E25-E26
 @ Star Trek: Voyager (1995)
@@ -416,6 +422,7 @@ S06E03-E05
 S04E07
 @ Star Trek: Deep Space Nine (1993)
 S06E06
+break: 1 week
 @ Star Trek: Voyager (1995)
 S04E08
 @ Star Trek: Deep Space Nine (1993)
@@ -450,6 +457,7 @@ S04E17
 S06E16
 @ Star Trek: Voyager (1995)
 S04E18-E19
+break: 3 days
 @ Star Trek: Deep Space Nine (1993)
 S06E17-E18
 @ Star Trek: Voyager (1995)
@@ -478,10 +486,11 @@ S04E25
 S06E24
 @ Star Trek: Voyager (1995)
 S04E26
-break: 3 days
 @ Star Trek: Deep Space Nine (1993)
 S06E25-E26
-S07E01-E03
+S07E01-E02
+break: 3 days
+S07E03
 @ Star Trek: Voyager (1995)
 S05E01
 @ Star Trek: Deep Space Nine (1993)
@@ -535,6 +544,7 @@ S05E17
 S07E16
 @ Star Trek: Voyager (1995)
 S05E18-E20
+break: 3 days
 @ Star Trek: Deep Space Nine (1993)
 S07E17-E19
 @ Star Trek: Voyager (1995)
@@ -559,48 +569,50 @@ S05E25
 S07E24
 @ Star Trek: Voyager (1995)
 S05E26
-break: 3 days
 @ Star Trek: Deep Space Nine (1993)
 S07E25-E26
 @ Star Trek: Voyager (1995)
-S06E01-E26
+S06E01
+break: 1 week
+S06E02-E26
+S07E01
 break: 3 days
-S07E01-E26
-break: 3 days
+S07E02-E26
+break: 1 week
 @ Star Trek: Enterprise (2001)
 S01E01-E26
+S02E01
 break: 3 days
-S02E01-E11
+S02E02-E11
 movie: Star Trek: Nemesis (2002) | tmdb:201 | imdb:tt0253754 | nitrate:mv-jf0bwrgq
 @ Star Trek: Enterprise (2001)
 S02E12-E26
 break: 3 days
 S03E01-E24
-break: 3 days
-S04E01-E22
+S04E01-E03
+break: 1 week
+S04E04-E22
 break: 1 month
 movie: Star Trek (2009) | tmdb:13475 | imdb:tt0796366 | nitrate:mv-ydktrd1b
 movie: Star Trek: Into Darkness (2013) | tmdb:54138 | imdb:tt1408101 | nitrate:mv-k8berfy8
-break: 1 month
 movie: Star Trek Beyond (2016) | tmdb:188927 | imdb:tt2660888 | nitrate:mv-kj4mjjxj
+break: 1 week
 @ Star Trek: Discovery (2017)
 S01E01-E15
-break: 1 week
 @ Star Trek: Short Treks (2018)
 S01E01-E04
 @ Star Trek: Discovery (2017)
 S02E01-E14
-break: 3 days
+break: 1 week
 @ Star Trek: Short Treks (2018)
 S02E01-E06
 @ Star Trek: Picard (2020)
 S01E01-E10
-break: 3 days
 @ Star Trek: Lower Decks (2020)
 S01E01-E10
 @ Star Trek: Discovery (2017)
 S03E01-E13
-break: 1 week
+break: 3 days
 @ Star Trek: Lower Decks (2020)
 S02E01-E10
 @ Star Trek: Prodigy (2021)
@@ -613,6 +625,7 @@ S01E05
 S04E02-E07
 @ Star Trek: Prodigy (2021)
 S01E06-E10
+break: 3 days
 @ Star Trek: Discovery (2017)
 S04E08-E11
 @ Star Trek: Picard (2020)
@@ -635,7 +648,7 @@ break: 3 days
 S01E11-E20
 @ Star Trek: Picard (2020)
 S03E01-E10
-break: 3 days
+break: 1 week
 @ Star Trek: Strange New Worlds (2022)
 S02E01-E10
 @ Star Trek: Lower Decks (2020)
@@ -654,6 +667,5 @@ S03E01-E10
 break: 3 days
 @ Star Trek: Starfleet Academy (2026)
 S01E01-E10
-break: 3 days
 @ Star Trek: Strange New Worlds (2022)
 S04E01-E10

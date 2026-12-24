@@ -14,17 +14,17 @@ movie: Stargate (1994) | tmdb:2164 | imdb:tt0111282 | nitrate:mv-5j1jaah7
 # Part 2
 @ Stargate SG-1
 S01E01-E22
-break: 1 week
+break: 3 days
 S02E01-E22
-break: 1 week
+break: 3 days
 S03E01-E22
-break: 1 week
+break: 3 days
 S04E01-E22
-break: 1 week
+break: 3 days
 S05E01-E22
-break: 1 week
+break: 3 days
 S06E01-E22
-break: 1 week
+break: 3 days
 S07E01-E22
 break: 1 week
 
@@ -65,6 +65,7 @@ S01E09
 S08E10
 @ Stargate Atlantis
 S01E10-E11
+break: 3 days
 @ Stargate SG-1
 S08E11
 @ Stargate Atlantis
@@ -84,10 +85,10 @@ S01E15
 @ Stargate SG-1
 S08E13
 S08E16-E20
-break: 1 week
 @ Stargate Atlantis
 S01E16-E20
 S02E01
+break: 1 week
 @ Stargate SG-1
 S09E01-E03
 @ Stargate Atlantis
@@ -120,6 +121,7 @@ S02E09
 S09E10-E11
 @ Stargate Atlantis
 S02E10-E11
+break: 3 days
 @ Stargate SG-1
 S09E12
 @ Stargate Atlantis
@@ -154,6 +156,7 @@ S10E01
 @ Stargate Atlantis
 S02E20
 S03E01-E02
+break: 3 days
 @ Stargate SG-1
 S10E02-E03
 @ Stargate Atlantis
@@ -194,6 +197,7 @@ S03E13
 S10E14
 @ Stargate Atlantis
 S03E14
+break: 3 days
 @ Stargate SG-1
 S10E15
 @ Stargate Atlantis
@@ -216,14 +220,14 @@ S10E19
 S03E19
 @ Stargate SG-1
 S10E20
-break: 1 week
 movie: Stargate: The Ark of Truth (2008) | tmdb:13001 | imdb:tt0942903 | nitrate:mv-6as83663
+break: 1 week
 @ Stargate Atlantis
 S03E20
 S04E01-E20
-break: 1 week
 S05E01
 movie: Stargate: Continuum (2008) | tmdb:12914 | imdb:tt0929629 | nitrate:mv-50f8vd8s
+break: 3 days
 @ Stargate Atlantis
 S05E02-E20
 break: 1 week
@@ -234,7 +238,7 @@ S01E01-E17
 S00E01-E30 | tvdb: S00E02-E31
 S00E31-E34 | tvdb: S00E33-E36
 S01E18-E20
-break: 1 week
+break: 3 days
 S02E01-E20
 break: 1 week
 

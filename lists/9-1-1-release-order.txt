@@ -6,13 +6,11 @@ breaks: 2026-12-24
 
 @ 9-1-1 (2018)
 S01E01-E10
-break: 1 week
 S02E01-E18
 break: 3 days
 S03E01-E10
 @ 9-1-1: Lone Star (2020)
 S01E01-E10
-break: 3 days
 @ 9-1-1 (2018)
 S03E11-E18
 break: 1 week
@@ -149,10 +147,9 @@ S04E16
 S06E18
 @ 9-1-1: Lone Star (2020)
 S04E17-E18
-break: 1 week
+break: 3 days
 @ 9-1-1 (2018)
 S07E01-E10
-break: 3 days
 @ 9-1-1: Lone Star (2020)
 S05E01
 @ 9-1-1 (2018)
@@ -169,6 +166,7 @@ S08E03
 S05E04
 @ 9-1-1 (2018)
 S08E04
+break: 3 days
 @ 9-1-1: Lone Star (2020)
 S05E05
 @ 9-1-1 (2018)
@@ -187,10 +185,9 @@ S05E08
 S08E08
 @ 9-1-1: Lone Star (2020)
 S05E09-E12
-break: 3 days
 @ 9-1-1 (2018)
 S08E09-E18
-break: 3 days
+break: 1 week
 S09E01
 @ 9-1-1: Nashville (2025)
 S01E01

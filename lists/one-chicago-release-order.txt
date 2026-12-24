@@ -78,13 +78,13 @@ S02E22
 
 @ Chicago P.D.
 S01E14-E15
-break: 3 days
 
 @ Chicago Fire
 S03E01
 
 @ Chicago P.D.
 S02E01
+break: 3 days
 
 @ Chicago Fire
 S03E02
@@ -180,7 +180,9 @@ S03E19
 S02E19
 
 @ Chicago Fire
-S03E20-E21
+S03E20
+break: 3 days
+S03E21
 
 @ Chicago P.D.
 S02E20
@@ -199,7 +201,6 @@ S03E23
 
 @ Chicago P.D.
 S02E22-E23
-break: 3 days
 S03E01-E02
 
 @ Chicago Fire
@@ -263,7 +264,9 @@ S04E09-E10
 S01E05
 
 @ Chicago P.D.
-S03E10-E11
+S03E10
+break: 3 days
+S03E11
 
 @ Chicago Med
 S01E06
@@ -366,13 +369,13 @@ S03E21
 
 @ Chicago Med
 S01E18
-break: 3 days
 
 @ Chicago Fire
 S04E23
 
 @ Chicago P.D.
 S03E22-E23
+break: 1 week
 S04E01
 
 @ Chicago Med
@@ -436,7 +439,9 @@ S04E07-E08
 S05E06-E09
 
 @ Chicago P.D.
-S04E09-E10
+S04E09
+break: 3 days
+S04E10
 
 @ Chicago Med
 S02E09
@@ -494,6 +499,7 @@ S04E16
 
 @ Chicago Justice
 S01E01
+break: 3 days
 
 @ Chicago Med
 S02E15
@@ -584,7 +590,6 @@ S04E22
 
 @ Chicago Med
 S02E23
-break: 3 days
 
 @ Chicago Justice
 S01E13
@@ -598,6 +603,7 @@ S05E01
 
 @ Chicago Fire
 S06E01
+break: 3 days
 
 @ Chicago P.D.
 S05E02
@@ -652,6 +658,7 @@ S03E06
 
 @ Chicago P.D.
 S05E11
+break: 3 days
 
 @ Chicago Fire
 S06E08
@@ -763,13 +770,13 @@ S03E19
 
 @ Chicago P.D.
 S05E22
-break: 3 days
 
 @ Chicago Fire
 S06E22-E23
 
 @ Chicago Med
 S03E20
+break: 1 week
 S04E01
 
 @ Chicago Fire
@@ -858,6 +865,7 @@ S07E10
 
 @ Chicago P.D.
 S06E10
+break: 3 days
 
 @ Chicago Med
 S04E11
@@ -960,7 +968,6 @@ S06E21
 
 @ Chicago Med
 S04E22
-break: 3 days
 
 @ Chicago Fire
 S07E22
@@ -976,6 +983,7 @@ S08E01
 
 @ Chicago P.D.
 S07E01
+break: 3 days
 
 @ Chicago Med
 S05E02
@@ -1057,6 +1065,7 @@ S08E10
 
 @ Chicago P.D.
 S07E10
+break: 3 days
 
 @ Chicago Med
 S05E11
@@ -1141,13 +1150,13 @@ S07E19
 
 @ Chicago Med
 S05E20
-break: 3 days
 
 @ Chicago Fire
 S08E20
 
 @ Chicago P.D.
 S07E20
+break: 1 week
 
 @ Chicago Med
 S06E01
@@ -1211,6 +1220,7 @@ S09E07
 
 @ Chicago P.D.
 S08E07
+break: 3 days
 
 @ Chicago Med
 S06E08
@@ -1292,7 +1302,6 @@ S09E16
 
 @ Chicago P.D.
 S08E16
-break: 3 days
 
 @ Chicago Med
 S07E01
@@ -1302,6 +1311,7 @@ S10E01
 
 @ Chicago P.D.
 S09E01
+break: 3 days
 
 @ Chicago Med
 S07E02
@@ -1383,6 +1393,7 @@ S10E10
 
 @ Chicago P.D.
 S09E10
+break: 3 days
 
 @ Chicago Med
 S07E11
@@ -1485,7 +1496,6 @@ S09E21
 
 @ Chicago Med
 S07E22
-break: 3 days
 
 @ Chicago Fire
 S10E22
@@ -1501,6 +1511,7 @@ S11E01
 
 @ Chicago P.D.
 S10E01
+break: 3 days
 
 @ Chicago Med
 S08E02
@@ -1591,6 +1602,7 @@ S11E11
 
 @ Chicago P.D.
 S10E11
+break: 3 days
 
 @ Chicago Med
 S08E12
@@ -1684,13 +1696,13 @@ S10E21
 
 @ Chicago Med
 S08E22
-break: 3 days
 
 @ Chicago Fire
 S11E22
 
 @ Chicago P.D.
 S10E22
+break: 1 week
 
 @ Chicago Med
 S09E01
@@ -1808,7 +1820,7 @@ S12E13
 
 @ Chicago P.D.
 S11E13
-break: 3 days
+break: 1 week
 
 @ Chicago Med
 S10E01
@@ -1908,6 +1920,7 @@ S10E11
 
 @ Chicago P.D.
 S12E11
+break: 3 days
 
 @ Chicago Med
 S10E12
@@ -2001,13 +2014,13 @@ S12E21
 
 @ Chicago Med
 S10E22
-break: 3 days
 
 @ Chicago Fire
 S13E22
 
 @ Chicago P.D.
 S12E22
+break: 1 week
 
 @ Chicago Med
 S11E01
@@ -2125,6 +2138,7 @@ S11E13
 
 @ Chicago P.D.
 S13E13
+break: 3 days
 
 @ Chicago Med
 S11E14
@@ -2191,7 +2205,6 @@ S13E20
 
 @ Chicago Med
 S11E21
-break: 3 days
 
 @ Chicago Fire
 S14E21
@@ -2207,6 +2220,7 @@ S15E01
 
 @ Chicago P.D.
 S14E01
+break: 3 days
 
 @ Chicago Med
 S12E02

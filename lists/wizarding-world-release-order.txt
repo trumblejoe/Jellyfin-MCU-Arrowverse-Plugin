@@ -17,7 +17,6 @@ movie: Harry Potter and the Deathly Hallows: Part 2 (2011) | tmdb:12445 | imdb:t
 break: 1 month
 movie: Fantastic Beasts and Where to Find Them (2016) | tmdb:259316 | imdb:tt3183660 | nitrate:mv-y62006h0
 movie: Fantastic Beasts: The Crimes of Grindelwald (2018) | tmdb:338952 | imdb:tt4123430 | nitrate:mv-2pnn0sy9
-break: 1 month
 movie: Fantastic Beasts: The Secrets of Dumbledore (2022) | tmdb:338953 | imdb:tt4123432 | nitrate:mv-q1fqwfm8
 
 # HBO series (premieres Dec 2026): pre-registered, episodes are added automatically as they air.

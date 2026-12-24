@@ -12,7 +12,7 @@ break: 3 days
 S03E01-E22
 break: 3 days
 S04E01-E23
-break: 3 days
+break: 1 week
 S05E01
 @ The Originals (2013)
 S01E01-E02
@@ -138,6 +138,7 @@ S02E12
 S06E13
 @ The Originals (2013)
 S02E13
+break: 3 days
 @ The Vampire Diaries (2009)
 S06E14
 @ The Originals (2013)
@@ -172,7 +173,7 @@ S06E21
 S02E22
 @ The Vampire Diaries (2009)
 S06E22
-break: 3 days
+break: 1 week
 S07E01
 @ The Originals (2013)
 S03E01
@@ -228,6 +229,7 @@ S03E13
 S07E14
 @ The Originals (2013)
 S03E14
+break: 3 days
 @ The Vampire Diaries (2009)
 S07E15
 @ The Originals (2013)
@@ -259,15 +261,16 @@ S03E21-E22
 break: 3 days
 @ The Vampire Diaries (2009)
 S08E01-E16
+break: 1 week
 @ The Originals (2013)
 S04E01-E13
-break: 1 week
 S05E01-E13
+break: 1 week
 @ Legacies (2018)
 S01E01-E16
-break: 1 week
+break: 3 days
 S02E01-E16
-break: 1 week
+break: 3 days
 S03E01-E16
 break: 3 days
 S04E01-E20

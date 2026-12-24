@@ -8,18 +8,18 @@ breaks: 2026-12-24
 
 @ Avatar: The Last Airbender (2005)
 S01E01-E20
-break: 1 week
+break: 3 days
 S02E01-E20
-break: 1 week
+break: 3 days
 S03E01-E21
-break: 1 week
 movie: Avatar Aang: The Last Airbender (2026) | The Legend of Aang: The Last Airbender | tmdb:980431 | imdb:tt18259538 | nitrate:mv-rdrrncgg
+break: 1 month
 @ The Legend of Korra (2012)
 S01E01-E12
 S02E01-E14
 break: 1 week
 S03E01-E13
 S04E01-E13
-break: 1 week
+break: 1 month
 @ Avatar: Seven Havens (2026)
 S01E01-E13

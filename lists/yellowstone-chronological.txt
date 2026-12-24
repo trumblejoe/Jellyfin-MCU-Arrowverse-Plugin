@@ -8,6 +8,7 @@ breaks: 2026-12-24
 
 @ 1883 (2021)
 S01E01-E10
+break: 3 days
 @ 1923 (2022)
 S01E01-E08
 S02E01-E07
@@ -15,14 +16,14 @@ break: 1 week
 @ Yellowstone (2018)
 S01E01-E09
 S02E01-E10
+break: 3 days
 S03E01-E10
-break: 1 week
 S04E01-E10
+break: 3 days
 S05E01-E14
 break: 1 week
 @ Dutton Ranch (2026)
 S01E01-E09
 @ Marshals (2026)
 S01E01-E13
-break: 1 week
 S02E01-E09

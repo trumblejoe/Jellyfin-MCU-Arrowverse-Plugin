@@ -13,6 +13,7 @@ upcoming: movie: Star Wars: Starfighter (2027-05-28) | after: Star Wars: The Ris
 # Part 1
 @ The Acolyte
 S01E01-E08
+break: 3 days
 
 # Part 2
 movie: Star Wars: Episode I - The Phantom Menace (1999) | The Phantom Menace | tmdb:1893 | imdb:tt0120915 | nitrate:mv-0ja72rdn
@@ -26,6 +27,7 @@ S03E01
 S03E03
 S01E01-E15
 S01E17-E21
+break: 3 days
 S02E01-E03
 S02E17-E19
 S02E04-E14
@@ -35,9 +37,9 @@ S03E02
 S03E04
 S03E08
 S01E22
-break: 1 week
 S03E09-E11
 S02E15
+break: 3 days
 S03E12-E22
 S04E01-E22
 break: 1 week
@@ -49,67 +51,68 @@ S06E01-E13
 S07E05-E08
 S07E01-E04
 S07E09-E12
-break: 1 week
 @ Star Wars: Tales of the Jedi
 S01E01-E06
 movie: Star Wars: Episode III - Revenge of the Sith (2005) | Revenge of the Sith | tmdb:1895 | imdb:tt0121766 | nitrate:mv-272cpgx9
+break: 1 month
 
 # Part 3
 @ Star Wars: Tales of the Empire
 S01E01-E06
 @ Star Wars: Tales of the Underworld
 S01E01-E06
-break: 1 week
 @ Star Wars: The Bad Batch
 S01E01-E16
+break: 3 days
 S02E01-E16
-break: 1 week
 S03E01-E15
+break: 1 week
 @ Star Wars: Maul - Shadow Lord
 S01E01-E10
-break: 1 week
 movie: Solo: A Star Wars Story (2018) | Solo | tmdb:348350 | imdb:tt3778644 | nitrate:mv-a0qgn73n
 @ Obi-Wan Kenobi
 S01E01-E06
+break: 3 days
 
 # Part 4
 @ Andor
 S01E01-E12
-break: 1 week
 S02E01-E12
+break: 1 week
 @ Star Wars Rebels
 S01E01-E15 | tvdb: S01E01-E13
-break: 1 week
+break: 3 days
 S02E01-E22 | tvdb: S02E01-E20
-break: 1 week
+break: 3 days
 S03E01-E22 | tvdb: S03E01-E21
-break: 1 week
+break: 3 days
 S04E01-E16
 movie: Rogue One: A Star Wars Story (2016) | Rogue One | tmdb:330459 | imdb:tt3748528 | nitrate:mv-n7qhmwfk
 movie: Star Wars (1977) | Star Wars: Episode IV - A New Hope | A New Hope | tmdb:11 | imdb:tt0076759 | nitrate:mv-rq0kjqmj
 movie: The Empire Strikes Back (1980) | Star Wars: Episode V - The Empire Strikes Back | tmdb:1891 | imdb:tt0080684 | nitrate:mv-2wzraksf
 movie: Return of the Jedi (1983) | Star Wars: Episode VI - Return of the Jedi | tmdb:1892 | imdb:tt0086190 | nitrate:mv-mcq5067t
+break: 1 month
 
 # Part 5
 @ The Mandalorian
 S01E01-E08
-break: 1 week
 S02E01-E08
 @ The Book of Boba Fett
 S01E01-E07
 @ The Mandalorian
 S03E01-E08
-break: 1 week
+break: 3 days
 @ Ahsoka
 S01E01-E08
 @ Star Wars: Skeleton Crew
 S01E01-E08
 movie: The Mandalorian and Grogu (2026) | The Mandalorian & Grogu | tmdb:1228710 | imdb:tt30825738 | nitrate:mv-ncnf5gp0
+break: 1 week
 
 # Part 6
 @ Star Wars Resistance
 S01E01-E21 | tvdb: S01E01-E20
-break: 1 week
+break: 3 days
 S02E01-E19 | tvdb: S02E01-E18
 movie: Star Wars: The Force Awakens (2015) | Star Wars: Episode VII - The Force Awakens | tmdb:140607 | imdb:tt2488496 | nitrate:mv-150awjq7
 movie: Star Wars: The Last Jedi (2017) | Star Wars: Episode VIII - The Last Jedi | tmdb:181808 | imdb:tt2527336 | nitrate:mv-yvrzsm3g

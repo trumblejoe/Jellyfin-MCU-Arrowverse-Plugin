@@ -8,13 +8,13 @@ breaks: 2026-12-24
 
 @ Avatar: The Last Airbender (2005)
 S01E01-E20
+break: 3 days
 S02E01-E20
-break: 1 week
+break: 3 days
 S03E01-E21
 break: 1 month
 @ The Legend of Korra (2012)
 S01E01-E12
-break: 1 month
 S02E01-E14
 break: 1 week
 S03E01-E13

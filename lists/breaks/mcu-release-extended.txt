@@ -2,45 +2,40 @@
 # Movies are named by a hash, so this file holds no titles.
 
 breaks: 2026-12-24
-after X-Men: The Animated Series S01E13: 1 week
 after X-Men: The Animated Series S02E13: 3 days
-after X-Men: The Animated Series S03E19: 3 days
-after Spider-Man: The Animated Series S02E14: 3 days
-after Spider-Man: The Animated Series S03E04: 3 days
+after Fantastic Four: The Animated Series S01E13: 3 days
+after Fantastic Four: The Animated Series S02E04: 3 days
+after Fantastic Four: The Animated Series S02E13: 1 week
+after The Incredible Hulk S01E05: 3 days
 after Spider-Man: The Animated Series S04E11: 3 days
-after Spider-Man: The Animated Series S05E13: 1 week
-after movie 5566fde98c64c935: 1 month
-after movie eae9f72ecf72d312: 1 month
-after movie 4784e1323997fdc8: 3 days
-after Blade: The Series S01E13: 1 week
+after Spider-Man: The Animated Series S05E13: 1 month
+after movie eae9f72ecf72d312: 1 week
 after movie 1823701699642d62: 1 week
-after movie bdea2773f99ef567: 1 week
 after movie 821856ff106cea9a: 1 week
-after movie ade2687f490693c6: 1 week
-after movie f0e34f7c73971131: 1 week
+after movie 72a31387b566cdab: 1 week
+after Agents of S.H.I.E.L.D. S01E22: 1 week
 after Agent Carter S01E08: 3 days
-after Jessica Jones S01E13: 3 days
-after Daredevil S02E13: 3 days
-after movie 173227ed9de91513: 3 days
+after movie 9260b8fcb1d01c3b: 1 week
+after Agent Carter S02E10: 3 days
+after Agents of S.H.I.E.L.D. S03E22: 1 week
 after Agents of S.H.I.E.L.D.: Slingshot S01E06: 3 days
-after Iron Fist S01E13: 3 days
-after The Defenders S01E08: 3 days
-after The Punisher S01E13: 3 days
-after Jessica Jones S02E13: 3 days
-after Luke Cage S02E13: 3 days
-after Iron Fist S02E10: 3 days
-after Daredevil S03E13: 3 days
-after Runaways S02E13: 3 days
-after Jessica Jones S03E13: 3 days
-after Runaways S03E10: 3 days
-after Helstrom S01E10: 3 days
-after The Falcon And The Winter Soldier S01E06: 3 days
-after Moon Knight S01E06: 3 days
-after I Am Groot S01E05: 3 days
-after Secret Invasion S01E06: 3 days
-after What If...? S02E09: 3 days
+after Agents of S.H.I.E.L.D. S04E22: 1 week
+after Inhumans S01E08: 3 days
+after movie 3815e6868d9cddbf: 3 days
+after Agents of S.H.I.E.L.D. S05E22: 1 week
+after Cloak and Dagger S01E10: 3 days
+after The Gifted S02E10: 3 days
+after The Gifted S02E16: 3 days
+after Cloak and Dagger S02E10: 1 week
+after Legion S03E08: 1 week
+after Helstrom S01E10: 1 month
+after Loki S01E06: 3 days
+after Hawkeye S01E06: 1 week
+after Ms. Marvel S01E06: 3 days
+after movie 4bbb243efdd416fe: 1 week
+after movie 7bae27b1d2a22388: 3 days
+after movie 0748f60159cc795c: 1 week
 after What If...? S03E08: 3 days
-after Daredevil: Born Again S01E09: 3 days
-after Marvel Zombies S01E04: 3 days
-after Wonder Man S01E08: 3 days
-after VisionQuest S01E08: 3 days
+after movie 020ca5c8d4e1fa28: 3 days
+after movie a61bc3d6633a5737: 3 days
+after X-Men '97 S02E09: 1 week

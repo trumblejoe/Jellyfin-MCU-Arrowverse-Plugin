@@ -29,13 +29,12 @@ movie: Battlestar Galactica: Razor (2007) | Razor | Battlestar Galactica Razor |
 S00E05 | tvdb: S00E04-E05
 S04E01-E10
 S00E06 | tvdb: S00E10-E19
-break: 1 week
 S04E11-E21 | tvdb: S04E11-E20
 
 movie: Battlestar Galactica: The Plan (2009) | The Plan | Battlestar Galactica The Plan | tmdb:105077 | imdb:tt1286130 | nitrate:mv-44aqpbjm
+break: 1 month
 
 @ Caprica
 S01E01-E18
-break: 1 month
 
 movie: Battlestar Galactica: Blood & Chrome (2012) | Blood & Chrome | Battlestar Galactica: Blood and Chrome | tmdb:257368 | imdb:tt1704292 | nitrate:mv-z924430m

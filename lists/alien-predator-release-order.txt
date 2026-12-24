@@ -15,6 +15,7 @@ movie: Alien³ (1992) | Alien 3 | tmdb:8077 | imdb:tt0103644 | nitrate:mv-243jrm
 movie: Alien Resurrection (1997) | Alien: Resurrection | tmdb:8078 | imdb:tt0118583 | nitrate:mv-std13h8t
 movie: AVP: Alien vs. Predator (2004) | Alien vs. Predator | AVP | tmdb:395 | imdb:tt0370263 | nitrate:mv-xkt40vvs
 movie: Aliens vs Predator: Requiem (2007) | AVPR: Aliens vs Predator - Requiem | Aliens vs. Predator: Requiem | tmdb:440 | imdb:tt0758730 | nitrate:mv-ck5bhfwz
+break: 1 week
 movie: Predators (2010) | tmdb:34851 | imdb:tt1424381 | nitrate:mv-kt07dy20
 movie: Prometheus (2012) | tmdb:70981 | imdb:tt1446714 | nitrate:mv-7t20fe2r
 movie: Alien: Covenant (2017) | tmdb:126889 | imdb:tt2316204 | nitrate:mv-vryepxbr
@@ -24,5 +25,4 @@ movie: Alien: Romulus (2024) | tmdb:945961 | imdb:tt18412256 | nitrate:mv-637yzg
 movie: Predator: Killer of Killers (2025) | tmdb:1376434 | imdb:tt36463894 | nitrate:mv-83st4s4z
 @ Alien: Earth
 S01E01-E08
-break: 3 days
 movie: Predator: Badlands (2025) | tmdb:1242898 | imdb:tt31227572 | nitrate:mv-nem83mn6
