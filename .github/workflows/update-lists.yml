@@ -18,7 +18,7 @@ on:
   workflow_dispatch:
   push:                    # publish hand edits to the lists too
     branches: [main]
-    paths: ['src/Jellyfin.Plugin.WatchOrder/Lists/**', 'src/Jellyfin.Plugin.WatchOrder/Covers/**']
+    paths: ['src/Jellyfin.Plugin.WatchOrder/Lists/**', 'src/Jellyfin.Plugin.WatchOrder/Covers/**', 'src/Jellyfin.Plugin.WatchOrder/Breaks/**']
 
 permissions:
   contents: write   # commit list updates to main; publish them to the data branch
@@ -39,21 +39,35 @@ jobs:
         run: python3 -I tools/lists/update_lists.py --report report.md
 
       - uses: actions/setup-dotnet@v6
-        if: steps.lists.outputs.changed == 'true'
         with:
           dotnet-version: '10.0.x'
 
+      # Recommended breaks after anything new. Not worth failing the week's updates over.
+      - name: Add breaks after new titles
+        continue-on-error: true
+        run: |
+          mkdir -p "$RUNNER_TEMP/guides"
+          git fetch -q --depth=1 origin data
+          for f in mcu arrowverse; do git show FETCH_HEAD:$f.snapshot.json > "$RUNNER_TEMP/guides/$f.snapshot.json"; done
+          dotnet run -c Release --project tools/GuideDataUpdater -- --entries "$RUNNER_TEMP/guides" > "$RUNNER_TEMP/entries.json"
+          python3 -I tools/lists/breaks.py --entries "$RUNNER_TEMP/entries.json" --lists
+
+      - name: See what changed
+        id: files
+        run: |
+          git add -A src/Jellyfin.Plugin.WatchOrder/Lists src/Jellyfin.Plugin.WatchOrder/Breaks tools/lists/shows.json
+          git diff --cached --quiet && echo "changed=false" >> "$GITHUB_OUTPUT" || echo "changed=true" >> "$GITHUB_OUTPUT"
+
       - name: Test the updated lists
-        if: steps.lists.outputs.changed == 'true'
+        if: steps.files.outputs.changed == 'true'
         run: dotnet test -c Release
 
       - name: Commit the updated lists
-        if: steps.lists.outputs.changed == 'true'
+        if: steps.files.outputs.changed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
-          git add src/Jellyfin.Plugin.WatchOrder/Lists tools/lists/shows.json
-          git commit -q -m "Update lists: newly aired episodes and released movies" -m "$(sed -n '/## Added automatically/,/## Needs Claude/p' report.md | grep '^- ')"
+          git commit -q -m "Update lists: newly aired episodes, released movies and breaks" -m "$(sed -n '/## Added automatically/,/## Needs Claude/p' report.md | grep '^- ' || true)"
           git push -q origin HEAD:main
 
       - name: Publish the lists to the data branch
@@ -65,7 +79,8 @@ jobs:
           mkdir -p data-branch/lists
           rm -f data-branch/lists/*.txt
           cp src/Jellyfin.Plugin.WatchOrder/Lists/*.txt src/Jellyfin.Plugin.WatchOrder/Lists/ids.json data-branch/lists/
-          mkdir -p data-branch/lists/covers
+          mkdir -p data-branch/lists/covers data-branch/lists/breaks
+          cp src/Jellyfin.Plugin.WatchOrder/Breaks/*.txt data-branch/lists/breaks/
           cp src/Jellyfin.Plugin.WatchOrder/Covers/*.jpg data-branch/lists/covers/
           python3 -I -c "import json,os; print(json.dumps(sorted(f[:-4] for f in os.listdir('data-branch/lists') if f.endswith('.txt'))))" > data-branch/lists/index.json
           cd data-branch

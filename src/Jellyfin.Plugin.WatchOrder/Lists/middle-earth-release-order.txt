@@ -5,18 +5,23 @@
 playlist: Middle-earth Release
 description: The Lord of the Rings and Hobbit films, The War of the Rohirrim and The Rings of Power in the order they came out. Best for a first watch.
 updates: auto
+breaks: 2026-12-24
 upcoming: movie: The Lord of the Rings: The Hunt for Gollum (2027-12-17) | alt: The Hunt for Gollum
 
 movie: The Lord of the Rings: The Fellowship of the Ring (2001) | tmdb:120 | imdb:tt0120737 | nitrate:mv-n343zc6k
 movie: The Lord of the Rings: The Two Towers (2002) | tmdb:121 | imdb:tt0167261 | nitrate:mv-mmnkh6fq
 movie: The Lord of the Rings: The Return of the King (2003) | tmdb:122 | imdb:tt0167260 | nitrate:mv-s6avvs5c
+break: 1 month
 movie: The Hobbit: An Unexpected Journey (2012) | tmdb:49051 | imdb:tt0903624 | nitrate:mv-fv9t32wh
 movie: The Hobbit: The Desolation of Smaug (2013) | tmdb:57158 | imdb:tt1170358 | nitrate:mv-t59ckwhk
 movie: The Hobbit: The Battle of the Five Armies (2014) | tmdb:122917 | imdb:tt2310332 | nitrate:mv-vhng55vm
+break: 1 month
 @ The Lord of the Rings: The Rings of Power
 S01E01-E08
+break: 1 month
 S02E01-E08
 movie: The Lord of the Rings: The War of the Rohirrim (2024) | tmdb:839033 | imdb:tt14824600 | nitrate:mv-av9zj4c5
+break: 1 month
 @ The Lord of the Rings: The Rings of Power
 S03E01-E04
 @ The Lord of the Rings: The Rings of Power

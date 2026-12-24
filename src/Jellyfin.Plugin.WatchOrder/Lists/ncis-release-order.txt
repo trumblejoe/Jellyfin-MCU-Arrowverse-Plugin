@@ -2,16 +2,25 @@
 playlist: NCIS Release
 description: The NCIS franchise in release order (8 series). Good for a first watch.
 updates: auto
+breaks: 2026-12-24
 
 @ JAG (1995)
 S01E01-E22
+break: 1 week
 S02E01-E15
+break: 3 days
 S03E01-E24
+break: 3 days
 S04E01-E24
+break: 3 days
 S05E01-E25
+break: 3 days
 S06E01-E24
+break: 3 days
 S07E01-E24
+break: 3 days
 S08E01-E24
+break: 3 days
 @ NCIS (2003)
 S01E01
 @ JAG (1995)
@@ -94,6 +103,7 @@ S01E22
 S09E23
 @ NCIS (2003)
 S01E23
+break: 3 days
 @ JAG (1995)
 S10E01
 @ NCIS (2003)
@@ -162,10 +172,15 @@ S02E20
 S10E22
 @ NCIS (2003)
 S02E21-E23
+break: 3 days
 S03E01-E24
+break: 3 days
 S04E01-E24
+break: 3 days
 S05E01-E19
+break: 3 days
 S06E01-E25
+break: 3 days
 S07E01
 @ NCIS: Los Angeles (2009)
 S01E01
@@ -261,6 +276,7 @@ S01E23
 S07E24
 @ NCIS: Los Angeles (2009)
 S01E24
+break: 3 days
 @ NCIS (2003)
 S08E01
 @ NCIS: Los Angeles (2009)
@@ -353,6 +369,7 @@ S02E23
 S08E24
 @ NCIS: Los Angeles (2009)
 S02E24
+break: 3 days
 @ NCIS (2003)
 S09E01
 @ NCIS: Los Angeles (2009)
@@ -445,6 +462,7 @@ S03E22
 S09E24
 @ NCIS: Los Angeles (2009)
 S03E23-E24
+break: 3 days
 @ NCIS (2003)
 S10E01
 @ NCIS: Los Angeles (2009)
@@ -541,6 +559,7 @@ S04E23
 S10E24
 @ NCIS: Los Angeles (2009)
 S04E24
+break: 3 days
 @ NCIS (2003)
 S11E01
 @ NCIS: Los Angeles (2009)
@@ -633,6 +652,7 @@ S05E23
 S11E24
 @ NCIS: Los Angeles (2009)
 S05E24
+break: 3 days
 @ NCIS (2003)
 S12E01
 @ NCIS: Los Angeles (2009)
@@ -713,6 +733,7 @@ S06E23
 S12E24
 @ NCIS: Los Angeles (2009)
 S06E24
+break: 3 days
 S07E01
 @ NCIS (2003)
 S13E01
@@ -792,6 +813,7 @@ S13E21
 S07E23-E24
 @ NCIS (2003)
 S13E22-E24
+break: 3 days
 S14E01
 @ NCIS: Los Angeles (2009)
 S08E01-E02
@@ -865,6 +887,7 @@ S14E23
 S08E24
 @ NCIS (2003)
 S14E24
+break: 3 days
 S15E01
 @ NCIS: Los Angeles (2009)
 S09E01
@@ -946,6 +969,7 @@ S15E23
 S09E23-E24
 @ NCIS (2003)
 S15E24
+break: 3 days
 S16E01
 @ NCIS: Los Angeles (2009)
 S10E01
@@ -1031,6 +1055,7 @@ S16E23
 S10E24
 @ NCIS (2003)
 S16E24
+break: 3 days
 S17E01
 @ NCIS: Los Angeles (2009)
 S11E01
@@ -1098,6 +1123,7 @@ S11E20
 S17E20
 @ NCIS: Los Angeles (2009)
 S11E21-E22
+break: 1 week
 S12E01-E02
 @ NCIS (2003)
 S18E01
@@ -1137,6 +1163,7 @@ S18E15
 S12E18
 @ NCIS (2003)
 S18E16
+break: 3 days
 S19E01
 @ NCIS: Hawai'i (2021)
 S01E01
@@ -1248,6 +1275,7 @@ S19E20
 S01E21
 @ NCIS: Los Angeles (2009)
 S13E22
+break: 3 days
 @ NCIS (2003)
 S19E21
 @ NCIS: Hawai'i (2021)
@@ -1368,6 +1396,7 @@ S20E21
 S02E21
 @ NCIS: Los Angeles (2009)
 S14E21
+break: 3 days
 @ NCIS (2003)
 S20E22
 @ NCIS: Hawai'i (2021)
@@ -1414,6 +1443,7 @@ S03E09
 S21E10
 @ NCIS: Hawai'i (2021)
 S03E10
+break: 3 days
 @ NCIS (2003)
 S22E01
 @ NCIS: Origins (2024)
@@ -1500,6 +1530,7 @@ S22E19
 S01E18
 @ NCIS (2003)
 S22E20
+break: 3 days
 @ NCIS: Tony & Ziva (2025)
 S01E01-E08
 @ NCIS (2003)
@@ -1612,6 +1643,7 @@ S03E17
 S23E19
 @ NCIS: Origins (2024)
 S02E18
+break: 3 days
 @ NCIS: Sydney (2023)
 S03E18
 @ NCIS (2003)

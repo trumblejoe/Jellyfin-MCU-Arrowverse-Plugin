@@ -4,6 +4,7 @@
 playlist: Mad Max Chronological
 description: The Mad Max films in story order, with Furiosa before Fury Road. Best for a rewatch.
 updates: ongoing
+breaks: 2026-12-24
 
 movie: Mad Max (1979) | tmdb:9659 | imdb:tt0079501 | nitrate:mv-1s6vyt37
 movie: The Road Warrior (1981) | Mad Max 2 | Mad Max 2: The Road Warrior | tmdb:8810 | imdb:tt0082694 | nitrate:mv-sbdyfa7j

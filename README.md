@@ -188,6 +188,8 @@ S01E01-E15 | tvdb: S01E01-E13   # the same episodes as TheTVDB numbers them, whe
 movie: Some Movie (1993)        # a movie by title and year (Movies library, or a show's specials)
 movie: Main Title (2001) | Other Title   # alternate titles after "|"
 movie: Some Movie (1993) | tmdb:123 | imdb:tt0000456 | nitrate:mv-0a1b2c3d   # database ids
+break: 1 week                   # a recommended break here: days, weeks or months ("break:" alone: a good place to stop)
+breaks: 2026-12-24              # how far breaks have been worked out (see Breaks and Recommended)
 ```
 
 - **Episode codes follow the [Nitrate Metadata DB](https://github.com/trumblejoe/nitrate-metadata-db)**, where a two-part
@@ -256,6 +258,30 @@ them every week for new films and series. New titles are added to `auto` lists. 
 (`ongoing`) lists only a person knows the right place, so those go into the `list-updates` issue.
 TheTVDB can miss a title or be late with one, so look over a new list once.
 
+## Breaks and Recommended
+
+Jellyfin's playlists can only hold videos, so these are for apps that ask the plugin for them.
+[Nitrate](https://github.com/trumblejoe/nitrate) shows both; other apps play the playlists as before.
+
+- **Breaks** are places to pause for a while: "1 week" after a season, "1 month" where a film came out years
+  after the one before. Each is a `break:` line in a built-in list. The MCU and Arrowverse guides have no
+  such lines, so theirs are in `src/Jellyfin.Plugin.WatchOrder/Breaks/`, one file per playlist, as
+  `after Some Show S01E13: 1 week` (movies are named by a hash, never by title).
+- `tools/lists/breaks.py` proposes them. In release orders a break goes where nothing came out for much longer
+  than usual; in every order, where a season ends, once enough has been watched since the last break.
+  The weekly **Update lists** run only adds breaks after newer titles, so any you change or remove stay that way.
+- A break after something that isn't in a user's library moves back to the last item before it that is.
+- **Recommended** is a tick beside each playlist on the settings page, for everyone who has it.
+- Apps read both from `GET /WatchOrder/Guides`: the plugin's playlists the signed-in user can see, as ids only.
+
+## Your own playlists
+
+Under **Your own playlists** on the settings page, find shows and movies in your library, put them in order
+and add breaks. Everyone ticked gets a copy, like any other playlist. **Start from a Jellyfin playlist** reads one
+of yours: keep its name and that playlist becomes your copy. Only movies and numbered episodes can be in
+one. They're kept as list files in the plugin's data folder (`own/`), and never leave your server. Removing one
+from the plugin leaves the playlists in Jellyfin.
+
 ## Matching
 
 Each entry is matched to your library in this order:
@@ -320,8 +346,9 @@ fixed alias shows up right after you save, with no sync needed.
 - `Sync/LibraryMatcher.cs` matches by database id, then by normalized name. It ignores "Marvel's" and
   "DC's" prefixes, a trailing "(2014)", punctuation, and `&` vs. "and". When two shows share
   a name, the air year decides which one is meant.
-- `Sync/WatchedListener.cs` removes an item from a user's playlists the moment that user
-  finishes it (when "Remove watched items" is on).
+- `Sync/WatchedListener.cs` removes an item from the front of a user's playlists half a minute after that
+  user finishes it (when "Start at my next unwatched item" is on). The wait lets an app that keeps its own
+  progress for playlists (Nitrate) put the watched mark back first.
 - `Sources/GuideDownloader.cs` + `Sources/GuideSnapshotStore.cs` download each guide and pick the
   site or the newest backup (see below). `tools/GuideDataUpdater` is the same code run by the
   GitHub workflow.

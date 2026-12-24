@@ -37,6 +37,18 @@ public sealed record WatchOrderEntry(
     /// </summary>
     [System.Text.Json.Serialization.JsonIgnore]
     public TwoNumberings? Numberings { get; init; }
+
+    /// <summary>The day it aired or came out, where the guide says (for working out breaks).</summary>
+    [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
+    public DateOnly? Aired { get; init; }
+
+    /// <summary>A few minutes long (a One-Shot, a web clip): it doesn't count towards how long someone's been watching.</summary>
+    [System.Text.Json.Serialization.JsonIgnore]
+    public bool IsShort { get; init; }
+
+    /// <summary>The recommended break after this entry, if any.</summary>
+    [System.Text.Json.Serialization.JsonIgnore]
+    public ListBreak? BreakAfter { get; init; }
 }
 
 /// <summary>
@@ -62,4 +74,7 @@ public sealed record WatchOrderList(string PlaylistName, IReadOnlyList<WatchOrde
     /// page: what the order is and who it's best for.
     /// </summary>
     public string? Description { get; init; }
+
+    /// <summary>Made on this server in the plugin's settings (see <see cref="OwnLists"/>).</summary>
+    public bool Own { get; init; }
 }

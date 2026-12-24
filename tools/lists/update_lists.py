@@ -108,6 +108,9 @@ class ListFile:
         self.changed = True
 
     def insert_after(self, index, new_lines):
+        # A break belongs to the line before it: what's new goes after both.
+        while index + 1 < len(self.lines) and self.lines[index + 1].startswith("break:"):
+            index += 1
         self.lines[index + 1:index + 1] = new_lines
         self.changed = True
 

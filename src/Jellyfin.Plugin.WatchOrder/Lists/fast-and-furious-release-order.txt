@@ -4,6 +4,7 @@
 playlist: Fast & Furious Release
 description: The Fast & Furious films in the order they came out. Best for a first watch.
 updates: auto
+breaks: 2026-12-24
 upcoming: movie: Fast X: Part 2 (2027-03-17) | alt: Fast X Part 2 | alt: Fast & Furious 11
 
 movie: The Fast and the Furious (2001) | The Fast and the Furious (2001) | tmdb:9799 | imdb:tt0232500 | nitrate:mv-n5x3s20a

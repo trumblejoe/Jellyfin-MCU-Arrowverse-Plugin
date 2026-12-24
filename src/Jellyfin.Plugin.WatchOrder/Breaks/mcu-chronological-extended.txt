@@ -1,0 +1,38 @@
+# Breaks of the playlist 'mcu-chronological-extended'. See tools/lists/breaks.py and Sources/GuideBreaks.cs.
+# Movies are named by a hash, so this file holds no titles.
+
+breaks: 2026-12-24
+after Agent Carter S01E08: 1 week
+after Legion S01E08: 1 week
+after X-Men: The Animated Series S01E13: 1 week
+after Spider-Man: The Animated Series S01E13: 1 week
+after X-Men: The Animated Series S04E17: 1 week
+after Iron Man: The Animated Series S02E13: 1 week
+after X-Men: The Animated Series S05E14: 1 week
+after The Incredible Hulk S02E08: 1 week
+after X-Men '97 S02E09: 1 week
+after Blade: The Series S01E13: 1 week
+after Agents of S.H.I.E.L.D. S01E22: 1 week
+after Daredevil S01E13: 1 week
+after Daredevil S02E13: 1 week
+after Iron Fist S01E13: 1 week
+after Your Friendly Neighborhood Spider-Man S01E10: 1 week
+after Inhumans S01E08: 1 week
+after Cloak and Dagger S01E10: 1 week
+after Agents of S.H.I.E.L.D. S04E22: 1 week
+after Luke Cage S02E13: 1 week
+after Runaways S01E10: 1 week
+after Runaways S02E13: 1 week
+after The Gifted S01E13: 1 week
+after Runaways S03E10: 1 week
+after Agents of S.H.I.E.L.D. S06E13: 1 week
+after Helstrom S01E10: 1 week
+after Loki S01E06: 1 week
+after WandaVision S01E09: 1 week
+after Hawkeye S01E06: 1 week
+after She-Hulk: Attorney at Law S01E09: 1 week
+after Ironheart S01E06: 1 week
+after Secret Invasion S01E06: 1 week
+after Agatha All Along S01E09: 1 week
+after Daredevil: Born Again S02E08: 1 week
+after VisionQuest S01E08: 1 week

@@ -73,9 +73,30 @@ public static class ListDownloader
             updated++;
         }
 
+        await RefreshBreaksAsync(http, baseUrl, folder, ct).ConfigureAwait(false);
         await RefreshIdsAsync(http, baseUrl, folder, ct).ConfigureAwait(false);
         await FetchCoversAsync(http, baseUrl, folder, ct).ConfigureAwait(false);
         return new Result(updated, unchanged, rejected, null);
+    }
+
+    /// <summary>Newer breaks for the MCU and Arrowverse playlists. Optional: without them the last copy is used.</summary>
+    private static async Task RefreshBreaksAsync(HttpClient http, string baseUrl, string folder, CancellationToken ct)
+    {
+        foreach (var key in GuideBreaks.Keys)
+        {
+            try
+            {
+                var text = await http.GetStringAsync(baseUrl + "breaks/" + key + ".txt", ct).ConfigureAwait(false);
+                GuideBreaks.Parse(text);
+                var path = GuideBreaks.PathFor(folder, key);
+                Directory.CreateDirectory(Path.GetDirectoryName(path)!);
+                await SaveAsync(path, System.Text.Encoding.UTF8.GetBytes(text), ct).ConfigureAwait(false);
+            }
+            catch (Exception ex) when (IsDownloadProblem(ex, ct))
+            {
+                // The breaks already here stay.
+            }
+        }
     }
 
     /// <summary>Newer database ids. Optional: without them the last copy is used.</summary>

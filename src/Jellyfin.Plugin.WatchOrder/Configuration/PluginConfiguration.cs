@@ -35,6 +35,12 @@ public class PluginConfiguration : BasePluginConfiguration
     /// </summary>
     public string[] ExcludedUserPlaylists { get; set; } = [];
 
+    /// <summary>
+    /// Names of the playlists marked Recommended, for everyone who has them. Shown by apps that ask
+    /// (Nitrate); Jellyfin's own playlists have no such mark.
+    /// </summary>
+    public string[] RecommendedPlaylists { get; set; } = [];
+
     public bool EnableArrowverse { get; set; } = true;
 
     // MCU playlists: each order has a canon playlist and an Extended (canon + non-canon) playlist.

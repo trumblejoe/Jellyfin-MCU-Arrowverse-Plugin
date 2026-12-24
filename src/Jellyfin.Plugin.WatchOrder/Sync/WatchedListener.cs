@@ -1,6 +1,8 @@
+using System.Collections.Concurrent;
 using Jellyfin.Plugin.WatchOrder.Configuration;
 using MediaBrowser.Controller.Library;
 using MediaBrowser.Controller.Playlists;
+using MediaBrowser.Controller.Session;
 using MediaBrowser.Model.Entities;
 using MediaBrowser.Model.Tasks;
 using Microsoft.Extensions.Hosting;
@@ -22,6 +24,15 @@ public sealed class WatchedListener : IHostedService
     private readonly IPlaylistManager _playlistManager;
     private readonly ILibraryManager _libraryManager;
     private readonly ITaskManager _taskManager;
+    private readonly ISessionManager _sessionManager;
+    private readonly CancellationTokenSource _stopping = new();
+
+    /// <summary>How many times each user has had something marked watched: the wait that's the latest acts.</summary>
+    private readonly ConcurrentDictionary<Guid, int> _latest = new();
+
+    /// <summary>How long a watched mark has to stand before the item leaves the playlist.</summary>
+    private static readonly TimeSpan Settle = TimeSpan.FromSeconds(30);
+
     private readonly ILogger<WatchedListener> _logger;
 
     public WatchedListener(
@@ -30,6 +41,7 @@ public sealed class WatchedListener : IHostedService
         IPlaylistManager playlistManager,
         ILibraryManager libraryManager,
         ITaskManager taskManager,
+        ISessionManager sessionManager,
         ILogger<WatchedListener> logger)
     {
         _userDataManager = userDataManager;
@@ -37,6 +49,7 @@ public sealed class WatchedListener : IHostedService
         _userManager = userManager;
         _playlistManager = playlistManager;
         _taskManager = taskManager;
+        _sessionManager = sessionManager;
         _logger = logger;
     }
 
@@ -49,10 +62,11 @@ public sealed class WatchedListener : IHostedService
     public Task StopAsync(CancellationToken cancellationToken)
     {
         _userDataManager.UserDataSaved -= OnUserDataSaved;
+        _stopping.Cancel();
         return Task.CompletedTask;
     }
 
-    private async void OnUserDataSaved(object? sender, UserDataSaveEventArgs e)
+    private void OnUserDataSaved(object? sender, UserDataSaveEventArgs e)
     {
         try
         {
@@ -78,31 +92,7 @@ public sealed class WatchedListener : IHostedService
                 return;
             }
 
-            var user = _userManager.GetUserById(e.UserId);
-            if (user is null)
-            {
-                return;
-            }
-
-            var itemId = e.Item.Id;
-
-            // Only this user's own copies; other users' playlists follow their own watched status.
-            // Only the watched run at the FRONT is removed: something watched out of order further
-            // down stays in its place until the user gets there.
-            foreach (var playlist in ManagedPlaylists.OwnedBy(_playlistManager, e.UserId)
-                         .Where(p => p.LinkedChildren.Any(c => c.ItemId == itemId))
-                         .ToList())
-            {
-                var ids = playlist.LinkedChildren.Select(c => c.ItemId ?? Guid.Empty).ToList();
-                var front = WatchProgress.WatchedAtFront(ids, id => IsWatched(user, id, itemId));
-                if (front.Count > 0)
-                {
-                    await _playlistManager.RemoveItemFromPlaylistAsync(
-                            playlist.Id.ToString("N"),
-                            front.Select(id => id.ToString("N")))
-                        .ConfigureAwait(false);
-                }
-            }
+            _ = RemoveWhenSettledAsync(e.UserId);
         }
         catch (Exception ex)
         {
@@ -112,17 +102,55 @@ public sealed class WatchedListener : IHostedService
     }
 
     /// <summary>
-    /// Watched status for one playlist item. The item that was just finished counts as watched
-    /// even if its saved user data isn't visible yet.
+    /// Removes the user's watched items from the front of their playlists once nothing has been marked
+    /// watched for <see cref="Settle"/>. Not at once: an app may put the mark back (Nitrate keeps
+    /// what's watched from a playlist apart from the user's own marks, and undoes the mark as playback
+    /// stops), and the item would be gone from the playlist until the next sync.
     /// </summary>
-    private bool IsWatched(Jellyfin.Database.Implementations.Entities.User user, Guid id, Guid justWatched)
+    private async Task RemoveWhenSettledAsync(Guid userId)
     {
-        if (id == justWatched)
+        try
         {
-            return true;
-        }
+            // Jellyfin marks an item watched during the credits and says so every few seconds: the last one counts.
+            var mine = _latest.AddOrUpdate(userId, 1, (_, n) => n + 1);
+            await Task.Delay(Settle, _stopping.Token).ConfigureAwait(false);
+            if (_latest.GetValueOrDefault(userId) != mine || _userManager.GetUserById(userId) is not { } user)
+            {
+                return;
+            }
 
-        var item = _libraryManager.GetItemById(id);
-        return item is not null && _userDataManager.GetUserData(user, item)?.Played == true;
+            var playing = _sessionManager.Sessions
+                .Where(s => s.UserId == userId || s.AdditionalUsers.Any(u => u.UserId == userId))
+                .Select(s => s.NowPlayingItem?.Id)
+                .OfType<Guid>()
+                .ToHashSet();
+
+            // Only this user's own copies; other users' playlists follow their own watched status.
+            // Only the watched run at the FRONT is removed: something watched out of order further
+            // down stays in its place until the user gets there.
+            foreach (var playlist in ManagedPlaylists.OwnedBy(_playlistManager, userId).ToList())
+            {
+                var ids = playlist.LinkedChildren.Select(c => c.ItemId ?? Guid.Empty).ToList();
+                var front = WatchProgress.WatchedAtFront(ids, id => !playing.Contains(id) && IsWatched(user, id));
+                if (front.Count > 0)
+                {
+                    await _playlistManager.RemoveItemFromPlaylistAsync(
+                            playlist.Id.ToString("N"),
+                            front.Select(id => id.ToString("N")))
+                        .ConfigureAwait(false);
+                }
+            }
+        }
+        catch (OperationCanceledException)
+        {
+            // The server is stopping; the next sync catches up.
+        }
+        catch (Exception ex)
+        {
+            _logger.LogWarning(ex, "Watch Order: couldn't remove a watched item from the playlists.");
+        }
     }
+
+    private bool IsWatched(Jellyfin.Database.Implementations.Entities.User user, Guid id) =>
+        _libraryManager.GetItemById(id) is { } item && _userDataManager.GetUserData(user, item)?.Played == true;
 }

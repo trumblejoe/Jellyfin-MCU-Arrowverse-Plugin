@@ -10,14 +10,18 @@
 playlist: Battlestar Galactica Release
 description: The 2003 miniseries, the series and its webisodes, Razor, The Plan, Caprica and Blood & Chrome, in the order they came out.
 updates: finished
+breaks: 2026-12-24
 
 movie: Battlestar Galactica (2003) | Battlestar Galactica: The Miniseries | Battlestar Galactica: Miniseries | Battlestar Galactica Miniseries
 @ Battlestar Galactica (2003)
 S00E01-E02
 S01E01-E13
+break: 3 days
 S02E01-E20
+break: 3 days
 S00E03 | tvdb: S00E23-E32
 S03E01-E20
+break: 1 week
 S00E04 | tvdb: S00E33-E39
 
 movie: Battlestar Galactica: Razor (2007) | Razor | Battlestar Galactica Razor | tmdb:69315 | imdb:tt0991178 | nitrate:mv-gfabvj3h
@@ -25,11 +29,13 @@ movie: Battlestar Galactica: Razor (2007) | Razor | Battlestar Galactica Razor |
 S00E05 | tvdb: S00E04-E05
 S04E01-E10
 S00E06 | tvdb: S00E10-E19
+break: 1 week
 S04E11-E21 | tvdb: S04E11-E20
 
 movie: Battlestar Galactica: The Plan (2009) | The Plan | Battlestar Galactica The Plan | tmdb:105077 | imdb:tt1286130 | nitrate:mv-44aqpbjm
 
 @ Caprica
 S01E01-E18
+break: 1 month
 
 movie: Battlestar Galactica: Blood & Chrome (2012) | Blood & Chrome | Battlestar Galactica: Blood and Chrome | tmdb:257368 | imdb:tt1704292 | nitrate:mv-z924430m

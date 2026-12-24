@@ -4,6 +4,7 @@
 playlist: X-Men Release
 description: Fox's X-Men films, with Deadpool and Logan, in release order. Good for a first watch.
 updates: finished
+breaks: 2026-12-24
 
 movie: X-Men (2000) | tmdb:36657 | imdb:tt0120903 | nitrate:mv-m8xe0c07
 movie: X2 (2003) | X2: X-Men United | X-Men 2 | tmdb:36658 | imdb:tt0290334 | nitrate:mv-wmpeyvp2
@@ -18,4 +19,5 @@ movie: Logan (2017) | tmdb:263115 | imdb:tt3315342 | nitrate:mv-4bweynec
 movie: Deadpool 2 (2018) | tmdb:383498 | imdb:tt5463162 | nitrate:mv-srnkd51g
 movie: Dark Phoenix (2019) | X-Men: Dark Phoenix | tmdb:320288 | imdb:tt6565702 | nitrate:mv-w2gb07qk
 movie: The New Mutants (2020) | tmdb:340102 | imdb:tt4682266 | nitrate:mv-s0xdmxcs
+break: 1 month
 movie: Deadpool & Wolverine (2024) | tmdb:533535 | imdb:tt6263850 | nitrate:mv-tn3cq1de

@@ -28,6 +28,10 @@ namespace Jellyfin.Plugin.WatchOrder.Sources;
 /// movie: Some Movie (1993) | tvdb: Show S00E02   a movie TheTVDB files as a show's special
 /// movie: Some Movie (1993)              a movie, by title and year (Movies library, or a show's specials)
 /// movie: Main Title (2001) | Other Title  alternate titles after "|"
+/// break: 1 week                        a recommended break after the entry above: days, weeks or months
+/// break:                               a good place to stop, with no countdown
+/// breaks: 2026-12-24                   how far tools/lists/breaks.py has looked for breaks; it only adds
+///                                       ones after newer titles, so breaks changed by hand stay
 /// movie: Some Movie (1993) | tmdb:123 | imdb:tt0000456 | nitrate:mv-0a1b2c3d   database ids, matched before the title
 /// </code>
 /// Episode codes follow the Nitrate database's aired order (a two-part episode is two episodes).
@@ -42,7 +46,8 @@ public static partial class BuiltInLists
     /// any newer copies downloaded to the server (read fresh each time, so updates apply without
     /// a restart).
     /// </summary>
-    public static IReadOnlyList<WatchOrderList> All => LoadEmbedded();
+    public static IReadOnlyList<WatchOrderList> All =>
+        Load(DownloadFolder).Concat(OwnLists.Load(OwnLists.Folder)).OrderBy(l => l.PlaylistName, StringComparer.OrdinalIgnoreCase).ToList();
 
     [GeneratedRegex(@"^S(\d+)E(\d+)(?:-(?:S(\d+))?E(\d+))?$", RegexOptions.IgnoreCase)]
     private static partial Regex CodeRegex();
@@ -58,6 +63,22 @@ public static partial class BuiltInLists
 
     [GeneratedRegex(@"^tvdb:\s*(?:(\S.*?)\s+)?(S\d+E\d+\S*)$", RegexOptions.IgnoreCase)]
     private static partial Regex TvdbRegex();
+
+    [GeneratedRegex(@"^breaks:\s*\d{4}-\d{2}-\d{2}$", RegexOptions.IgnoreCase)]
+    private static partial Regex BreaksCheckedRegex();
+
+    /// <summary>Whether this is the "breaks: 2026-12-24" line, which only the repo's tool uses.</summary>
+    internal static bool IsBreaksChecked(string line, int lineNumber)
+    {
+        if (!line.StartsWith("breaks:", StringComparison.OrdinalIgnoreCase))
+        {
+            return false;
+        }
+
+        return BreaksCheckedRegex().IsMatch(line)
+            ? true
+            : throw new InvalidDataException($"Line {lineNumber}: breaks needs a date, e.g. 'breaks: 2026-12-24'.");
+    }
 
     public static WatchOrderList Parse(string text)
     {
@@ -105,6 +126,22 @@ public static partial class BuiltInLists
                 {
                     throw new InvalidDataException($"Line {lineNumber}: upcoming needs a date, e.g. 'upcoming: Title (2027-05-28)'.");
                 }
+            }
+            else if (IsBreaksChecked(line, lineNumber))
+            {
+            }
+            else if (line.StartsWith("break:", StringComparison.OrdinalIgnoreCase))
+            {
+                if (entries.Count == 0)
+                {
+                    throw new InvalidDataException($"Line {lineNumber}: a break needs something before it.");
+                }
+
+                entries[^1] = entries[^1] with
+                {
+                    BreakAfter = ListBreak.Parse(line["break:".Length..])
+                        ?? throw new InvalidDataException($"Line {lineNumber}: a break is a number of days, weeks or months, e.g. 'break: 1 week'.")
+                };
             }
             else if (line.StartsWith('@'))
             {
@@ -273,8 +310,6 @@ public static partial class BuiltInLists
 
         return lists;
     }
-
-    private static IReadOnlyList<WatchOrderList> LoadEmbedded() => Load(DownloadFolder);
 
     /// <summary>Where downloaded list updates live: the plugin's data folder on the server.</summary>
     public static string? DownloadFolder =>

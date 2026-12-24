@@ -83,6 +83,8 @@ public class SyncPlaylistsTask : IScheduledTask
         var footer = config.RemoveWatched ? " Starts at your next unwatched item." : string.Empty;
         var covers = plugin is null ? null : new PlaylistCovers(_libraryManager, _fileSystem, plugin.DataFolderPath);
         HashSet<string>? missingSeries = null;
+        var breakStore = plugin is null ? null : new PlaylistBreakStore(plugin.DataFolderPath);
+        var breaks = breakStore?.Load() ?? [];
 
         var steps = Math.Max(1, users.Count * lists.Count);
         var done = 0;
@@ -99,10 +101,14 @@ public class SyncPlaylistsTask : IScheduledTask
                 cancellationToken.ThrowIfCancellationRequested();
                 if (mine.Contains(list.PlaylistName))
                 {
-                    var found = MatchAndLog(matcher.Resolve(list), matcher, userId);
+                    var (found, pauses) = MatchAndLog(matcher.Resolve(list), matcher, userId);
                     var desired = config.RemoveWatched ? FromNextUnwatched(found, userId) : found;
                     var description = list.Description is null ? null : list.Description + footer;
                     await SyncOneAsync(list.PlaylistName, description, desired, userId, config.UseCovers ? covers : null, cancellationToken).ConfigureAwait(false);
+                    if (ManagedPlaylists.Find(_playlistManager, userId, list.PlaylistName) is { } playlist)
+                    {
+                        breaks[playlist.Id] = pauses;
+                    }
                 }
 
                 progress.Report(30 + (70.0 * ++done / steps));
@@ -117,6 +123,13 @@ public class SyncPlaylistsTask : IScheduledTask
         {
             DeleteTurnedOffPlaylists(config, users, covers);
         }
+
+        foreach (var gone in breaks.Keys.Where(id => _libraryManager.GetItemById(id) is null).ToList())
+        {
+            breaks.Remove(gone);
+        }
+
+        breakStore?.Save(breaks);
 
         if (missingSeries is { Count: > 0 })
         {
@@ -138,7 +151,7 @@ public class SyncPlaylistsTask : IScheduledTask
             LogOutcome("arrowverse.info", result.Outcome, result.SavedUtc, result.FreshCount, result.Error);
             if (result.Items is not null)
             {
-                lists.Add(ArrowverseSource.Build(result.Items));
+                lists.Add(GuideBreaks.Apply(ArrowverseSource.Build(result.Items), BuiltInLists.DownloadFolder));
             }
         }
 
@@ -169,7 +182,7 @@ public class SyncPlaylistsTask : IScheduledTask
             if (result.Items is not null)
             {
                 var today = DateOnly.FromDateTime(DateTime.Now);
-                lists.AddRange(mcuPlaylists.Select(p => McuSource.Build(result.Items, p.Order, p.Extended, today)));
+                lists.AddRange(mcuPlaylists.Select(p => GuideBreaks.Apply(McuSource.Build(result.Items, p.Order, p.Extended, today), BuiltInLists.DownloadFolder)));
             }
         }
 
@@ -278,30 +291,20 @@ public class SyncPlaylistsTask : IScheduledTask
         }
     }
 
-    private List<Guid> MatchAndLog(WatchOrderList list, LibraryMatcher matcher, Guid userId)
+    private (List<Guid> Ids, List<PlacedBreak> Breaks) MatchAndLog(WatchOrderList list, LibraryMatcher matcher, Guid userId)
     {
-        var ids = new List<Guid>();
-        var seen = new HashSet<Guid>();
         var missingEpisodes = 0;
         var missingMovies = 0;
-        foreach (var entry in list.Entries)
+        var (ids, breaks) = PlaylistBreakStore.Place(list.Entries, entry =>
         {
-            if (matcher.Match(entry) is { } id)
+            var id = matcher.Match(entry);
+            if (id is null)
             {
-                if (seen.Add(id))
-                {
-                    ids.Add(id);
-                }
+                _ = entry.IsEpisode ? missingEpisodes++ : missingMovies++;
             }
-            else if (entry.IsEpisode)
-            {
-                missingEpisodes++;
-            }
-            else
-            {
-                missingMovies++;
-            }
-        }
+
+            return id;
+        });
 
         _logger.LogInformation(
             "Watch Order: {Playlist} for user {UserId}: {Found} of {Total} in library ({MissingEp} episodes, {MissingMovies} movies/specials not found).",
@@ -311,7 +314,7 @@ public class SyncPlaylistsTask : IScheduledTask
             list.Entries.Count,
             missingEpisodes,
             missingMovies);
-        return ids;
+        return (ids, breaks);
     }
 
     private async Task SyncOneAsync(string playlistName, string? description, List<Guid> desired, Guid userId, PlaylistCovers? covers, CancellationToken ct)

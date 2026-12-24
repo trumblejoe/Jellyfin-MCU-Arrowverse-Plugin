@@ -1,11 +1,48 @@
 // Refreshes the guide backup copies in the given folder (the checked-out "data" branch).
 // Prints counts only — never titles. Exits 1 if any guide couldn't be refreshed, so the
 // workflow run fails and GitHub emails the repo owner.
+//
+// With --entries it downloads nothing and prints each guide playlist's entries as JSON, from the
+// copies in the folder, for tools/lists/breaks.py. Movies are named by a hash, never by title.
+using System.Text.Json;
 using Jellyfin.Plugin.WatchOrder.Sources;
+using Jellyfin.Plugin.WatchOrder.Sync;
+
+if (args is ["--entries", var folder])
+{
+    var saved = new GuideSnapshotStore(folder);
+    var lists = new List<WatchOrderList>();
+    if (saved.Peek<WatchOrderEntry>(GuideDownloader.ArrowverseName) is { } arrow)
+    {
+        lists.Add(ArrowverseSource.Build(arrow.Items));
+    }
+
+    if (saved.Peek<McuSource.McuItem>(GuideDownloader.McuName) is { } guide)
+    {
+        McuSource.Index(guide.Items);
+        lists.AddRange(
+            from order in Enum.GetValues<McuOrder>()
+            from extended in new[] { false, true }
+            select McuSource.Build(guide.Items, order, extended, DateOnly.FromDateTime(DateTime.UtcNow)));
+    }
+
+    Console.WriteLine(JsonSerializer.Serialize(lists.ToDictionary(
+        l => PlaylistCovers.Slug(l.PlaylistName),
+        l => l.Entries.Select(e => new
+        {
+            name = GuideBreaks.Name(e),
+            show = e.SeriesName,
+            season = e.Season,
+            episode = e.Episode,
+            aired = e.Aired?.ToString("yyyy-MM-dd"),
+            isShort = e.IsShort
+        }))));
+    return 0;
+}
 
 if (args.Length != 1)
 {
-    Console.Error.WriteLine("usage: GuideDataUpdater <data-folder>");
+    Console.Error.WriteLine("usage: GuideDataUpdater [--entries] <data-folder>");
     return 2;
 }
 

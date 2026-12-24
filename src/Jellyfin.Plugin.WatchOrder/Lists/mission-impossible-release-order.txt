@@ -4,6 +4,7 @@
 playlist: Mission: Impossible Release
 description: The Mission: Impossible films in release order. Good for a first watch.
 updates: auto
+breaks: 2026-12-24
 
 movie: Mission: Impossible (1996) | tmdb:954 | imdb:tt0117060 | nitrate:mv-2agcjpg7
 movie: Mission: Impossible II (2000) | tmdb:955 | imdb:tt0120755 | nitrate:mv-9cmaebfk

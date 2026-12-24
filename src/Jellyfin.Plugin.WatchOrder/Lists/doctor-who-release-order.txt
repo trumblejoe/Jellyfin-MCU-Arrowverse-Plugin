@@ -6,17 +6,21 @@
 playlist: Doctor Who Release
 description: Modern Doctor Who with Torchwood, The Sarah Jane Adventures, Class and The War Between the Land and the Sea, in broadcast order with the full-length specials, so crossovers line up.
 updates: auto
+breaks: 2026-12-24
 
 @ Doctor Who (2005)
 S01E01-E13
+break: 1 week
 S00E02
 S02E01-E13
+break: 3 days
 
 @ Torchwood
 S01E01-E11
 
 @ Doctor Who (2005)
 S00E03 | tvdb: S00E04
+break: 1 month
 
 @ The Sarah Jane Adventures
 S00E01
@@ -29,6 +33,7 @@ S03E01-E13
 
 @ The Sarah Jane Adventures
 S01E01-E10
+break: 3 days
 
 @ Doctor Who (2005)
 S00E06 | tvdb: S00E07
@@ -38,12 +43,14 @@ S02E01-E13
 
 @ Doctor Who (2005)
 S04E01-E13
+break: 3 days
 
 @ The Sarah Jane Adventures
 S02E01-E12
 
 @ Doctor Who (2005)
 S00E07 | tvdb: S00E09
+break: 1 week
 S00E08 | tvdb: S00E13
 
 @ Torchwood
@@ -54,6 +61,7 @@ S03E01-E10
 
 @ Doctor Who (2005)
 S00E09 | tvdb: S00E14
+break: 1 week
 
 @ The Sarah Jane Adventures
 S03E11-E12
@@ -61,12 +69,14 @@ S03E11-E12
 @ Doctor Who (2005)
 S00E10-E11 | tvdb: S00E16-E17
 S05E01-E13
+break: 3 days
 
 @ The Sarah Jane Adventures
 S04E01-E12
 
 @ Doctor Who (2005)
 S00E12 | tvdb: S00E34
+break: 1 month
 S06E01-E07
 
 @ Torchwood
@@ -95,38 +105,50 @@ S06E11-E13
 
 @ The Sarah Jane Adventures
 S05E01-E06
+break: 3 days
 
 @ Doctor Who (2005)
 S00E19 | tvdb: S00E48
 S07E01-E05
 S00E23 | tvdb: S00E66
+break: 1 month
 S07E06-E13
 S00E29-E30 | tvdb: S00E83-E84
+break: 1 month
 S08E01-E12
 S00E31 | tvdb: S00E142
+break: 1 month
 S09E01-E12
 S00E34 | tvdb: S00E148
+break: 1 month
 
 @ Class
 S01E01-E08
 
 @ Doctor Who (2005)
 S00E36 | tvdb: S00E149
+break: 1 month
 S10E01-E12
 S00E37 | tvdb: S00E154
+break: 1 month
 S11E01-E10
 S00E38 | tvdb: S00E156
+break: 1 month
 S12E01-E10
 S00E39 | tvdb: S00E157
+break: 1 month
 S13E01-E06
 S00E40-E41 | tvdb: S00E158-E159
+break: 1 month
 S00E42 | tvdb: S00E161
 
 @ Doctor Who (2023)
 S00E01-E04
 S01E01-E08
+break: 1 week
 S00E05
 S02E01-E08
+break: 1 week
 
 @ The War Between the Land and the Sea
 S01E01-E05

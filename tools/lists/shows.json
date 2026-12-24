@@ -1,5 +1,5 @@
 {
-  "_comment": "TheTVDB slug for every show named on an '@' line in a list marked 'updates: auto' or 'updates: ongoing'. 'partial' = shows a list only includes some episodes of (never auto-added).",
+  "_comment": "TheTVDB slug for every show named on an '@' line in a list marked 'updates: auto' or 'updates: ongoing'. 'partial' = shows a list only includes some episodes of (never auto-added). 'finished' = shows of 'updates: finished' lists, for their air dates only (breaks.py).",
   "slugs": {
     "1883 (2021)": "1883-yellowstone",
     "1923 (2022)": "1923-yellowstone",
@@ -96,6 +96,24 @@
     "Torchwood": "torchwood",
     "Vought Rising (2027)": "vought-rising",
     "Yellowstone (2018)": "yellowstone-2018"
+  },
+  "finished": {
+    "Batman Beyond": "batman-beyond",
+    "Batman: The Animated Series": "batman-the-animated-series",
+    "Battlestar Galactica (2003)": "battlestar-galactica-2003",
+    "Better Call Saul": "better-call-saul",
+    "Breaking Bad": "breaking-bad",
+    "Caprica": "caprica",
+    "Justice League": "justice-league",
+    "Saved by the Bell (1989)": "saved-by-the-bell",
+    "Static Shock": "static-shock",
+    "Superman: The Animated Series": "superman-the-animated-series",
+    "The Corner (2000)": "the-corner",
+    "The New Batman Adventures": "the-new-batman-adventures",
+    "The Wire": "the-wire",
+    "The Young Indiana Jones Chronicles (1992)": "the-young-indiana-jones-chronicles",
+    "The Zeta Project": "the-zeta-project",
+    "We Own This City": "we-own-this-city"
   },
   "partial": {
     "One Chicago Release": [

@@ -6,6 +6,7 @@
 playlist: Alien & Predator Chronological
 description: The Alien and Predator stories in story order, from the earliest-set Predator stories to the far future. Best for a rewatch.
 updates: ongoing
+breaks: 2026-12-24
 
 movie: Predator: Killer of Killers (2025) | tmdb:1376434 | imdb:tt36463894 | nitrate:mv-83st4s4z
 movie: Prey (2022) | tmdb:766507 | imdb:tt11866324 | nitrate:mv-gbm1vrn0
@@ -19,6 +20,7 @@ movie: Prometheus (2012) | tmdb:70981 | imdb:tt1446714 | nitrate:mv-7t20fe2r
 movie: Alien: Covenant (2017) | tmdb:126889 | imdb:tt2316204 | nitrate:mv-vryepxbr
 @ Alien: Earth
 S01E01-E08
+break: 1 week
 movie: Alien (1979) | tmdb:348 | imdb:tt0078748 | nitrate:mv-8v72h08g
 movie: Alien: Romulus (2024) | tmdb:945961 | imdb:tt18412256 | nitrate:mv-637yzg03
 movie: Aliens (1986) | tmdb:679 | imdb:tt0090605 | nitrate:mv-9eaacfqd

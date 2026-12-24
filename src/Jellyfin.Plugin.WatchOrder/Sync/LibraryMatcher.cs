@@ -193,10 +193,24 @@ public sealed partial class LibraryMatcher
             else if (ReferenceEquals(e, b.Nitrate[0]))
             {
                 entries.AddRange(b.Tvdb);
+                Break(e);
+            }
+            else
+            {
+                Break(e);
             }
         }
 
         return list with { Entries = entries };
+
+        // A break follows its line's last episode, whichever way the line is numbered.
+        void Break(WatchOrderEntry e)
+        {
+            if (e.BreakAfter is { } pause)
+            {
+                entries[^1] = entries[^1] with { BreakAfter = pause };
+            }
+        }
     }
 
     private bool UsesTvdb(List<WatchOrderEntry> nitrate, List<WatchOrderEntry> tvdb, bool? regular)

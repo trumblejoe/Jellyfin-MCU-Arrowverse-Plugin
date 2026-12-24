@@ -4,6 +4,7 @@
 playlist: John Wick Chronological
 description: The John Wick films, The Continental and Ballerina in story order. Best for a rewatch.
 updates: ongoing
+breaks: 2026-12-24
 
 @ The Continental (2023)
 S01E01-E03

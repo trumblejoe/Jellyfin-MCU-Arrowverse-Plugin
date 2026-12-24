@@ -2,9 +2,11 @@
 playlist: FBI Release
 description: The FBI franchise in release order (4 series). Good for a first watch.
 updates: auto
+breaks: 2026-12-24
 
 @ FBI (2018)
 S01E01-E22
+break: 3 days
 S02E01-E11
 @ FBI: Most Wanted (2020)
 S01E01
@@ -40,6 +42,7 @@ S01E09
 S02E19
 @ FBI: Most Wanted (2020)
 S01E10-E14
+break: 1 week
 @ FBI (2018)
 S03E01
 @ FBI: Most Wanted (2020)
@@ -96,6 +99,7 @@ S02E14
 S03E15
 @ FBI: Most Wanted (2020)
 S02E15
+break: 3 days
 @ FBI (2018)
 S04E01
 @ FBI: Most Wanted (2020)
@@ -216,6 +220,7 @@ S01E19
 S03E20
 @ FBI (2018)
 S04E21
+break: 3 days
 @ FBI: International (2021)
 S01E20
 @ FBI: Most Wanted (2020)
@@ -352,6 +357,7 @@ S02E21
 S04E21
 @ FBI (2018)
 S05E23
+break: 3 days
 @ FBI: International (2021)
 S02E22
 @ FBI: Most Wanted (2020)
@@ -434,6 +440,7 @@ S06E13
 S03E13
 @ FBI: Most Wanted (2020)
 S05E13
+break: 3 days
 @ FBI (2018)
 S07E01
 @ FBI: International (2021)
@@ -562,6 +569,7 @@ S04E21
 S06E21
 @ FBI (2018)
 S07E22
+break: 3 days
 @ FBI: International (2021)
 S04E22
 @ FBI: Most Wanted (2020)
@@ -614,6 +622,7 @@ S01E11
 S08E22
 @ CIA (2026)
 S01E12
+break: 3 days
 @ FBI (2018)
 S09E01
 @ CIA (2026)

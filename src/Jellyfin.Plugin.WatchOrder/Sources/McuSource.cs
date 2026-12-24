@@ -85,6 +85,9 @@ public static class McuSource
     /// <summary>Released one week at a time or all at once on a streaming service: kept together.</summary>
     private static readonly HashSet<string> StreamingTypes = new(StringComparer.OrdinalIgnoreCase) { "Disney+", "Netflix", "Hulu" };
 
+    /// <summary>A few minutes each: they never earn a break.</summary>
+    private static readonly HashSet<string> ShortTypes = new(StringComparer.OrdinalIgnoreCase) { "One Shot", "WHIH", "Daily Bugle", "YouTube" };
+
     /// <summary>
     /// MCU Hybrid, for first-time viewers:
     /// 1. Release order (spoiler-safe: nothing plays before what it assumes you've seen).
@@ -175,9 +178,11 @@ public static class McuSource
             _ => throw new ArgumentOutOfRangeException(nameof(order))
         };
 
+        sorted = sorted.ToList();
         var entries = sorted.Select(i => i.Show is not null && i.Season is not null && i.Episode is not null
                 ? new WatchOrderEntry(i.Show, i.Season, i.Episode, null, i.ReleaseDate?.Year)
                 : new WatchOrderEntry(null, null, null, i.Title, i.ReleaseDate?.Year, OtherTitles(i)))
+            .Zip(sorted, (e, i) => e with { Aired = i.ReleaseDate, IsShort = ShortTypes.Contains(i.Type ?? string.Empty) })
             .ToList();
 
         return new WatchOrderList(PlaylistName(order, extended), entries) { Description = Description(order, extended) };

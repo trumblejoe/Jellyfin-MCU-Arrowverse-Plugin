@@ -4,6 +4,7 @@
 playlist: DCEU Chronological
 description: The DC Extended Universe films and Peacemaker season 1 in story order, with both versions of Justice League. Best for a rewatch.
 updates: finished
+breaks: 2026-12-24
 
 movie: Wonder Woman (2017) | tmdb:297762 | imdb:tt0451279 | nitrate:mv-tgkq1179
 movie: Wonder Woman 1984 (2020) | tmdb:464052 | imdb:tt7126948 | nitrate:mv-zkz0v136
@@ -18,6 +19,7 @@ movie: Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn) (202
 movie: The Suicide Squad (2021) | tmdb:436969 | imdb:tt6334354 | nitrate:mv-2tezkb7r
 @ Peacemaker (2022)
 S01E01-E08
+break: 1 week
 movie: Black Adam (2022) | tmdb:436270 | imdb:tt6443346 | nitrate:mv-xpn31gm9
 movie: Shazam! Fury of the Gods (2023) | tmdb:594767 | imdb:tt10151854 | nitrate:mv-qa63nw3w
 movie: The Flash (2023) | tmdb:298618 | imdb:tt0439572 | nitrate:mv-kygqs96f

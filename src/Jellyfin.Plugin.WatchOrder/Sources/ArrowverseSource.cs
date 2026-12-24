@@ -46,8 +46,8 @@ public static partial class ArrowverseSource
                 continue;
             }
 
-            int? year = DateTime.TryParse(cells[4].Groups[1].Value.Trim(), CultureInfo.InvariantCulture, DateTimeStyles.None, out var aired)
-                ? aired.Year
+            DateOnly? date = DateTime.TryParse(cells[4].Groups[1].Value.Trim(), CultureInfo.InvariantCulture, DateTimeStyles.None, out var aired)
+                ? DateOnly.FromDateTime(aired)
                 : null;
 
             entries.Add((order, new WatchOrderEntry(
@@ -55,7 +55,7 @@ public static partial class ArrowverseSource
                 Season: int.Parse(code.Groups[1].Value, CultureInfo.InvariantCulture),
                 Episode: int.Parse(code.Groups[2].Value, CultureInfo.InvariantCulture),
                 MovieTitle: null,
-                Year: year)));
+                Year: date?.Year) { Aired = date }));
         }
 
         if (entries.Count == 0)
@@ -102,7 +102,7 @@ public static partial class ArrowverseSource
             }
         }
 
-        list.Insert(crossover + 1, season[0] with { Episode = 1, Year = list[crossover].Year });
+        list.Insert(crossover + 1, season[0] with { Episode = 1, Year = list[crossover].Year, Aired = list[crossover].Aired });
     }
 
     /// <summary>The guide lists Stargirl S01E12 twice and S01E11 never; the first one is E11.</summary>

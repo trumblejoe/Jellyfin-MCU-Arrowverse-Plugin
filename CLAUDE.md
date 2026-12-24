@@ -22,6 +22,13 @@ and aaronperris.com/mcu (`mcu.json`). See README.md for layout.
   data in git is the stripped backup on the `data` branch, written by `update-data.yml`.
   It may hold movie titles (needed for matching) but never episode titles or synopses.
 
+## Breaks
+`break: 1 week` lines (built-in lists) and `Breaks/*.txt` (MCU/Arrowverse, movies by hash) are proposed by
+`tools/lists/breaks.py`, which only adds after titles newer than the file's `breaks:` date; edit or delete lines freely
+and leave that date. Nitrate reads them, and Recommended, from `GET /WatchOrder/Guides` (keep its shape in step
+with Nitrate's `PlaylistGuide`). A new list needs a `breaks.py --lists` run (cache pages with `TVDB_CACHE`).
+Own lists (`Sources/OwnLists.cs`) are the same format, in the server's data folder.
+
 ## Build
 `dotnet` is installed per-user at `%LOCALAPPDATA%\Microsoft\dotnet\dotnet.exe` (not on PATH).
 `& "$env:LOCALAPPDATA\Microsoft\dotnet\dotnet.exe" test -c Release` (tests), then `build src/Jellyfin.Plugin.WatchOrder -c Release`.

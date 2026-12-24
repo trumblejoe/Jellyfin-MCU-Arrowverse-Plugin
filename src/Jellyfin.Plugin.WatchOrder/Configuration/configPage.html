@@ -56,8 +56,38 @@
                     <div class="fieldDescription">Watch orders shipped with the plugin, for franchises without an online guide. With a Backup data URL set, they update automatically; otherwise they update with plugin releases.</div>
                     <div id="BuiltInListList"></div>
 
-                    <h3>Who gets which playlist</h3>
-                    <div class="fieldDescription">Every ticked user gets every ticked playlist unless you untick it here.</div>
+                    <h3>Your own playlists</h3>
+                    <div class="fieldDescription">Watch orders you make here work like the others: everyone ticked gets a copy, and you can add breaks. You can also start from a playlist you already have in Jellyfin; if you keep its name, that playlist becomes your copy and keeps its place.</div>
+                    <div id="OwnListList"></div>
+                    <div style="margin:.4em 0 1em">
+                        <button is="emby-button" type="button" id="OwnNew" class="raised emby-button"><span>New playlist</span></button>
+                        <button is="emby-button" type="button" id="OwnImport" class="raised emby-button"><span>Start from a Jellyfin playlist</span></button>
+                    </div>
+                    <div id="OwnPick" style="margin-bottom:1.5em"></div>
+                    <div id="OwnEditor" hidden style="margin:.5em 0 2em;padding:1em;border:1px solid rgba(128,128,128,.4);border-radius:.4em">
+                        <div class="inputContainer">
+                            <label class="inputLabel inputLabelUnfocused" for="OwnName">Name</label>
+                            <input is="emby-input" type="text" id="OwnName" maxlength="80" />
+                        </div>
+                        <div class="inputContainer">
+                            <label class="inputLabel inputLabelUnfocused" for="OwnDescription">Description (optional)</label>
+                            <input is="emby-input" type="text" id="OwnDescription" maxlength="400" />
+                        </div>
+                        <div id="OwnRows"></div>
+                        <div class="fieldDescription" id="OwnWhere" style="margin-top:.8em"></div>
+                        <div style="display:flex;flex-wrap:wrap;gap:.5em;align-items:center;margin:.4em 0">
+                            <input is="emby-input" type="search" class="emby-input" id="OwnSearch" aria-label="Find a show or movie to add" placeholder="Find a show or movie to add" style="flex:1 1 16em;min-width:12em" />
+                            <button is="emby-button" type="button" id="OwnFind" class="raised emby-button"><span>Find</span></button>
+                            <button is="emby-button" type="button" id="OwnBreak" class="raised emby-button"><span>Add a break</span></button>
+                        </div>
+                        <div id="OwnFound"></div>
+                        <div id="OwnMessage" role="status" style="margin:.6em 0"></div>
+                        <button is="emby-button" type="button" id="OwnSave" class="raised button-submit emby-button"><span>Save this playlist</span></button>
+                        <button is="emby-button" type="button" id="OwnCancel" class="raised emby-button"><span>Cancel</span></button>
+                    </div>
+
+                    <h3>Recommended, and who gets which playlist</h3>
+                    <div class="fieldDescription">Tick Recommended for the orders you'd point people to. Everyone who has the playlist sees it marked in Nitrate; Jellyfin's own apps don't show it. Every ticked user gets every ticked playlist unless you untick it here.</div>
                     <div id="UserPlaylistGrid" style="overflow-x:auto;margin:.6em 0 1.5em"></div>
 
                     <div class="inputContainer">
@@ -309,6 +339,12 @@
                 return result;
             };
 
+            // Names marked Recommended; ones for playlists that are unticked now are remembered.
+            WatchOrderConfig.recommended = [];
+            WatchOrderConfig.isRecommended = function (name) {
+                return WatchOrderConfig.recommended.some(function (n) { return n.toLowerCase() === name.toLowerCase(); });
+            };
+
             WatchOrderConfig.renderGrid = function () {
                 var excluded = WatchOrderConfig.currentExcluded();
                 WatchOrderConfig.excluded = excluded;
@@ -321,12 +357,12 @@
                 var playlists = WatchOrderConfig.tickedPlaylists();
                 var box = document.querySelector('#UserPlaylistGrid');
                 box.innerHTML = '';
-                if (users.length < 2 || !playlists.length) {
-                    box.textContent = users.length < 2
-                        ? 'Tick two or more users above to choose playlists per user.'
-                        : 'Tick some playlists above first.';
+                if (!playlists.length) {
+                    box.textContent = 'Tick some playlists above first.';
                     return;
                 }
+                // With one user there's nobody to choose between: only Recommended.
+                if (users.length < 2) { users = []; }
                 var cell = function (tag, text, css) {
                     var e = document.createElement(tag);
                     if (text !== undefined) { e.textContent = text; }
@@ -337,11 +373,24 @@
                 table.style.borderCollapse = 'collapse';
                 var head = document.createElement('tr');
                 head.appendChild(cell('th', 'Playlist', 'text-align:left'));
+                head.appendChild(cell('th', 'Recommended', 'text-align:center'));
                 users.forEach(function (u) { head.appendChild(cell('th', u.name, 'text-align:center')); });
                 table.appendChild(head);
                 playlists.forEach(function (p) {
                     var row = document.createElement('tr');
                     row.appendChild(cell('td', p));
+                    var mark = cell('td', undefined, 'text-align:center');
+                    var star = document.createElement('input');
+                    star.type = 'checkbox';
+                    star.className = 'chkWatchOrderRecommended';
+                    star.title = 'Recommend ' + p;
+                    star.checked = WatchOrderConfig.isRecommended(p);
+                    star.addEventListener('change', function () {
+                        WatchOrderConfig.recommended = WatchOrderConfig.recommended.filter(function (n) { return n.toLowerCase() !== p.toLowerCase(); });
+                        if (star.checked) { WatchOrderConfig.recommended.push(p); }
+                    });
+                    mark.appendChild(star);
+                    row.appendChild(mark);
                     users.forEach(function (u) {
                         var td = cell('td', undefined, 'text-align:center');
                         var c = document.createElement('input');
@@ -361,9 +410,359 @@
 
             // Re-draw the grid whenever a user or playlist checkbox changes.
             document.querySelector('#WatchOrderConfigForm').addEventListener('change', function (e) {
-                if (e.target && e.target.type === 'checkbox' && !e.target.classList.contains('chkWatchOrderCell')) {
+                if (e.target && e.target.type === 'checkbox' && !e.target.classList.contains('chkWatchOrderCell') && !e.target.classList.contains('chkWatchOrderRecommended')) {
                     WatchOrderConfig.renderGrid();
                 }
+            });
+
+            // ---- The built-in lists, and the ones made here, as checkboxes. ----
+            WatchOrderConfig.get = function (o, k) { return o[k] !== undefined ? o[k] : o[k.charAt(0).toLowerCase() + k.slice(1)]; };
+            WatchOrderConfig.button = function (text, title, onClick) {
+                var b = document.createElement('button');
+                b.type = 'button';
+                b.setAttribute('is', 'emby-button');
+                b.className = 'emby-button';
+                b.style.cssText = 'padding:.2em .6em;margin:0';
+                b.textContent = text;
+                if (title) { b.title = title; b.setAttribute('aria-label', title); }
+                b.addEventListener('click', onClick);
+                return b;
+            };
+
+            WatchOrderConfig.renderLists = function (lists, ticked) {
+                var g = WatchOrderConfig.get;
+                var on = ticked.map(function (n) { return n.toLowerCase(); });
+                var builtIn = document.querySelector('#BuiltInListList');
+                var own = document.querySelector('#OwnListList');
+                builtIn.innerHTML = '';
+                own.innerHTML = '';
+                lists.forEach(function (l) {
+                    var name = g(l, 'Name');
+                    var items = g(l, 'Items');
+                    var wrap = document.createElement('div');
+                    wrap.className = 'checkboxContainer';
+                    var label = document.createElement('label');
+                    label.className = 'emby-checkbox-label';
+                    var box = document.createElement('input');
+                    box.type = 'checkbox';
+                    box.setAttribute('is', 'emby-checkbox');
+                    box.className = 'chkWatchOrderList';
+                    box.value = name;
+                    box.checked = on.indexOf(name.toLowerCase()) !== -1;
+                    var span = document.createElement('span');
+                    span.textContent = name + ' (' + items + (items === 1 ? ' item)' : ' items)');
+                    label.appendChild(box);
+                    label.appendChild(span);
+                    wrap.appendChild(label);
+                    if (g(l, 'Own')) {
+                        wrap.appendChild(WatchOrderConfig.button('Edit', 'Edit ' + name, function () { WatchOrderConfig.editOwn(name); }));
+                        wrap.appendChild(WatchOrderConfig.button('Remove', 'Remove ' + name, function () { WatchOrderConfig.removeOwn(name); }));
+                    }
+                    (g(l, 'Own') ? own : builtIn).appendChild(wrap);
+                });
+            };
+
+            // After a list is made or removed: the checkboxes again, keeping ticks not saved yet.
+            WatchOrderConfig.reloadLists = function (tick) {
+                var ticked = Array.prototype.map.call(document.querySelectorAll('.chkWatchOrderList:checked'), function (c) { return c.value; });
+                if (tick) { ticked.push(tick); }
+                return ApiClient.getJSON(ApiClient.getUrl('WatchOrder/Lists')).then(function (lists) {
+                    WatchOrderConfig.renderLists(lists || [], ticked);
+                    WatchOrderConfig.renderGrid();
+                    WatchOrderConfig.showDescriptions();
+                });
+            };
+
+            // ---- Making and changing your own playlists. ----
+            // Rows are the lines of a list file: { show, code }, { movie } or { pause }.
+            WatchOrderConfig.own = { rows: [], at: -1, isNew: true };
+
+            WatchOrderConfig.ownSay = function (text, bad) {
+                var out = document.querySelector('#OwnMessage');
+                out.textContent = text || '';
+                out.style.color = bad ? '#e8a33d' : '';
+            };
+
+            WatchOrderConfig.ownRows = function (lines) {
+                var show = null;
+                return lines.map(function (line) {
+                    line = line.trim();
+                    if (line.charAt(0) === '@') { show = line; return null; }
+                    if (/^break:/i.test(line)) { return { pause: line.slice(6).trim() }; }
+                    if (/^movie:/i.test(line)) { return { movie: line }; }
+                    return { show: show, code: line };
+                }).filter(Boolean);
+            };
+
+            WatchOrderConfig.ownLines = function (rows) {
+                var show = null;
+                var lines = [];
+                rows.forEach(function (r) {
+                    if (r.pause !== undefined) { lines.push(('break: ' + r.pause).trim()); return; }
+                    if (r.movie) { lines.push(r.movie); return; }
+                    if (r.show !== show) { lines.push(r.show); show = r.show; }
+                    lines.push(r.code);
+                });
+                return lines;
+            };
+
+            WatchOrderConfig.breakPicker = function (row) {
+                var box = document.createElement('span');
+                box.style.cssText = 'display:inline-flex;gap:.4em;align-items:center;flex:1 1 12em';
+                box.appendChild(document.createTextNode('Break'));
+                var parts = /^(\d+)\s*(day|week|month)s?$/i.exec(row.pause) || [null, '1', 'stop'];
+                var amount = document.createElement('input');
+                amount.type = 'number';
+                amount.min = 1;
+                amount.max = 365;
+                amount.value = parts[1];
+                amount.className = 'emby-input';
+                amount.style.cssText = 'width:4.5em';
+                amount.setAttribute('aria-label', 'How long');
+                var unit = document.createElement('select');
+                unit.setAttribute('aria-label', 'Days, weeks or months');
+                [['day', 'days'], ['week', 'weeks'], ['month', 'months'], ['stop', 'no countdown']].forEach(function (u) {
+                    var o = document.createElement('option');
+                    o.value = u[0];
+                    o.textContent = u[1];
+                    unit.appendChild(o);
+                });
+                unit.value = parts[2].toLowerCase();
+                var changed = function () {
+                    var stop = unit.value === 'stop';
+                    amount.hidden = stop;
+                    var n = Math.min(365, Math.max(1, parseInt(amount.value, 10) || 1));
+                    row.pause = stop ? '' : n + ' ' + unit.value + (n === 1 ? '' : 's');
+                };
+                amount.addEventListener('change', changed);
+                unit.addEventListener('change', changed);
+                changed();
+                box.appendChild(amount);
+                box.appendChild(unit);
+                return box;
+            };
+
+            WatchOrderConfig.ownText = function (r) {
+                return r.movie ? r.movie.slice(6).split('|')[0].trim() : (r.show || '').slice(1).trim() + '  ' + r.code.split('|')[0].trim();
+            };
+
+            WatchOrderConfig.renderOwn = function () {
+                var own = WatchOrderConfig.own;
+                var box = document.querySelector('#OwnRows');
+                box.innerHTML = '';
+                own.at = Math.min(own.at, own.rows.length - 1);
+                own.rows.forEach(function (r, i) {
+                    var line = document.createElement('div');
+                    line.style.cssText = 'display:flex;gap:.4em;align-items:center;padding:.25em .5em;border-left:3px solid ' + (i === own.at ? '#00a4dc' : 'transparent') +
+                        (r.pause !== undefined ? ';opacity:.85' : '');
+                    if (r.pause !== undefined) {
+                        line.appendChild(WatchOrderConfig.breakPicker(r));
+                    } else {
+                        var name = document.createElement('span');
+                        name.style.cssText = 'flex:1 1 12em';
+                        name.textContent = WatchOrderConfig.ownText(r);
+                        line.appendChild(name);
+                    }
+                    var what = r.pause !== undefined ? 'this break' : WatchOrderConfig.ownText(r);
+                    var move = function (by) {
+                        var to = i + by;
+                        if (to < 0 || to >= own.rows.length) { return; }
+                        own.rows.splice(to, 0, own.rows.splice(i, 1)[0]);
+                        own.at = to;
+                        WatchOrderConfig.renderOwn();
+                    };
+                    line.appendChild(WatchOrderConfig.button('Up', 'Move ' + what + ' up', function () { move(-1); }));
+                    line.appendChild(WatchOrderConfig.button('Down', 'Move ' + what + ' down', function () { move(1); }));
+                    line.appendChild(WatchOrderConfig.button('Add after', 'Add after ' + what, function () {
+                        own.at = i;
+                        WatchOrderConfig.renderOwn();
+                        document.querySelector('#OwnSearch').focus();
+                    }));
+                    line.appendChild(WatchOrderConfig.button('Remove', 'Remove ' + what, function () {
+                        own.rows.splice(i, 1);
+                        if (own.at >= i) { own.at--; }
+                        WatchOrderConfig.renderOwn();
+                    }));
+                    box.appendChild(line);
+                });
+                document.querySelector('#OwnWhere').textContent = !own.rows.length ? 'Find the first show or movie.'
+                    : own.at < 0 ? 'What you add next goes at the start.'
+                    : own.at === own.rows.length - 1 ? 'What you add next goes at the end.'
+                    : 'What you add next goes after the marked line.';
+            };
+
+            WatchOrderConfig.addOwn = function (rows) {
+                var own = WatchOrderConfig.own;
+                Array.prototype.splice.apply(own.rows, [own.at + 1, 0].concat(rows));
+                own.at += rows.length;
+                WatchOrderConfig.renderOwn();
+            };
+
+            WatchOrderConfig.openOwn = function (name, description, lines, isNew) {
+                WatchOrderConfig.own = { rows: WatchOrderConfig.ownRows(lines || []), at: 0, isNew: isNew };
+                WatchOrderConfig.own.at = WatchOrderConfig.own.rows.length - 1;
+                document.querySelector('#OwnPick').innerHTML = '';
+                document.querySelector('#OwnFound').innerHTML = '';
+                document.querySelector('#OwnSearch').value = '';
+                document.querySelector('#OwnName').value = name || '';
+                // The name is what ties everyone's copy to the list.
+                document.querySelector('#OwnName').disabled = !isNew;
+                document.querySelector('#OwnDescription').value = description || '';
+                document.querySelector('#OwnEditor').hidden = false;
+                WatchOrderConfig.ownSay('');
+                WatchOrderConfig.renderOwn();
+            };
+
+            WatchOrderConfig.closeOwn = function () {
+                document.querySelector('#OwnEditor').hidden = true;
+                document.querySelector('#OwnPick').innerHTML = '';
+            };
+
+            WatchOrderConfig.editOwn = function (name) {
+                ApiClient.getJSON(ApiClient.getUrl('WatchOrder/Own/List', { name: name })).then(function (l) {
+                    var g = WatchOrderConfig.get;
+                    WatchOrderConfig.openOwn(g(l, 'Name'), g(l, 'Description'), g(l, 'Lines'), false);
+                }, function () { Dashboard.alert('The playlist could not be opened.'); });
+            };
+
+            WatchOrderConfig.removeOwn = function (name) {
+                if (!window.confirm('Remove "' + name + '" from this plugin? The playlists already made from it stay in Jellyfin, but are no longer kept up to date.')) { return; }
+                ApiClient.ajax({ type: 'DELETE', url: ApiClient.getUrl('WatchOrder/Own/List', { name: name }) }).then(function () {
+                    WatchOrderConfig.recommended = WatchOrderConfig.recommended.filter(function (n) { return n.toLowerCase() !== name.toLowerCase(); });
+                    WatchOrderConfig.closeOwn();
+                    return WatchOrderConfig.reloadLists();
+                }, function () { Dashboard.alert('The playlist could not be removed.'); });
+            };
+
+            WatchOrderConfig.findOwn = function () {
+                var g = WatchOrderConfig.get;
+                var out = document.querySelector('#OwnFound');
+                var term = document.querySelector('#OwnSearch').value.trim();
+                if (!term) { return; }
+                out.textContent = 'Searching...';
+                ApiClient.getJSON(ApiClient.getUrl('WatchOrder/Own/Search', { term: term })).then(function (found) {
+                    out.innerHTML = '';
+                    if (!found.length) { out.textContent = 'Nothing by that name in your library.'; return; }
+                    found.forEach(function (f) {
+                        var line = g(f, 'Line');
+                        var seasons = g(f, 'Seasons');
+                        var row = document.createElement('div');
+                        row.style.cssText = 'display:flex;flex-wrap:wrap;gap:.4em;align-items:center;padding:.25em .5em';
+                        var name = document.createElement('span');
+                        name.style.cssText = 'flex:1 1 12em';
+                        name.textContent = line.replace(/^(@|movie:)\s*/, '').split('|')[0].trim();
+                        row.appendChild(name);
+                        if (!seasons) {
+                            row.appendChild(WatchOrderConfig.button('Add', 'Add ' + name.textContent, function () { WatchOrderConfig.addOwn([{ movie: line }]); }));
+                            out.appendChild(row);
+                            return;
+                        }
+                        var two = function (n) { return (n < 10 ? '0' : '') + n; };
+                        var code = function (s, first, last) { return 'S' + two(s) + 'E' + two(first) + (last > first ? '-E' + two(last) : ''); };
+                        var pick = document.createElement('select');
+                        pick.setAttribute('aria-label', 'Season of ' + name.textContent);
+                        var option = function (value, text) {
+                            var o = document.createElement('option');
+                            o.value = value;
+                            o.textContent = text;
+                            pick.appendChild(o);
+                        };
+                        option('all', 'Every season');
+                        seasons.forEach(function (s, i) { option(i, g(s, 'Number') === 0 ? 'Specials' : 'Season ' + g(s, 'Number')); });
+                        var number = function (title) {
+                            var n = document.createElement('input');
+                            n.type = 'number';
+                            n.min = 0;
+                            n.className = 'emby-input';
+                            n.style.cssText = 'width:4.5em';
+                            n.title = title;
+                            n.setAttribute('aria-label', title);
+                            n.hidden = true;
+                            return n;
+                        };
+                        var from = number('First episode');
+                        var to = number('Last episode');
+                        pick.addEventListener('change', function () {
+                            var s = seasons[pick.value];
+                            from.hidden = to.hidden = !s;
+                            if (s) { from.value = g(s, 'First'); to.value = g(s, 'Last'); }
+                        });
+                        row.appendChild(pick);
+                        row.appendChild(from);
+                        row.appendChild(to);
+                        row.appendChild(WatchOrderConfig.button('Add', 'Add ' + name.textContent, function () {
+                            var s = seasons[pick.value];
+                            if (!s) {
+                                WatchOrderConfig.addOwn(seasons.filter(function (x) { return g(x, 'Number') > 0; }).map(function (x) {
+                                    return { show: line, code: code(g(x, 'Number'), g(x, 'First'), g(x, 'Last')) };
+                                }));
+                                return;
+                            }
+                            var first = parseInt(from.value, 10);
+                            var last = parseInt(to.value, 10);
+                            if (isNaN(first) || isNaN(last) || last < first) { WatchOrderConfig.ownSay('The last episode comes before the first.', true); return; }
+                            WatchOrderConfig.ownSay('');
+                            WatchOrderConfig.addOwn([{ show: line, code: code(g(s, 'Number'), first, last) }]);
+                        }));
+                        out.appendChild(row);
+                    });
+                }, function () { out.textContent = 'The search failed. Check the server log.'; });
+            };
+
+            document.querySelector('#OwnNew').addEventListener('click', function () { WatchOrderConfig.openOwn('', '', [], true); });
+            document.querySelector('#OwnCancel').addEventListener('click', WatchOrderConfig.closeOwn);
+            document.querySelector('#OwnFind').addEventListener('click', WatchOrderConfig.findOwn);
+            document.querySelector('#OwnBreak').addEventListener('click', function () {
+                if (WatchOrderConfig.own.at < 0) { WatchOrderConfig.ownSay('A break goes after a show or movie: add one first.', true); return; }
+                WatchOrderConfig.ownSay('');
+                WatchOrderConfig.addOwn([{ pause: '1 week' }]);
+            });
+            // Enter here searches, and never saves the whole settings page.
+            document.querySelector('#OwnEditor').addEventListener('keydown', function (e) {
+                if (e.key !== 'Enter' || e.target.tagName !== 'INPUT') { return; }
+                e.preventDefault();
+                if (e.target.id === 'OwnSearch') { WatchOrderConfig.findOwn(); }
+            });
+
+            document.querySelector('#OwnImport').addEventListener('click', function () {
+                var g = WatchOrderConfig.get;
+                var out = document.querySelector('#OwnPick');
+                document.querySelector('#OwnEditor').hidden = true;
+                out.textContent = 'Loading...';
+                ApiClient.getJSON(ApiClient.getUrl('WatchOrder/Own/Playlists')).then(function (playlists) {
+                    out.innerHTML = '';
+                    if (!playlists.length) { out.textContent = 'You have no other playlists in Jellyfin.'; return; }
+                    playlists.forEach(function (p) {
+                        out.appendChild(WatchOrderConfig.button(g(p, 'Name'), 'Start from ' + g(p, 'Name'), function () {
+                            ApiClient.getJSON(ApiClient.getUrl('WatchOrder/Own/FromPlaylist', { id: g(p, 'Id') })).then(function (l) {
+                                WatchOrderConfig.openOwn(g(l, 'Name'), g(l, 'Description'), g(l, 'Lines'), true);
+                                var skipped = g(l, 'Skipped');
+                                if (skipped) {
+                                    WatchOrderConfig.ownSay(skipped + (skipped === 1 ? ' item was' : ' items were') + ' left out: only movies and numbered episodes can be in a watch order.', true);
+                                }
+                            }, function () { out.textContent = 'The playlist could not be read.'; });
+                        }));
+                    });
+                }, function () { out.textContent = 'Your playlists could not be read.'; });
+            });
+
+            document.querySelector('#OwnSave').addEventListener('click', function () {
+                var own = WatchOrderConfig.own;
+                var name = document.querySelector('#OwnName').value.trim();
+                if (!name) { WatchOrderConfig.ownSay('Give the playlist a name.', true); return; }
+                ApiClient.ajax({
+                    type: 'POST',
+                    url: ApiClient.getUrl('WatchOrder/Own/List', { isNew: own.isNew }),
+                    data: JSON.stringify({ Name: name, Description: document.querySelector('#OwnDescription').value.trim(), Lines: WatchOrderConfig.ownLines(own.rows) }),
+                    contentType: 'application/json',
+                    dataType: 'json'
+                }).then(function (r) {
+                    var error = WatchOrderConfig.get(r, 'Error');
+                    if (error) { WatchOrderConfig.ownSay(error, true); return; }
+                    WatchOrderConfig.closeOwn();
+                    document.querySelector('#OwnPick').textContent = 'Saved. The playlists are being updated now.';
+                    return WatchOrderConfig.reloadLists(own.isNew ? WatchOrderConfig.get(r, 'Name') : null);
+                }, function () { WatchOrderConfig.ownSay('The playlist could not be saved. Check the server log.', true); });
             });
 
             // ---- Each playlist's description (the same text users see on the playlist) under its checkbox. ----
@@ -424,29 +823,7 @@
                     var config = results[0];
                     var users = results[1];
                     var builtIn = results[2] || [];
-                    var enabledLists = (config.EnabledLists || []).map(function (n) { return n.toLowerCase(); });
-                    var listBox = page.querySelector('#BuiltInListList');
-                    listBox.innerHTML = '';
-                    builtIn.forEach(function (l) {
-                        var name = l.Name !== undefined ? l.Name : l.name;
-                        var items = l.Items !== undefined ? l.Items : l.items;
-                        var wrap = document.createElement('div');
-                        wrap.className = 'checkboxContainer';
-                        var label = document.createElement('label');
-                        label.className = 'emby-checkbox-label';
-                        var box = document.createElement('input');
-                        box.type = 'checkbox';
-                        box.setAttribute('is', 'emby-checkbox');
-                        box.className = 'chkWatchOrderList';
-                        box.value = name;
-                        box.checked = enabledLists.indexOf(name.toLowerCase()) !== -1;
-                        var span = document.createElement('span');
-                        span.textContent = name + ' (' + items + ' items)';
-                        label.appendChild(box);
-                        label.appendChild(span);
-                        wrap.appendChild(label);
-                        listBox.appendChild(wrap);
-                    });
+                    WatchOrderConfig.renderLists(builtIn, config.EnabledLists || []);
                     var norm = function (id) { return (id || '').replace(/-/g, '').toLowerCase(); };
                     // Before 1.1 there was a single owner; show them as ticked until saved.
                     var selected = (config.UserIds && config.UserIds.length ? config.UserIds : [config.OwnerUserId]).map(norm);
@@ -477,6 +854,8 @@
                     WatchOrderConfig.loadLibraryNames();
                     page.querySelector('#BackupDataUrl').value = config.BackupDataUrl || '';
                     WatchOrderConfig.excluded = config.ExcludedUserPlaylists || [];
+                    WatchOrderConfig.recommended = config.RecommendedPlaylists || [];
+                    WatchOrderConfig.closeOwn();
                     page.querySelector('#UserPlaylistGrid').innerHTML = '';
                     WatchOrderConfig.renderGrid();
                     Dashboard.hideLoadingMsg();
@@ -498,6 +877,7 @@
                     });
                     config.SeriesAliases = WatchOrderConfig.getAliases();
                     config.ExcludedUserPlaylists = WatchOrderConfig.currentExcluded();
+                    config.RecommendedPlaylists = WatchOrderConfig.recommended;
                     config.BackupDataUrl = form.querySelector('#BackupDataUrl').value.trim();
                     ApiClient.updatePluginConfiguration(WatchOrderConfig.pluginUniqueId, config).then(function (result) {
                         Dashboard.processPluginConfigurationUpdateResult(result);

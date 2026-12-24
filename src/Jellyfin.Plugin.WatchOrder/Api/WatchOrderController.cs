@@ -142,7 +142,7 @@ public class WatchOrderController : ControllerBase
     [HttpGet("Lists")]
     [Produces(MediaTypeNames.Application.Json)]
     public ActionResult<IEnumerable<BuiltInListInfo>> GetLists() =>
-        BuiltInLists.All.Select(l => new BuiltInListInfo(l.PlaylistName, l.Entries.Count)).ToList();
+        BuiltInLists.All.Select(l => new BuiltInListInfo(l.PlaylistName, l.Entries.Count, l.Own)).ToList();
 
-    public sealed record BuiltInListInfo(string Name, int Items);
+    public sealed record BuiltInListInfo(string Name, int Items, bool Own);
 }

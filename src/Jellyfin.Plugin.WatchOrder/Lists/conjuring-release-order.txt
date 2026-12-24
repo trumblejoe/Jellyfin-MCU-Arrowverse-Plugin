@@ -4,6 +4,7 @@
 playlist: The Conjuring Release
 description: The Conjuring Universe films in release order. Good for a first watch.
 updates: auto
+breaks: 2026-12-24
 
 movie: The Conjuring (2013) | tmdb:138843 | imdb:tt1457767 | nitrate:mv-6g37mq5j
 movie: Annabelle (2014) | tmdb:250546 | imdb:tt3322940 | nitrate:mv-y0qy2n97

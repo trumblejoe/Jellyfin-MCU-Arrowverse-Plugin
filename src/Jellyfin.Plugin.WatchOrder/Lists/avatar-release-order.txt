@@ -4,6 +4,7 @@
 playlist: Avatar Release
 description: James Cameron's Avatar films in order (release order is also story order).
 updates: auto
+breaks: 2026-12-24
 upcoming: movie: Avatar 4 (2029-12-21)
 
 movie: Avatar (2009) | tmdb:19995 | imdb:tt0499549 | nitrate:mv-kj7ntdca

@@ -33,6 +33,8 @@
     <EmbeddedResource Include="Configuration\configPage.html" />
     <!-- Built-in watch orders (see Sources/BuiltInLists.cs for the format). -->
     <EmbeddedResource Include="Lists\*.txt" />
+    <!-- Breaks of the playlists that come from guide sites (Sources/GuideBreaks.cs). -->
+    <EmbeddedResource Include="Breaks\*.txt" LogicalName="breaks/%(Filename)%(Extension)" />
     <!-- Database ids (tools/lists/ids.py) and playlist covers (tools/lists/covers.py). -->
     <EmbeddedResource Include="Lists\ids.json" LogicalName="ids.json" />
     <EmbeddedResource Include="Covers\*.jpg" LogicalName="covers/%(Filename)%(Extension)" />
