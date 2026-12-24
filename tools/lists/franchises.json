@@ -219,6 +219,12 @@
         "outlander-release-order"
       ],
       "ignore": []
+    },
+    "the-walking-dead": {
+      "lists": [
+        "the-walking-dead-release-order"
+      ],
+      "ignore": []
     }
   },
   "guides": {
