@@ -1,5 +1,7 @@
 {
   "shows": {
+    "1883 (2021)": {"tmdb": 118357, "imdb": "tt13991232", "tvdb": 396390},
+    "1923 (2022)": {"tmdb": 157744, "imdb": "tt18335752", "tvdb": 416491},
     "A Knight of the Seven Kingdoms (2026)": {"tmdb": 224372, "imdb": "tt27497448", "tvdb": 433631, "nitrate": "tv-pv650bg4"},
     "Agatha All Along (2024)": {"tmdb": 138501, "imdb": "tt15571732", "tvdb": 412429, "nitrate": "tv-z5pq0bxh"},
     "Agent Carter (2015)": {"tmdb": 61550, "imdb": "tt3475734", "tvdb": 281485, "nitrate": "tv-hh3tgatn"},
@@ -38,6 +40,7 @@
     "Daredevil: Born Again (2025)": {"tmdb": 202555, "imdb": "tt18923754", "tvdb": 422712, "nitrate": "tv-j3rbw7n0"},
     "Doctor Who (2005)": {"tmdb": 57243, "imdb": "tt0436992", "tvdb": 78804, "nitrate": "tv-fnpk19tp"},
     "Doctor Who (2023)": {"tmdb": 239770, "imdb": "tt31433814", "tvdb": 449991, "nitrate": "tv-ncrff1g4"},
+    "Dutton Ranch (2026)": {"tmdb": 299167, "imdb": "tt34991493", "tvdb": 463308},
     "Echo (2024)": {"tmdb": 122226, "imdb": "tt13966962", "tvdb": 412431, "nitrate": "tv-gb234get"},
     "Eyes of Wakanda (2025)": {"tmdb": 241388, "imdb": "tt13968252", "tvdb": 443358, "nitrate": "tv-mmdxgkxk"},
     "FBI (2018)": {"tmdb": 80748, "imdb": "tt7491982", "tvdb": 350071, "nitrate": "tv-bjwzjk05"},
@@ -63,10 +66,12 @@
     "Justice League Unlimited (2004)": {"tmdb": 84200, "imdb": "tt6025022", "nitrate": "tv-pm76psb8"},
     "Lanterns (2026)": {"tmdb": 95350, "imdb": "tt26545992", "tvdb": 376098, "nitrate": "tv-pyagygf6"},
     "Law & Order: Special Victims Unit (1999)": {"tmdb": 2734, "imdb": "tt0203259", "tvdb": 75692, "nitrate": "tv-avhnw4g6"},
+    "Lawmen: Bass Reeves (2023)": {"tmdb": 157732, "imdb": "tt15399640", "tvdb": 416503},
     "Legacies (2018)": {"tmdb": 79460, "imdb": "tt8103070", "tvdb": 349309, "nitrate": "tv-5jc1t8d5"},
     "Legion (2017)": {"tmdb": 67195, "imdb": "tt5114356", "tvdb": 320724, "nitrate": "tv-xt5w9ygq"},
     "Loki (2021)": {"tmdb": 84958, "imdb": "tt9140554", "tvdb": 362472, "nitrate": "tv-h9248ymr"},
     "Luke Cage (2016)": {"tmdb": 62126, "imdb": "tt3322314", "tvdb": 304219, "nitrate": "tv-2errn0x2"},
+    "Marshals (2026)": {"tmdb": 290856, "imdb": "tt36849871", "tvdb": 463433},
     "Marvel Zombies (2025)": {"tmdb": 138505, "imdb": "tt16027014", "tvdb": 412428, "nitrate": "tv-xmat5fyf"},
     "Moon Knight (2022)": {"tmdb": 92749, "imdb": "tt10234724", "tvdb": 368611, "nitrate": "tv-avpsawxm"},
     "Ms. Marvel (2022)": {"tmdb": 92782, "imdb": "tt10857164", "tvdb": 368612, "nitrate": "tv-st52f5jb"},
@@ -156,6 +161,7 @@
     "Wonder Man (2026)": {"tmdb": 198178, "imdb": "tt21066182", "tvdb": 428629, "nitrate": "tv-dspfhccz"},
     "X-Men '97 (2024)": {"tmdb": 138502, "imdb": "tt16026746", "tvdb": 412432, "nitrate": "tv-0bgc4zqp"},
     "X-Men: The Animated Series (1992)": {"tmdb": 4574, "imdb": "tt0103584", "tvdb": 76115, "nitrate": "tv-9hgt2ppv"},
+    "Yellowstone (2018)": {"tmdb": 73586, "imdb": "tt4236770", "tvdb": 341164, "nitrate": "tv-1s5pft69"},
     "Your Friendly Neighborhood Spider-Man (2025)": {"tmdb": 138503, "imdb": "tt16027074", "tvdb": 412427, "nitrate": "tv-rtf7kgn2"}
   },
   "movies": {

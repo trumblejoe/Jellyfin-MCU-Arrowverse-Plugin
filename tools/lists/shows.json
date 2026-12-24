@@ -1,6 +1,8 @@
 {
   "_comment": "TheTVDB slug for every show named on an '@' line in a list marked 'updates: auto' or 'updates: ongoing'. 'partial' = shows a list only includes some episodes of (never auto-added).",
   "slugs": {
+    "1883 (2021)": "1883-yellowstone",
+    "1923 (2022)": "1923-yellowstone",
     "A Knight of the Seven Kingdoms (2026)": "a-knight-of-the-seven-kingdoms-the-hedge-knight",
     "Ahsoka": "ahsoka",
     "Alien: Earth": "alien-earth",
@@ -21,6 +23,7 @@
     "Crusade (1999)": "crusade",
     "Doctor Who (2005)": "doctor-who-2005",
     "Doctor Who (2023)": "doctor-who-2023",
+    "Dutton Ranch (2026)": "dutton-ranch",
     "FBI (2018)": "fbi",
     "FBI: International (2021)": "fbi-international",
     "FBI: Most Wanted (2020)": "fbi-most-wanted",
@@ -34,7 +37,9 @@
     "Jurassic World: Chaos Theory (2024)": "jurassic-world-chaos-theory",
     "Lanterns": "lanterns",
     "Law & Order: Special Victims Unit": "law-and-order-special-victims-unit",
+    "Lawmen: Bass Reeves (2023)": "bass-reeves",
     "Legacies (2018)": "legacies",
+    "Marshals (2026)": "y-marshals",
     "NCIS (2003)": "ncis",
     "NCIS: Hawai'i (2021)": "ncis-hawaii",
     "NCIS: Los Angeles (2009)": "ncis-los-angeles",
@@ -91,7 +96,8 @@
     "The Walking Dead: World Beyond (2020)": "the-walking-dead-world-beyond",
     "The War Between the Land and the Sea": "the-war-between-the-land-and-the-sea",
     "Torchwood": "torchwood",
-    "Vought Rising (2027)": "vought-rising"
+    "Vought Rising (2027)": "vought-rising",
+    "Yellowstone (2018)": "yellowstone-2018"
   },
   "partial": {
     "One Chicago Release": [

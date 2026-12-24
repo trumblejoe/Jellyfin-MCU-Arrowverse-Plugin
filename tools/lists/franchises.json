@@ -264,6 +264,12 @@
         "game-of-thrones-release-order"
       ],
       "ignore": []
+    },
+    "yellowstone": {
+      "lists": [
+        "yellowstone-release-order"
+      ],
+      "ignore": []
     }
   },
   "guides": {
