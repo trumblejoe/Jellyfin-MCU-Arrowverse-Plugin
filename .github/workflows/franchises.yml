@@ -42,6 +42,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main   # as it is now: a run that waited its turn would else start from an old copy
 
       - name: Search
         if: env.SEARCH != ''
