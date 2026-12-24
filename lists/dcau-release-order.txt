@@ -10,7 +10,6 @@ breaks: 2026-12-24
 
 @ Batman: The Animated Series
 S01E01-E30
-break: 3 days
 S01E31-E60
 break: 3 days
 S02E01-E05
@@ -189,7 +188,6 @@ S02E07
 S01E12-E13
 @ Static Shock
 S02E08
-break: 3 days
 @ The Zeta Project
 S02E01-E02
 @ Static Shock

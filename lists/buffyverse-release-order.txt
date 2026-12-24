@@ -54,7 +54,6 @@ S01E10
 S04E11
 @ Angel (1999)
 S01E11
-break: 3 days
 @ Buffy the Vampire Slayer (1997)
 S04E12
 @ Angel (1999)
@@ -144,7 +143,6 @@ S02E10
 S05E11
 @ Angel (1999)
 S02E11
-break: 3 days
 @ Buffy the Vampire Slayer (1997)
 S05E12
 @ Angel (1999)
@@ -227,7 +225,6 @@ S03E10
 S06E11
 @ Angel (1999)
 S03E11-E12
-break: 3 days
 @ Buffy the Vampire Slayer (1997)
 S06E12
 @ Angel (1999)
