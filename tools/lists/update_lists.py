@@ -6,6 +6,7 @@ For every built-in list (src/Jellyfin.Plugin.WatchOrder/Lists/*.txt):
                         order (same-day episodes by TVmaze air time).
   updates: ongoing   -> hand-ordered list: newly aired episodes of a show are INSERTED right after
                         that show's last episode in the list, keeping each show's run together.
+In both, an episode whose air date came late goes right before the show's next episode in the list.
 A show can be pre-registered before it premieres by adding just its '@ Show (year)' line where
 it belongs (and its TheTVDB slug to shows.json); its episodes then flow in automatically.
 Both also get:
@@ -76,8 +77,8 @@ class ListFile:
         return next((l.split(":", 1)[1].strip() for l in self.lines if l.startswith(key + ":")), None)
 
     def scan(self):
-        """shows (in order), codes per show (as TheTVDB numbers them, since that's what new episodes
-        are compared with), and where each show's next episodes go: after its
+        """shows (in order), codes per show with the line each is on (as TheTVDB numbers them, since
+        that's what new episodes are compared with), and where each show's next episodes go: after its
         last code line, or right after its '@' line if it has no episodes yet (a show
         pre-registered before it premieres)."""
         shows, have, last = [], {}, {}
@@ -88,7 +89,7 @@ class ListFile:
                 show = s[1:].strip()
                 if show not in have:
                     shows.append(show)
-                    have[show] = set()
+                    have[show] = {}
                     last[show] = i
             elif (m := CODE.match(s.split("|")[0].strip())) and show:
                 if other := TVDB_PART.search(s):
@@ -97,7 +98,7 @@ class ListFile:
                     m = CODE.match(other[2])
                 season, first = int(m[1]), int(m[2])
                 for e in range(first, (int(m[4]) if m[4] else first) + 1):
-                    have[show].add((season, e))
+                    have[show].setdefault((season, e), i)
                 last[show] = i
             elif s.startswith("movie:"):
                 show = None  # a movie line ends the current show block
@@ -110,6 +111,17 @@ class ListFile:
     def insert_after(self, index, new_lines):
         self.lines[index + 1:index + 1] = new_lines
         self.changed = True
+
+    def insert_late(self, show, code, dates):
+        """Puts an episode whose air date came late right before the show's next episode here. That one
+        always starts its line, as a range has no gaps. False if there's no later episode, or if it
+        really aired before this one ('dates': {(season, episode): air date})."""
+        have = self.scan()[1][show]
+        later = min((c for c in have if c > code), default=None)
+        if code[0] == 0 or later is None or dates.get(later, dates[code]) < dates[code]:
+            return False
+        self.insert_after(have[later] - 1, compress([code]))
+        return True
 
     def save(self):
         open(self.path, "w", encoding="utf-8", newline="\n").write("\n".join(self.lines) + "\n")
@@ -156,6 +168,7 @@ def process(lf, today, partial, changes, notes):
         added = {}
         for _, show, _, s, e in sorted(new, key=lambda x: (x[0], x[3], x[4])):
             added.setdefault(show, []).append((s, e))
+        new = [x for x in new if not lf.insert_late(x[1], (x[3], x[4]), air_dates(x[1]) if x[3] else {})]
         if mode == "auto":
             new_lines = blocks(new, shows)
             # Don't repeat a show header that's already the list's last line (a pre-registered show).
@@ -164,9 +177,11 @@ def process(lf, today, partial, changes, notes):
                 new_lines = new_lines[1:]
             lf.append(new_lines)
         else:  # ongoing: keep each show's run together
-            for show, codes in added.items():
-                _, _, last = lf.scan()
-                lf.insert_after(last[show], compress(sorted(codes)))
+            for show in added:
+                codes = sorted((s, e) for _, name, _, s, e in new if name == show)
+                if codes:
+                    _, _, last = lf.scan()
+                    lf.insert_after(last[show], compress(codes))
         changes.append(f"- **{lf.field('playlist')}**: added " + "; ".join(
             f"{show} {', '.join(compress(sorted(c)))}" for show, c in added.items()))
 

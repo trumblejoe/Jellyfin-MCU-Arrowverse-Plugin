@@ -217,6 +217,9 @@ Announced titles that TVDB can't track are written as `upcoming:` lines:
 - `upcoming: New series (2027-01-01)` is only a reminder, for things with no safe rule yet,
   like a brand-new series that has no TVDB page.
 
+An episode TheTVDB dates late, after later ones were already added, goes right before the show's next
+episode in the list.
+
 A new series that already has a TVDB page can be **pre-registered**. Add just its
 `@ Show (year)` line where it belongs, and its TVDB slug to `tools/lists/shows.json`, and its
 episodes are added automatically as they air. For example, HBO's Harry Potter series
