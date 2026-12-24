@@ -161,18 +161,19 @@ def release_lines(titles, today):
             if d["released"] > today.isoformat():
                 later.append(f"upcoming: movie: {name} ({d['released']}){id_text(d['ids'])}")
             else:
-                items.append((released, order, 0, 0, f"movie: {name} ({year}){id_text(d['ids'])}"))
+                items.append((released, "", order, 0, 0, f"movie: {name} ({year}){id_text(d['ids'])}"))
             continue
         show = f"{name} ({year})"
         shows[show] = slug
         aired = [(datetime.strptime(a, "%B %d, %Y").date().isoformat(), code) for code, a in tvdb.episodes(slug) if a]
         aired = [(a, int(c[1:3]), int(c[4:6])) for a, c in aired if int(c[1:3]) > 0 and a <= today.isoformat()]
-        items += [(a, order, s, e, show) for a, s, e in aired]
+        times = tvdb.airstamps(slug) if aired else {}   # shows on the same night: by time slot
+        items += [(a, times.get((s, e), tvdb.NO_TIME), order, s, e, show) for a, s, e in aired]
         if not aired:
             later.append(f"@ {show}")
 
     lines, current, codes = [], None, []
-    for _, _, season, episode, text in sorted(items):
+    for _, _, _, season, episode, text in sorted(items):
         if text != current:
             lines += compress(codes)
             codes = []

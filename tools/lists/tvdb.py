@@ -2,6 +2,7 @@
 (public web pages, no API key)."""
 import hashlib
 import html
+import json
 import os
 import re
 import time
@@ -75,6 +76,29 @@ def series_id(slug):
     h = _get(f"https://thetvdb.com/series/{slug}")
     m = re.search(r"TheTVDB\.com Series ID</strong>\s*<span>\s*(\d+)", h) or re.search(r'/series/(\d+)/', h)
     return int(m.group(1)) if m else None
+
+
+NO_TIME = "~"   # sorts after every air time: streaming releases and unknown times go last on their day
+_tvmaze = {}
+
+
+def airstamps(slug):
+    """{(season, episode): 'ISO airstamp'} from TVmaze, to order same-day episodes. Optional."""
+    if slug not in _tvmaze:
+        _tvmaze[slug] = {}
+        try:
+            sid = series_id(slug)
+            if sid:
+                req = urllib.request.Request(f"https://api.tvmaze.com/lookup/shows?thetvdb={sid}", headers={"User-Agent": UA})
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    show = json.load(r)
+                with urllib.request.urlopen(f"https://api.tvmaze.com/shows/{show['id']}/episodes", timeout=60) as r:
+                    for e in json.load(r):
+                        if e.get("season") and e.get("number") and e.get("airstamp") and e.get("airtime"):  # without an airtime the stamp is just noon
+                            _tvmaze[slug][(e["season"], e["number"])] = e["airstamp"]
+        except Exception:  # air times are only a tie-breaker; dates still order correctly
+            pass
+    return _tvmaze[slug]
 
 
 def catalogue_page(page):

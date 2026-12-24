@@ -29,7 +29,6 @@ import json
 import os
 import re
 import sys
-import urllib.request
 from datetime import date, datetime, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -116,31 +115,9 @@ class ListFile:
         open(self.path, "w", encoding="utf-8", newline="\n").write("\n".join(self.lines) + "\n")
 
 
-_tvmaze = {}
-
-
-def airstamps(slug):
-    """{(season, episode): 'ISO airstamp'} from TVmaze, to order same-day episodes. Optional."""
-    if slug not in _tvmaze:
-        _tvmaze[slug] = {}
-        try:
-            sid = tvdb.series_id(slug)
-            if sid:
-                req = urllib.request.Request(f"https://api.tvmaze.com/lookup/shows?thetvdb={sid}", headers={"User-Agent": tvdb.UA})
-                with urllib.request.urlopen(req, timeout=60) as r:
-                    show = json.load(r)
-                with urllib.request.urlopen(f"https://api.tvmaze.com/shows/{show['id']}/episodes", timeout=60) as r:
-                    for e in json.load(r):
-                        if e.get("season") and e.get("number") and e.get("airstamp"):
-                            _tvmaze[slug][(e["season"], e["number"])] = e["airstamp"]
-        except Exception:  # air times are only a tie-breaker; dates still order correctly
-            pass
-    return _tvmaze[slug]
-
-
 def blocks(items, show_order):
     """[(date, show, slug, s, e)] -> list lines ('@ Show' + compressed codes), in air order."""
-    items = sorted(items, key=lambda x: (x[0], airstamps(x[2]).get((x[3], x[4]), "") if x[3] else "",
+    items = sorted(items, key=lambda x: (x[0], tvdb.airstamps(x[2]).get((x[3], x[4]), tvdb.NO_TIME) if x[3] else "",
                                          show_order.index(x[1]), x[3], x[4]))
     out, cur, group = [], None, []
     for _, show, _, s, e in items:
