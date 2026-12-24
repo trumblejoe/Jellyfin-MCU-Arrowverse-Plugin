@@ -265,7 +265,8 @@
       "favorites": 29,
       "firstSeen": "2026-12-23",
       "lists": [
-        "babylon-5-release-order"
+        "babylon-5-release-order",
+        "babylon-5-chronological"
       ]
     },
     {
@@ -601,7 +602,9 @@
       "titles": 3,
       "favorites": 12,
       "firstSeen": "2026-12-23",
-      "lists": []
+      "lists": [
+        "9-1-1-release-order"
+      ]
     },
     {
       "slug": "beverly-hills-cop",
@@ -1009,7 +1012,8 @@
       "favorites": 8,
       "firstSeen": "2026-12-23",
       "lists": [
-        "game-of-thrones-release-order"
+        "game-of-thrones-release-order",
+        "game-of-thrones-chronological"
       ]
     },
     {
@@ -1732,7 +1736,8 @@
       "favorites": 6,
       "firstSeen": "2026-12-23",
       "lists": [
-        "yellowstone-release-order"
+        "yellowstone-release-order",
+        "yellowstone-chronological"
       ]
     },
     {
