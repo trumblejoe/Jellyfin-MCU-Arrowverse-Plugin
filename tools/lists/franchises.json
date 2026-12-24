@@ -246,6 +246,12 @@
         "the-vampire-diaries-release-order"
       ],
       "ignore": []
+    },
+    "dick-wolf-fbi": {
+      "lists": [
+        "fbi-release-order"
+      ],
+      "ignore": []
     }
   },
   "guides": {
