@@ -171,7 +171,8 @@
       "favorites": 43,
       "firstSeen": "2026-12-23",
       "lists": [
-        "the-walking-dead-release-order"
+        "the-walking-dead-release-order",
+        "the-walking-dead-chronological"
       ]
     },
     {
@@ -946,7 +947,9 @@
       "titles": 4,
       "favorites": 8,
       "firstSeen": "2026-12-23",
-      "lists": []
+      "lists": [
+        "buffyverse-release-order"
+      ]
     },
     {
       "slug": "captain-america",
