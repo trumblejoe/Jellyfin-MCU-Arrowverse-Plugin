@@ -25,7 +25,7 @@ and aaronperris.com/mcu (`mcu.json`). See README.md for layout.
 ## Breaks
 `break: 1 week` lines (built-in lists) and `Breaks/*.txt` (MCU/Arrowverse, movies by hash) are proposed by
 `tools/lists/breaks.py`, which only adds after titles newer than the file's `breaks:` date; edit or delete lines freely
-and leave that date. Nitrate reads them, and Recommended, from `GET /WatchOrder/Guides` (keep its shape in step
+and leave that date. Nitrate reads them, Recommended and (admins only) the missing count from `GET /WatchOrder/Guides` (keep its shape in step
 with Nitrate's `PlaylistGuide`). A new list needs a `breaks.py --lists` run (cache pages with `TVDB_CACHE`).
 Own lists (`Sources/OwnLists.cs`) are the same format, in the server's data folder.
 

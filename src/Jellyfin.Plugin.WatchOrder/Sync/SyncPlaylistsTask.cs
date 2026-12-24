@@ -131,6 +131,14 @@ public class SyncPlaylistsTask : IScheduledTask
 
         breakStore?.Save(breaks);
 
+        if (plugin is not null)
+        {
+            // Against the whole library, not one user's view of it: an item hidden from someone isn't missing.
+            var library = new LibraryMatcher(_libraryManager, config.SeriesAliases, ids);
+            new MissingCountStore(plugin.DataFolderPath).Update(
+                MissingReport.Build(lists.Select(library.Resolve).ToList(), library.Match, library.HasSeries, null, null).Playlists);
+        }
+
         if (missingSeries is { Count: > 0 })
         {
             _logger.LogInformation(

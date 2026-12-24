@@ -41,6 +41,12 @@ public class PluginConfiguration : BasePluginConfiguration
     /// </summary>
     public string[] RecommendedPlaylists { get; set; } = [];
 
+    /// <summary>
+    /// Names of the playlists whose missing-items label is turned off. Apps that ask (Nitrate) show
+    /// admins how many of a playlist's items aren't in the library, except for these.
+    /// </summary>
+    public string[] HideMissingPlaylists { get; set; } = [];
+
     public bool EnableArrowverse { get; set; } = true;
 
     // MCU playlists: each order has a canon playlist and an Extended (canon + non-canon) playlist.

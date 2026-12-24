@@ -9,7 +9,8 @@ namespace Jellyfin.Plugin.WatchOrder.Api;
 
 /// <summary>
 /// What Jellyfin's playlists can't hold, for apps that show it (Nitrate): which of the playlists the
-/// signed-in user can see are Recommended, and the breaks in them. Holds ids only, no titles.
+/// signed-in user can see are Recommended, the breaks in them and, for admins, how many items they lack.
+/// Holds ids and counts only, no titles.
 /// </summary>
 [ApiController]
 [Route("WatchOrder")]
@@ -35,14 +36,22 @@ public class GuidesController(IPlaylistManager playlistManager) : ControllerBase
         return Build(
             playlistManager.GetPlaylists(userId).Where(p => breaks.ContainsKey(p.Id) && names.Contains(p.Name)).Select(p => (p.Id, p.Name)),
             plugin.Configuration,
-            breaks);
+            breaks,
+            User.IsInRole("Administrator") ? new MissingCountStore(plugin.DataFolderPath).Load() : null);
     }
 
-    internal static List<PlaylistGuide> Build(IEnumerable<(Guid Id, string Name)> playlists, PluginConfiguration config, IReadOnlyDictionary<Guid, List<PlacedBreak>> breaks) =>
+    /// <param name="missing">Missing items by playlist name; null for anyone but an admin, who isn't told.</param>
+    internal static List<PlaylistGuide> Build(
+        IEnumerable<(Guid Id, string Name)> playlists,
+        PluginConfiguration config,
+        IReadOnlyDictionary<Guid, List<PlacedBreak>> breaks,
+        IReadOnlyDictionary<string, int>? missing = null) =>
         playlists.Select(p => new PlaylistGuide(
             p.Id,
             (config.RecommendedPlaylists ?? []).Contains(p.Name, StringComparer.OrdinalIgnoreCase),
-            breaks.GetValueOrDefault(p.Id) ?? [])).ToList();
+            breaks.GetValueOrDefault(p.Id) ?? [],
+            (config.HideMissingPlaylists ?? []).Contains(p.Name, StringComparer.OrdinalIgnoreCase) ? 0 : missing?.GetValueOrDefault(p.Name) ?? 0)).ToList();
 
-    public sealed record PlaylistGuide(Guid PlaylistId, bool Recommended, IReadOnlyList<PlacedBreak> Breaks);
+    /// <param name="Missing">Items not in the library as of the last sync; 0 when there are none, the label is turned off, or the user isn't an admin.</param>
+    public sealed record PlaylistGuide(Guid PlaylistId, bool Recommended, IReadOnlyList<PlacedBreak> Breaks, int Missing);
 }

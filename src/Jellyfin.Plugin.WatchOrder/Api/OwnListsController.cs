@@ -88,6 +88,7 @@ public class OwnListsController(ILibraryManager libraryManager, IPlaylistManager
         var config = plugin.Configuration;
         config.EnabledLists = config.EnabledLists.Where(Other).ToArray();
         config.RecommendedPlaylists = config.RecommendedPlaylists.Where(Other).ToArray();
+        config.HideMissingPlaylists = config.HideMissingPlaylists.Where(Other).ToArray();
         plugin.SaveConfiguration();
         return NoContent();
     }

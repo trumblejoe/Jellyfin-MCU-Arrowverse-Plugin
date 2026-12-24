@@ -1,3 +1,5 @@
+using Jellyfin.Plugin.WatchOrder.Api;
+using Jellyfin.Plugin.WatchOrder.Configuration;
 using System.Text.Json;
 using Jellyfin.Plugin.WatchOrder.Sources;
 using Jellyfin.Plugin.WatchOrder.Sync;
@@ -65,5 +67,31 @@ public class MissingReportTests
     public void No_saved_guides_means_no_data()
     {
         Assert.False(MissingReport.Build([], Match, HasSeries, null, null).HasData);
+    }
+
+    [Fact]
+    public void Guides_give_missing_counts_to_admins_only_and_not_where_turned_off()
+    {
+        var folder = Directory.CreateTempSubdirectory().FullName;
+        try
+        {
+            var store = new MissingCountStore(folder);
+            Assert.Empty(store.Load());
+            store.Update([new("Lacking", 9, 4, 3, 2), new("Whole", 5, 5, 0, 0), new("Quiet", 8, 7, 1, 0)]);
+
+            // The next sync couldn't read Quiet's guide: its count stays.
+            store.Update([new("Lacking", 9, 5, 3, 1), new("Whole", 5, 5, 0, 0)]);
+
+            (Guid, string)[] playlists = [(Guid.NewGuid(), "Lacking"), (Guid.NewGuid(), "Whole"), (Guid.NewGuid(), "Quiet"), (Guid.NewGuid(), "Never counted")];
+            var config = new PluginConfiguration { HideMissingPlaylists = ["quiet"] };
+            var breaks = new Dictionary<Guid, List<PlacedBreak>>();
+            Assert.Equal([4, 0, 0, 0], GuidesController.Build(playlists, config, breaks, store.Load()).Select(g => g.Missing));
+            Assert.Equal([4, 0, 1, 0], GuidesController.Build(playlists, new PluginConfiguration(), breaks, store.Load()).Select(g => g.Missing));
+            Assert.All(GuidesController.Build(playlists, new PluginConfiguration(), breaks), g => Assert.Equal(0, g.Missing));
+        }
+        finally
+        {
+            Directory.Delete(folder, true);
+        }
     }
 }

@@ -86,8 +86,8 @@
                         <button is="emby-button" type="button" id="OwnCancel" class="raised emby-button"><span>Cancel</span></button>
                     </div>
 
-                    <h3>Recommended, and who gets which playlist</h3>
-                    <div class="fieldDescription">Tick Recommended for the orders you'd point people to. Everyone who has the playlist sees it marked in Nitrate; Jellyfin's own apps don't show it. Every ticked user gets every ticked playlist unless you untick it here.</div>
+                    <h3>Labels, and who gets which playlist</h3>
+                    <div class="fieldDescription">Tick Recommended for the orders you'd point people to. Everyone who has the playlist sees it marked in Nitrate; Jellyfin's own apps don't show it. Admins also see in Nitrate how many of a playlist's episodes and movies aren't in your library, as of the last sync; tick Turn off Missing Episodes label for playlists where you don't need the reminder. Every ticked user gets every ticked playlist unless you untick it here.</div>
                     <div id="UserPlaylistGrid" style="overflow-x:auto;margin:.6em 0 1.5em"></div>
 
                     <div class="inputContainer">
@@ -341,8 +341,23 @@
 
             // Names marked Recommended; ones for playlists that are unticked now are remembered.
             WatchOrderConfig.recommended = [];
-            WatchOrderConfig.isRecommended = function (name) {
-                return WatchOrderConfig.recommended.some(function (n) { return n.toLowerCase() === name.toLowerCase(); });
+
+            // Names whose missing-items label is turned off, remembered the same way.
+            WatchOrderConfig.hideMissing = [];
+
+            // A checkbox that keeps a playlist's name in one of those lists ('recommended', 'hideMissing').
+            WatchOrderConfig.labelBox = function (list, name, title) {
+                var same = function (n) { return n.toLowerCase() === name.toLowerCase(); };
+                var box = document.createElement('input');
+                box.type = 'checkbox';
+                box.className = 'chkWatchOrderLabel';
+                box.title = title;
+                box.checked = WatchOrderConfig[list].some(same);
+                box.addEventListener('change', function () {
+                    WatchOrderConfig[list] = WatchOrderConfig[list].filter(function (n) { return !same(n); });
+                    if (box.checked) { WatchOrderConfig[list].push(name); }
+                });
+                return box;
             };
 
             WatchOrderConfig.renderGrid = function () {
@@ -361,7 +376,7 @@
                     box.textContent = 'Tick some playlists above first.';
                     return;
                 }
-                // With one user there's nobody to choose between: only Recommended.
+                // With one user there's nobody to choose between: only the labels.
                 if (users.length < 2) { users = []; }
                 var cell = function (tag, text, css) {
                     var e = document.createElement(tag);
@@ -374,23 +389,18 @@
                 var head = document.createElement('tr');
                 head.appendChild(cell('th', 'Playlist', 'text-align:left'));
                 head.appendChild(cell('th', 'Recommended', 'text-align:center'));
+                head.appendChild(cell('th', 'Turn off Missing Episodes label', 'text-align:center'));
                 users.forEach(function (u) { head.appendChild(cell('th', u.name, 'text-align:center')); });
                 table.appendChild(head);
                 playlists.forEach(function (p) {
                     var row = document.createElement('tr');
                     row.appendChild(cell('td', p));
                     var mark = cell('td', undefined, 'text-align:center');
-                    var star = document.createElement('input');
-                    star.type = 'checkbox';
-                    star.className = 'chkWatchOrderRecommended';
-                    star.title = 'Recommend ' + p;
-                    star.checked = WatchOrderConfig.isRecommended(p);
-                    star.addEventListener('change', function () {
-                        WatchOrderConfig.recommended = WatchOrderConfig.recommended.filter(function (n) { return n.toLowerCase() !== p.toLowerCase(); });
-                        if (star.checked) { WatchOrderConfig.recommended.push(p); }
-                    });
-                    mark.appendChild(star);
+                    mark.appendChild(WatchOrderConfig.labelBox('recommended', p, 'Recommend ' + p));
                     row.appendChild(mark);
+                    var quiet = cell('td', undefined, 'text-align:center');
+                    quiet.appendChild(WatchOrderConfig.labelBox('hideMissing', p, 'Turn off Missing Episodes label for ' + p));
+                    row.appendChild(quiet);
                     users.forEach(function (u) {
                         var td = cell('td', undefined, 'text-align:center');
                         var c = document.createElement('input');
@@ -410,7 +420,7 @@
 
             // Re-draw the grid whenever a user or playlist checkbox changes.
             document.querySelector('#WatchOrderConfigForm').addEventListener('change', function (e) {
-                if (e.target && e.target.type === 'checkbox' && !e.target.classList.contains('chkWatchOrderCell') && !e.target.classList.contains('chkWatchOrderRecommended')) {
+                if (e.target && e.target.type === 'checkbox' && !e.target.classList.contains('chkWatchOrderCell') && !e.target.classList.contains('chkWatchOrderLabel')) {
                     WatchOrderConfig.renderGrid();
                 }
             });
@@ -628,7 +638,9 @@
             WatchOrderConfig.removeOwn = function (name) {
                 if (!window.confirm('Remove "' + name + '" from this plugin? The playlists already made from it stay in Jellyfin, but are no longer kept up to date.')) { return; }
                 ApiClient.ajax({ type: 'DELETE', url: ApiClient.getUrl('WatchOrder/Own/List', { name: name }) }).then(function () {
-                    WatchOrderConfig.recommended = WatchOrderConfig.recommended.filter(function (n) { return n.toLowerCase() !== name.toLowerCase(); });
+                    ['recommended', 'hideMissing'].forEach(function (list) {
+                        WatchOrderConfig[list] = WatchOrderConfig[list].filter(function (n) { return n.toLowerCase() !== name.toLowerCase(); });
+                    });
                     WatchOrderConfig.closeOwn();
                     return WatchOrderConfig.reloadLists();
                 }, function () { Dashboard.alert('The playlist could not be removed.'); });
@@ -855,6 +867,7 @@
                     page.querySelector('#BackupDataUrl').value = config.BackupDataUrl || '';
                     WatchOrderConfig.excluded = config.ExcludedUserPlaylists || [];
                     WatchOrderConfig.recommended = config.RecommendedPlaylists || [];
+                    WatchOrderConfig.hideMissing = config.HideMissingPlaylists || [];
                     WatchOrderConfig.closeOwn();
                     page.querySelector('#UserPlaylistGrid').innerHTML = '';
                     WatchOrderConfig.renderGrid();
@@ -878,6 +891,7 @@
                     config.SeriesAliases = WatchOrderConfig.getAliases();
                     config.ExcludedUserPlaylists = WatchOrderConfig.currentExcluded();
                     config.RecommendedPlaylists = WatchOrderConfig.recommended;
+                    config.HideMissingPlaylists = WatchOrderConfig.hideMissing;
                     config.BackupDataUrl = form.querySelector('#BackupDataUrl').value.trim();
                     ApiClient.updatePluginConfiguration(WatchOrderConfig.pluginUniqueId, config).then(function (result) {
                         Dashboard.processPluginConfigurationUpdateResult(result);

@@ -1,6 +1,6 @@
 name: "Watch Order Playlists"
 guid: "6f0c9a51-2b7e-4d8a-9c3f-1e5a7b2d4c60"
-version: "1.6.0.0"
+version: "1.7.0.0"
 targetAbi: "12.4.0.0"
 framework: "net10.0"
 overview: "Spoiler-free playlists synced from arrowverse.info and aaronperris.com/mcu"
@@ -13,6 +13,8 @@ owner: "trumblejoe"
 artifacts:
 - "Jellyfin.Plugin.WatchOrder.dll"
 changelog: >
+  1.7.0.0 - Admins see in Nitrate how many of a playlist's episodes and movies aren't in the library, with a
+    Turn off Missing Episodes label tick for each playlist on the settings page.
   1.6.0.0 - Recommended breaks in the watch orders ("1 week", "3 days", "1 month"), where a season ends or
     where there was a long wait between releases, and a Recommended mark for the playlists you'd point
     people to. Both are shown by apps that ask for them (Nitrate). Make your own playlists on the settings

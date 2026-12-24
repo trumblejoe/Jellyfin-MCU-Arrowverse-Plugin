@@ -189,7 +189,7 @@ movie: Some Movie (1993)        # a movie by title and year (Movies library, or 
 movie: Main Title (2001) | Other Title   # alternate titles after "|"
 movie: Some Movie (1993) | tmdb:123 | imdb:tt0000456 | nitrate:mv-0a1b2c3d   # database ids
 break: 1 week                   # a recommended break here: days, weeks or months ("break:" alone: a good place to stop)
-breaks: 2026-12-24              # how far breaks have been worked out (see Breaks and Recommended)
+breaks: 2026-12-24              # how far breaks have been worked out (see Breaks, Recommended and missing items)
 ```
 
 - **Episode codes follow the [Nitrate Metadata DB](https://github.com/trumblejoe/nitrate-metadata-db)**, where a two-part
@@ -261,10 +261,10 @@ them every week for new films and series. New titles are added to `auto` lists. 
 (`ongoing`) lists only a person knows the right place, so those go into the `list-updates` issue.
 TheTVDB can miss a title or be late with one, so look over a new list once.
 
-## Breaks and Recommended
+## Breaks, Recommended and missing items
 
 Jellyfin's playlists can only hold videos, so these are for apps that ask the plugin for them.
-[Nitrate](https://github.com/trumblejoe/nitrate) shows both; other apps play the playlists as before.
+[Nitrate](https://github.com/trumblejoe/nitrate) shows them; other apps play the playlists as before.
 
 - **Breaks** are places to pause for a while: "1 week" after a season, "1 month" where a film came out years
   after the one before. Each is a `break:` line in a built-in list. The MCU and Arrowverse guides have no
@@ -275,7 +275,11 @@ Jellyfin's playlists can only hold videos, so these are for apps that ask the pl
   The weekly **Update lists** run only adds breaks after newer titles, so any you change or remove stay that way.
 - A break after something that isn't in a user's library moves back to the last item before it that is.
 - **Recommended** is a tick beside each playlist on the settings page, for everyone who has it.
-- Apps read both from `GET /WatchOrder/Guides`: the plugin's playlists the signed-in user can see, as ids only.
+- **Missing items** (admins only): how many of a playlist's episodes and movies weren't in the library at the last
+  sync, the same count as under **Missing from your library**. Tick **Turn off Missing Episodes label** beside a
+  playlist on the settings page to hide it, for one you know lacks a few hard-to-find items.
+- Apps read these from `GET /WatchOrder/Guides`: the plugin's playlists the signed-in user can see, as ids and counts
+  only. Missing is always 0 for anyone who isn't an admin.
 
 ## Your own playlists
 
