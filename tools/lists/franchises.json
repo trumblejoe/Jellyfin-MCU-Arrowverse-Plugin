@@ -240,6 +240,12 @@
         "ncis-release-order"
       ],
       "ignore": []
+    },
+    "the-vampire-diaries": {
+      "lists": [
+        "the-vampire-diaries-release-order"
+      ],
+      "ignore": []
     }
   },
   "guides": {
