@@ -1,0 +1,123 @@
+# Fire Country in release order, built from https://thetvdb.com/lists/fire-country
+playlist: Fire Country Release
+description: The Fire Country franchise in release order (2 series). Good for a first watch.
+updates: auto
+breaks: 2026-12-24
+
+@ Fire Country (2022)
+S01E01-E22
+break: 1 week
+S02E01-E10
+break: 3 days
+S03E01-E20
+break: 3 days
+S04E01
+@ Sheriff Country (2025)
+S01E01-E02
+@ Fire Country (2022)
+S04E02
+@ Sheriff Country (2025)
+S01E03
+@ Fire Country (2022)
+S04E03
+@ Sheriff Country (2025)
+S01E04
+@ Fire Country (2022)
+S04E04
+@ Sheriff Country (2025)
+S01E05
+@ Fire Country (2022)
+S04E05
+@ Sheriff Country (2025)
+S01E06
+@ Fire Country (2022)
+S04E06
+@ Sheriff Country (2025)
+S01E07
+@ Fire Country (2022)
+S04E07
+@ Sheriff Country (2025)
+S01E08
+@ Fire Country (2022)
+S04E08
+@ Sheriff Country (2025)
+S01E09
+@ Fire Country (2022)
+S04E09
+@ Sheriff Country (2025)
+S01E10
+@ Fire Country (2022)
+S04E10
+@ Sheriff Country (2025)
+S01E11
+@ Fire Country (2022)
+S04E11
+@ Sheriff Country (2025)
+S01E12
+@ Fire Country (2022)
+S04E12
+@ Sheriff Country (2025)
+S01E13
+@ Fire Country (2022)
+S04E13
+@ Sheriff Country (2025)
+S01E14
+@ Fire Country (2022)
+S04E14
+@ Sheriff Country (2025)
+S01E15
+@ Fire Country (2022)
+S04E15
+@ Sheriff Country (2025)
+S01E16
+@ Fire Country (2022)
+S04E16
+@ Sheriff Country (2025)
+S01E17
+@ Fire Country (2022)
+S04E17
+@ Sheriff Country (2025)
+S01E18
+@ Fire Country (2022)
+S04E18
+@ Sheriff Country (2025)
+S01E19
+@ Fire Country (2022)
+S04E19
+@ Sheriff Country (2025)
+S01E20
+@ Fire Country (2022)
+S04E20
+break: 3 days
+@ Sheriff Country (2025)
+S02E01
+@ Fire Country (2022)
+S05E01
+@ Sheriff Country (2025)
+S02E02
+@ Fire Country (2022)
+S05E02
+@ Sheriff Country (2025)
+S02E03
+@ Fire Country (2022)
+S05E03
+@ Sheriff Country (2025)
+S02E04
+@ Fire Country (2022)
+S05E04
+@ Sheriff Country (2025)
+S02E05
+@ Fire Country (2022)
+S05E05
+@ Sheriff Country (2025)
+S02E06
+@ Fire Country (2022)
+S05E06
+@ Sheriff Country (2025)
+S02E07
+@ Fire Country (2022)
+S05E07
+@ Sheriff Country (2025)
+S02E08
+@ Fire Country (2022)
+S05E08
