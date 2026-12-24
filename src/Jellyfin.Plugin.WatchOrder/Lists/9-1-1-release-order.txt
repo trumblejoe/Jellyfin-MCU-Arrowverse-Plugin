@@ -2,15 +2,20 @@
 playlist: 9-1-1 Release
 description: The 9-1-1 franchise in release order (3 series). Good for a first watch.
 updates: auto
+breaks: 2026-12-24
 
 @ 9-1-1 (2018)
 S01E01-E10
+break: 1 week
 S02E01-E18
+break: 3 days
 S03E01-E10
 @ 9-1-1: Lone Star (2020)
 S01E01-E10
+break: 3 days
 @ 9-1-1 (2018)
 S03E11-E18
+break: 1 week
 S04E01
 @ 9-1-1: Lone Star (2020)
 S02E01
@@ -66,6 +71,7 @@ S02E13
 S04E14
 @ 9-1-1: Lone Star (2020)
 S02E14
+break: 3 days
 @ 9-1-1 (2018)
 S05E01-E10
 @ 9-1-1: Lone Star (2020)
@@ -102,6 +108,7 @@ S03E17
 S05E18
 @ 9-1-1: Lone Star (2020)
 S03E18
+break: 3 days
 @ 9-1-1 (2018)
 S06E01-E09
 @ 9-1-1: Lone Star (2020)
@@ -142,8 +149,10 @@ S04E16
 S06E18
 @ 9-1-1: Lone Star (2020)
 S04E17-E18
+break: 1 week
 @ 9-1-1 (2018)
 S07E01-E10
+break: 3 days
 @ 9-1-1: Lone Star (2020)
 S05E01
 @ 9-1-1 (2018)
@@ -178,8 +187,10 @@ S05E08
 S08E08
 @ 9-1-1: Lone Star (2020)
 S05E09-E12
+break: 3 days
 @ 9-1-1 (2018)
 S08E09-E18
+break: 3 days
 S09E01
 @ 9-1-1: Nashville (2025)
 S01E01
@@ -251,6 +262,7 @@ S01E17
 S09E18
 @ 9-1-1: Nashville (2025)
 S01E18
+break: 3 days
 @ 9-1-1 (2018)
 S10E01
 @ 9-1-1: Nashville (2025)
