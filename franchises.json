@@ -6614,7 +6614,9 @@
       "titles": 2,
       "favorites": 1,
       "firstSeen": "2026-12-23",
-      "lists": []
+      "lists": [
+        "outlander-release-order"
+      ]
     },
     {
       "slug": "peaky-blinders",
