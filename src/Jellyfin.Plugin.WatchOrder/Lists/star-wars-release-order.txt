@@ -18,7 +18,7 @@ movie: Star Wars: Episode III - Revenge of the Sith (2005) | Revenge of the Sith
 movie: Star Wars: The Clone Wars (2008) | tmdb:12180 | imdb:tt1185834 | nitrate:mv-h8x27bm4
 @ Star Wars: The Clone Wars
 S01E01-E22
-break: 1 week
+break: 3 days
 S02E01-E22
 break: 3 days
 S03E01-E22
@@ -26,11 +26,11 @@ break: 3 days
 S04E01-E22
 break: 1 week
 S05E01-E20
-break: 1 month
 S06E01-E13
 break: 1 week
 @ Star Wars Rebels
 S01E01-E15 | tvdb: S01E01-E13
+break: 3 days
 S02E01-E10 | tvdb: S02E01-E09
 movie: Star Wars: The Force Awakens (2015) | Star Wars: Episode VII - The Force Awakens | tmdb:140607 | imdb:tt2488496 | nitrate:mv-150awjq7
 @ Star Wars Rebels
@@ -45,6 +45,7 @@ S04E01-E09
 movie: Star Wars: The Last Jedi (2017) | Star Wars: Episode VIII - The Last Jedi | tmdb:181808 | imdb:tt2527336 | nitrate:mv-yvrzsm3g
 @ Star Wars Rebels
 S04E10-E16
+break: 1 week
 movie: Solo: A Star Wars Story (2018) | Solo | tmdb:348350 | imdb:tt3778644 | nitrate:mv-a0qgn73n
 @ Star Wars Resistance
 S01E01-E21 | tvdb: S01E01-E20
@@ -79,13 +80,11 @@ S02E12
 S01E08
 @ Star Wars Resistance
 S02E13-E19 | tvdb: S02E13-E18
-break: 3 days
 @ Star Wars: The Clone Wars
 S07E01-E12
-break: 3 days
+break: 1 week
 @ The Mandalorian
 S02E01-E08
-break: 3 days
 @ Star Wars: The Bad Batch
 S01E01-E16
 break: 3 days
@@ -93,13 +92,13 @@ break: 3 days
 S01E01-E07
 @ Obi-Wan Kenobi
 S01E01-E06
-break: 3 days
 @ Andor
 S01E01-E08
 @ Star Wars: Tales of the Jedi
 S01E01-E06
 @ Andor
 S01E09-E12
+break: 3 days
 @ Star Wars: The Bad Batch
 S02E01-E10
 @ The Mandalorian
@@ -127,15 +126,13 @@ S03E06-E08
 break: 3 days
 @ Ahsoka
 S01E01-E08
-break: 3 days
 @ Star Wars: The Bad Batch
 S03E01-E15
+break: 1 week
 @ Star Wars: Tales of the Empire
 S01E01-E06
-break: 3 days
 @ The Acolyte
 S01E01-E08
-break: 3 days
 @ Star Wars: Skeleton Crew
 S01E01-E08
 break: 3 days

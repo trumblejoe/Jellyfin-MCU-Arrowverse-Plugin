@@ -7,10 +7,15 @@ breaks: 2026-12-24
 movie: Babylon 5: The Gathering (1993) | The Gathering
 @ Babylon 5 (1994)
 S01E01-E22
+S02E01-E02
 break: 3 days
-S02E01-E22
+S02E03-E22
+break: 3 days
 S03E01-E22
-S04E01-E22
+S04E01-E06
+break: 1 week
+S04E07-E22
+break: 3 days
 movie: Babylon 5: In the Beginning (1998) | In the Beginning
 @ Babylon 5 (1994)
 S05E01-E17
@@ -20,11 +25,11 @@ S05E18-E19
 movie: Babylon 5: The River of Souls (1998) | The River of Souls
 @ Babylon 5 (1994)
 S05E20-E22
+break: 1 week
 movie: Babylon 5: A Call to Arms (1999) | A Call to Arms
 @ Crusade (1999)
 S01E01-E13
 break: 1 month
 movie: Babylon 5: The Legend of the Rangers - To Live and Die in Starlight (2002) | tmdb:16068 | imdb:tt0280453
 movie: Babylon 5: The Lost Tales (2007) | tmdb:15289 | imdb:tt0871427
-break: 1 month
 movie: Babylon 5: The Road Home (2023) | tmdb:1121575 | imdb:tt27712788

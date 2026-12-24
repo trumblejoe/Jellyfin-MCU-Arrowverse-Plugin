@@ -47,6 +47,9 @@ AFTER_MIXED = 50    # or the end of any season, where shows that aired side by s
 CODE = re.compile(r"^S(\d+)E(\d+)(?:-(?:S(\d+))?E(\d+))?$", re.I)
 
 
+TVDB_PART = re.compile(r"\|\s*tvdb:\s*(?:(.+?)\s+)?(S\d+E\d+)\S*\s*$", re.I)  # where TheTVDB numbers it differently
+
+
 def length(days):
     return "3 days" if days < 180 else "1 week" if days < 365 else "1 month"
 
@@ -140,16 +143,19 @@ def list_entries(lines, slugs):
         elif line.startswith("break:") and out:
             out[-1]["has"] = True
         elif m := CODE.match(line.split("|")[0].strip()):
-            slug = slugs.get(show)
+            other = TVDB_PART.search(line)
+            slug = slugs.get(other[1] if other and other[1] else show)
             if slug and slug not in dates:
                 dates[slug] = {c: datetime.strptime(d, "%B %d, %Y").date() for c, d in tvdb.episodes(slug) if d}
             season, first = int(m[1]), int(m[2])
+            there = CODE.match(other[2]) if other else m
             for e in range(first, int(m[4] or first) + 1):
-                if season == 0 and slug and slug not in specials:
+                at_tvdb = (int(there[1]), int(there[2]) + e - first)
+                if at_tvdb[0] == 0 and slug and slug not in specials:
                     specials[slug] = {c: datetime.strptime(d, "%B %d, %Y").date() for c, d, _ in tvdb.specials(slug) if d}
-                known = (specials if season == 0 else dates).get(slug, {})
+                known = (specials if at_tvdb[0] == 0 else dates).get(slug, {})
                 out.append({"show": show, "season": season, "episode": e, "line": at,
-                            "aired": known.get(f"S{season:02}E{e:02}")})
+                            "aired": known.get("S{:02}E{:02}".format(*at_tvdb))})
     return out
 
 

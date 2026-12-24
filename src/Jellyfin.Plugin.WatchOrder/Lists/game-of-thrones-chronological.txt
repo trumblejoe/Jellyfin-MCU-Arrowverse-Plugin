@@ -10,16 +10,17 @@ breaks: 2026-12-24
 S01E01-E10
 S02E01-E08
 S03E01-E08
-break: 1 week
+break: 1 month
 @ A Knight of the Seven Kingdoms (2026)
 S01E01-E06
+break: 3 days
 @ Game of Thrones (2011)
 S01E01-E10
 S02E01-E10
-break: 1 week
+break: 3 days
 S03E01-E10
 S04E01-E10
-break: 1 week
+break: 3 days
 S05E01-E10
 S06E01-E10
 break: 1 week

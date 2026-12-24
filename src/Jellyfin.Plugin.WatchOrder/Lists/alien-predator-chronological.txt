@@ -16,11 +16,11 @@ movie: AVP: Alien vs. Predator (2004) | Alien vs. Predator | AVP | tmdb:395 | im
 movie: Aliens vs Predator: Requiem (2007) | AVPR: Aliens vs Predator - Requiem | Aliens vs. Predator: Requiem | tmdb:440 | imdb:tt0758730 | nitrate:mv-ck5bhfwz
 movie: Predators (2010) | tmdb:34851 | imdb:tt1424381 | nitrate:mv-kt07dy20
 movie: The Predator (2018) | tmdb:346910 | imdb:tt3829266 | nitrate:mv-esfk9rt4
+break: 1 week
 movie: Prometheus (2012) | tmdb:70981 | imdb:tt1446714 | nitrate:mv-7t20fe2r
 movie: Alien: Covenant (2017) | tmdb:126889 | imdb:tt2316204 | nitrate:mv-vryepxbr
 @ Alien: Earth
 S01E01-E08
-break: 1 week
 movie: Alien (1979) | tmdb:348 | imdb:tt0078748 | nitrate:mv-8v72h08g
 movie: Alien: Romulus (2024) | tmdb:945961 | imdb:tt18412256 | nitrate:mv-637yzg03
 movie: Aliens (1986) | tmdb:679 | imdb:tt0090605 | nitrate:mv-9eaacfqd

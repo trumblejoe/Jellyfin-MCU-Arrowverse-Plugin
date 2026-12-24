@@ -13,6 +13,7 @@ movie: Thunderball (1965) | tmdb:660 | imdb:tt0059800 | nitrate:mv-phbmqpnj
 movie: You Only Live Twice (1967) | tmdb:667 | imdb:tt0062512 | nitrate:mv-h32dss9e
 movie: On Her Majesty's Secret Service (1969) | tmdb:668 | imdb:tt0064757 | nitrate:mv-kmy6hchm
 movie: Diamonds Are Forever (1971) | tmdb:681 | imdb:tt0066995 | nitrate:mv-4eg6r0rf
+break: 3 days
 movie: Live and Let Die (1973) | tmdb:253 | imdb:tt0070328 | nitrate:mv-z1cyjrg0
 movie: The Man with the Golden Gun (1974) | tmdb:682 | imdb:tt0071807 | nitrate:mv-tfrp4x1q
 movie: The Spy Who Loved Me (1977) | tmdb:691 | imdb:tt0076752 | nitrate:mv-tz7mx1wz
@@ -27,6 +28,7 @@ movie: GoldenEye (1995) | tmdb:710 | imdb:tt0113189 | nitrate:mv-2j2mwjmj
 movie: Tomorrow Never Dies (1997) | tmdb:714 | imdb:tt0120347 | nitrate:mv-xvza8jxh
 movie: The World Is Not Enough (1999) | tmdb:36643 | imdb:tt0143145 | nitrate:mv-pf53jz5s
 movie: Die Another Day (2002) | tmdb:36669 | imdb:tt0246460 | nitrate:mv-60jetr1p
+break: 1 week
 movie: Casino Royale (2006) | tmdb:36557 | imdb:tt0381061 | nitrate:mv-8bf5ek0n
 movie: Quantum of Solace (2008) | tmdb:10764 | imdb:tt0830515 | nitrate:mv-ksf46byg
 movie: Skyfall (2012) | tmdb:37724 | imdb:tt1074638 | nitrate:mv-sv58z5p4

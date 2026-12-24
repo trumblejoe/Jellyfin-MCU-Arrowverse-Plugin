@@ -6,11 +6,10 @@ breaks: 2026-12-24
 
 @ Fire Country (2022)
 S01E01-E22
-break: 1 week
+break: 3 days
 S02E01-E10
-break: 3 days
 S03E01-E20
-break: 3 days
+break: 1 week
 S04E01
 @ Sheriff Country (2025)
 S01E01-E02
@@ -48,6 +47,7 @@ S04E09
 S01E10
 @ Fire Country (2022)
 S04E10
+break: 3 days
 @ Sheriff Country (2025)
 S01E11
 @ Fire Country (2022)
