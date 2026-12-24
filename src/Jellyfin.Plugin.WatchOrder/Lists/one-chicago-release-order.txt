@@ -658,7 +658,6 @@ S03E06
 
 @ Chicago P.D.
 S05E11
-break: 3 days
 
 @ Chicago Fire
 S06E08
@@ -865,7 +864,6 @@ S07E10
 
 @ Chicago P.D.
 S06E10
-break: 3 days
 
 @ Chicago Med
 S04E11
@@ -1065,7 +1063,6 @@ S08E10
 
 @ Chicago P.D.
 S07E10
-break: 3 days
 
 @ Chicago Med
 S05E11
@@ -1220,7 +1217,6 @@ S09E07
 
 @ Chicago P.D.
 S08E07
-break: 3 days
 
 @ Chicago Med
 S06E08
@@ -1393,7 +1389,6 @@ S10E10
 
 @ Chicago P.D.
 S09E10
-break: 3 days
 
 @ Chicago Med
 S07E11
@@ -1602,7 +1597,6 @@ S11E11
 
 @ Chicago P.D.
 S10E11
-break: 3 days
 
 @ Chicago Med
 S08E12

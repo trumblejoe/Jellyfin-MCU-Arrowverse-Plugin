@@ -26,7 +26,6 @@ S02E01-E15
 break: 3 days
 @ The Walking Dead (2010)
 S07E01-E08
-break: 3 days
 S07E09-E16
 break: 3 days
 @ Fear the Walking Dead (2015)

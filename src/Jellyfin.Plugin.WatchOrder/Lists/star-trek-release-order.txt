@@ -136,7 +136,6 @@ S07E10
 S02E10
 @ Star Trek: The Next Generation (1987)
 S07E11
-break: 3 days
 @ Star Trek: Deep Space Nine (1993)
 S02E11-E12
 @ Star Trek: The Next Generation (1987)
@@ -544,7 +543,6 @@ S05E17
 S07E16
 @ Star Trek: Voyager (1995)
 S05E18-E20
-break: 3 days
 @ Star Trek: Deep Space Nine (1993)
 S07E17-E19
 @ Star Trek: Voyager (1995)
@@ -628,7 +626,6 @@ S01E05
 S04E02-E07
 @ Star Trek: Prodigy (2021)
 S01E06-E10
-break: 3 days
 @ Star Trek: Discovery (2017)
 S04E08-E11
 @ Star Trek: Picard (2020)

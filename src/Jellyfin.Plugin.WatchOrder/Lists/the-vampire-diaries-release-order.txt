@@ -140,7 +140,6 @@ S02E12
 S06E13
 @ The Originals (2013)
 S02E13
-break: 3 days
 @ The Vampire Diaries (2009)
 S06E14
 @ The Originals (2013)
@@ -277,5 +276,4 @@ S03E01-E02
 break: 3 days
 S03E03-E16
 S04E01-E05
-break: 3 days
 S04E06-E20

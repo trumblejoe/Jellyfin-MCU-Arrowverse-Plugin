@@ -58,7 +58,6 @@ S01E08
 S09E10-E11
 @ NCIS (2003)
 S01E09
-break: 3 days
 S01E10
 @ JAG (1995)
 S09E12
@@ -139,7 +138,6 @@ S10E09
 S02E10
 @ JAG (1995)
 S10E10
-break: 3 days
 S10E11
 @ NCIS (2003)
 S02E11
@@ -228,7 +226,6 @@ S01E09
 S07E10
 @ NCIS: Los Angeles (2009)
 S01E10
-break: 3 days
 @ NCIS (2003)
 S07E11
 @ NCIS: Los Angeles (2009)
@@ -326,7 +323,6 @@ S02E10
 S08E10
 @ NCIS: Los Angeles (2009)
 S02E11
-break: 3 days
 @ NCIS (2003)
 S08E11
 @ NCIS: Los Angeles (2009)
@@ -432,7 +428,6 @@ S03E12
 S09E13
 @ NCIS: Los Angeles (2009)
 S03E13
-break: 3 days
 @ NCIS (2003)
 S09E14
 @ NCIS: Los Angeles (2009)
@@ -514,7 +509,6 @@ S04E09
 S10E10
 @ NCIS: Los Angeles (2009)
 S04E10
-break: 3 days
 @ NCIS (2003)
 S10E11
 @ NCIS: Los Angeles (2009)
@@ -704,7 +698,6 @@ S12E09
 S06E10-E11
 @ NCIS (2003)
 S12E10
-break: 3 days
 @ NCIS: Los Angeles (2009)
 S06E12
 @ NCIS (2003)
@@ -787,7 +780,6 @@ S13E10
 S07E10-E11
 @ NCIS (2003)
 S13E11
-break: 3 days
 @ NCIS: Los Angeles (2009)
 S07E12
 @ NCIS (2003)
@@ -1032,7 +1024,6 @@ S16E11
 S10E13
 @ NCIS (2003)
 S16E12
-break: 3 days
 @ NCIS: Los Angeles (2009)
 S10E14
 @ NCIS (2003)
@@ -1166,7 +1157,6 @@ S18E08-E10
 S12E13-E14
 @ NCIS (2003)
 S18E11
-break: 3 days
 S18E12
 @ NCIS: Los Angeles (2009)
 S12E15
@@ -1505,7 +1495,6 @@ S01E09
 S22E09
 @ NCIS: Origins (2024)
 S01E10
-break: 3 days
 @ NCIS (2003)
 S22E10
 @ NCIS: Origins (2024)
@@ -1618,7 +1607,6 @@ S23E09-E10
 S02E09
 @ NCIS: Sydney (2023)
 S03E09
-break: 3 days
 @ NCIS (2003)
 S23E11
 @ NCIS: Origins (2024)
