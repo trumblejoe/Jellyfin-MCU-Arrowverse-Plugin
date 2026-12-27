@@ -11,5 +11,6 @@ public class PluginServiceRegistrator : IPluginServiceRegistrator
     public void RegisterServices(IServiceCollection serviceCollection, IServerApplicationHost applicationHost)
     {
         serviceCollection.AddHostedService<WatchedListener>();
+        serviceCollection.AddHostedService<GroupPlaylistListener>();
     }
 }

@@ -19,7 +19,7 @@ public class GuidesController(IPlaylistManager playlistManager) : ControllerBase
 {
     /// <summary>
     /// The playlists this plugin keeps that the signed-in user can see: their own copies, and one
-    /// somebody shared with them (a Nitrate watch group watches one member's copy).
+    /// shared with them (a Nitrate watch group's own copy, <see cref="GroupPlaylists"/>).
     /// </summary>
     [HttpGet("Guides")]
     [Produces(MediaTypeNames.Application.Json)]

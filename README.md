@@ -356,6 +356,8 @@ fixed alias shows up right after you save, with no sync needed.
 - `Sync/WatchedListener.cs` removes an item from the front of a user's playlists half a minute after that
   user finishes it (when "Start at my next unwatched item" is on). The wait lets an app that keeps its own
   progress for playlists (Nitrate) put the watched mark back first.
+- `Sync/GroupPlaylists.cs` + `Sync/GroupPlaylistListener.cs` mark each playlist as one of this plugin's, and
+  fill the copies Nitrate's watch groups have (see [Watch groups in Nitrate](#watch-groups-in-nitrate)).
 - `Sources/GuideDownloader.cs` + `Sources/GuideSnapshotStore.cs` download each guide and pick the
   site or the newest backup (see below). `tools/GuideDataUpdater` is the same code run by the
   GitHub workflow.
@@ -367,6 +369,18 @@ fixed alias shows up right after you save, with no sync needed.
 
 If you rename a playlist, the plugin stops managing it and creates a fresh one with the
 original name on the next sync.
+
+## Watch groups in Nitrate
+
+When a watch group in [Nitrate](https://github.com/trumblejoe/nitrate) adds one of these playlists, its Companion
+plugin makes the group a copy of its own, shares it with the members (to watch, not change) and deletes it when the
+playlist leaves the group or the group ends. There is nothing to set up here. This plugin fills the copy within a
+moment and keeps it up to date with every sync. It always has the whole list: "Start at my next unwatched item" is
+for each user's own playlist. The copy belongs to no user, so removing a user or turning a playlist off for them
+leaves it alone; if the playlist is turned off altogether, the group's copy stays as it was.
+
+The two plugins know each other's playlists by two ids on the playlist: `WatchOrderList` (the list's name, set by
+this plugin) and `NitrateGroup` (the group, set by the Companion).
 
 ## If a guide site goes offline
 

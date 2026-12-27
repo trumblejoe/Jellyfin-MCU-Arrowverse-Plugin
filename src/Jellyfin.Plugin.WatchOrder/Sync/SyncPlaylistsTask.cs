@@ -108,6 +108,7 @@ public class SyncPlaylistsTask : IScheduledTask
                     if (ManagedPlaylists.Find(_playlistManager, userId, list.PlaylistName) is { } playlist)
                     {
                         breaks[playlist.Id] = pauses;
+                        await GroupPlaylists.MarkAsync(playlist, list.PlaylistName, _libraryManager, cancellationToken).ConfigureAwait(false);
                     }
                 }
 
@@ -118,6 +119,8 @@ public class SyncPlaylistsTask : IScheduledTask
             missingSeries ??= new HashSet<string>(matcher.MissingSeries, StringComparer.OrdinalIgnoreCase);
             missingSeries.IntersectWith(matcher.MissingSeries);
         }
+
+        await SyncGroupCopiesAsync(config, lists, ids, config.UseCovers ? covers : null, breaks, cancellationToken).ConfigureAwait(false);
 
         if (config.DeleteTurnedOff)
         {
@@ -144,6 +147,49 @@ public class SyncPlaylistsTask : IScheduledTask
             _logger.LogInformation(
                 "Watch Order: these shows from the guides aren't in your library (add a Series Alias if one is there under a different name): {Shows}",
                 string.Join(", ", missingSeries.Order()));
+        }
+    }
+
+    /// <summary>
+    /// The copies Nitrate's watch groups have: always the whole list, never cut to what someone has watched,
+    /// from the whole library (each member sees what they may). One whose list is turned off stays as it is.
+    /// </summary>
+    private async Task SyncGroupCopiesAsync(
+        PluginConfiguration config,
+        List<WatchOrderList> lists,
+        IdStore ids,
+        PlaylistCovers? covers,
+        Dictionary<Guid, List<PlacedBreak>> breaks,
+        CancellationToken ct)
+    {
+        var copies = GroupPlaylists.All(_libraryManager);
+        if (copies.Count == 0)
+        {
+            return;
+        }
+
+        var matcher = new LibraryMatcher(_libraryManager, config.SeriesAliases, ids);
+        foreach (var (playlist, name) in copies)
+        {
+            ct.ThrowIfCancellationRequested();
+            if (GroupPlaylists.ListFor(lists, name) is not { } list)
+            {
+                continue;
+            }
+
+            var (found, pauses) = MatchAndLog(matcher.Resolve(list), matcher, Guid.Empty);
+            await SetCoverAsync(covers, playlist, list.PlaylistName, ct).ConfigureAwait(false);
+            if (await GroupPlaylists.FillAsync(playlist, found, _libraryManager, ct).ConfigureAwait(false))
+            {
+                _logger.LogInformation("Watch Order: updated a watch group's {Playlist} ({Count} items).", list.PlaylistName, found.Count);
+            }
+
+            if (list.Description is not null)
+            {
+                await SetDescriptionAsync(playlist, list.Description, ct).ConfigureAwait(false);
+            }
+
+            breaks[playlist.Id] = pauses;
         }
     }
 
@@ -351,6 +397,8 @@ public class SyncPlaylistsTask : IScheduledTask
 
         if (existing is not null)
         {
+            // Before anything else: Jellyfin refreshes a playlist after each change, and saves what it read before.
+            await GroupPlaylists.MarkAsync(existing, playlistName, _libraryManager, ct).ConfigureAwait(false);
             await SetCoverAsync(covers, existing, playlistName, ct).ConfigureAwait(false);
             var current = existing.LinkedChildren.Select(c => c.ItemId ?? Guid.Empty).ToList();
             var orderChanged = !current.SequenceEqual(desired);
