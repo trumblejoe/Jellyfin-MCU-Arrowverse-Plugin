@@ -1,6 +1,7 @@
 # Babylon 5 - Chronological Order
 # Episode numbering and ids from TheTVDB. Published orders differ on where some films go. No episode titles or notes here, to keep the list spoiler-free.
 
+# id: d924d4e8-745c-4e0a-9881-2af610a13129
 playlist: Babylon 5 Chronological
 description: Babylon 5, Crusade and the films in story order. Best for a rewatch.
 updates: ongoing

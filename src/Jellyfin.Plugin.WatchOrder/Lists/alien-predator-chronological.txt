@@ -3,6 +3,7 @@
 # films, then the Alien saga from Prometheus on. Predator: Badlands is set in an unspecified
 # future and is placed last. Alternate titles after "|". Episode codes use TheTVDB aired order. No titles or notes here, to keep the list spoiler-free.
 
+# id: 72d080d4-f8e5-4da0-b6b2-fd15c453b3fe
 playlist: Alien & Predator Chronological
 description: The Alien and Predator stories in story order, from the earliest-set Predator stories to the far future. Best for a rewatch.
 updates: ongoing

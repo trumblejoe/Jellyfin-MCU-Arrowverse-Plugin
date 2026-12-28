@@ -2,6 +2,7 @@
 # David Simon's Baltimore: The Corner, The Wire, then We Own This City, in release order.
 # Episode codes use TheTVDB aired order. No titles or notes here, to keep the list spoiler-free.
 
+# id: 3041eb36-80c9-4480-8104-56444f808507
 playlist: The Wire Release
 description: David Simon's Baltimore: The Corner, The Wire, then We Own This City.
 updates: finished

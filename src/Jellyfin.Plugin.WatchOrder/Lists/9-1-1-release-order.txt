@@ -1,4 +1,5 @@
 # 9-1-1 in release order, built from https://thetvdb.com/lists/9-1-1
+# id: 17ba1894-2eac-4c4a-8323-9b2f15a7118b
 playlist: 9-1-1 Release
 description: The 9-1-1 franchise in release order (3 series). Good for a first watch.
 updates: auto

@@ -3,6 +3,7 @@
 # https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder ). Episode codes follow the Nitrate
 # database; TheTVDB's follow "tvdb:" where they differ. No titles or notes here, to keep the list spoiler-free.
 
+# id: 6c6b335f-c970-4707-a2a4-3a3256424865
 playlist: Star Wars Chronological
 description: The canon Star Wars films and series in story order, per StarWars.com, including the official Clone Wars episode order (without the preschool series Young Jedi Adventures). Best for a rewatch.
 updates: ongoing

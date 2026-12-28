@@ -27,6 +27,8 @@ and aaronperris.com/mcu (`mcu.json`). See README.md for layout.
 `tools/lists/breaks.py`, which only adds after titles newer than the file's `breaks:` date; edit or delete lines freely
 and leave that date. Nitrate reads them, Recommended and (admins only) the missing count from `GET /WatchOrder/Guides` (keep its shape in step
 with Nitrate's `PlaylistGuide`). A new list needs a `breaks.py --lists` run (cache pages with `TVDB_CACHE`).
+Every list has a `# id: <uuid>` line, which Nitrate keeps its followers and playlists by: give a new list a fresh one, never change or
+copy one. A list (and its file) can be renamed; the id stays. It is a comment because released versions refuse lines they don't know.
 Better breaks are chosen by reading the stories (`tools/lists/story_breaks.py`, brief and steps in `tools/lists/story-breaks.md`):
 `story_breaks.json` records how many titles of each list have been read, `story_breaks.py due` names new and grown lists, and a
 monthly scheduled task reads those and pushes. Only helper agents read summaries; they report positions, never story.

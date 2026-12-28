@@ -1,6 +1,7 @@
 # The Conjuring Universe - Chronological Order
 # Release dates, episode numbering and ids from TheTVDB, story order cross-checked with github.com/tjklint/jellyfin-doomsday (GPL-3.0). No episode titles or notes here, to keep the list spoiler-free.
 
+# id: 42aea81a-fc0d-472f-8b34-cd01ed00a405
 playlist: The Conjuring Chronological
 description: The Conjuring Universe films in story order. Best for a rewatch.
 updates: ongoing

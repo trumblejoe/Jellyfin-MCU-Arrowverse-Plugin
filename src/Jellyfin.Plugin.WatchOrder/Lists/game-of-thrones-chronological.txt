@@ -1,6 +1,7 @@
 # Game of Thrones - Chronological Order
 # Episode numbering and ids from TheTVDB, story order per Empire and JustWatch. No episode titles or notes here, to keep the list spoiler-free.
 
+# id: ba87675d-a409-465f-86dc-ff812402465d
 playlist: Game of Thrones Chronological
 description: The Game of Thrones series in story order: House of the Dragon, A Knight of the Seven Kingdoms, then Game of Thrones. Best for a rewatch.
 updates: ongoing

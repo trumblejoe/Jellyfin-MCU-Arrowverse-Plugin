@@ -39,6 +39,17 @@ public class BuiltInListsTests
     }
 
     [Fact]
+    public void Every_shipped_list_has_an_id_of_its_own()
+    {
+        var assembly = typeof(BuiltInLists).Assembly;
+        var texts = assembly.GetManifestResourceNames().Where(n => n.Contains(".Lists.", StringComparison.Ordinal) && n.EndsWith(".txt", StringComparison.Ordinal))
+            .Select(n => new StreamReader(assembly.GetManifestResourceStream(n)!).ReadToEnd()).ToList();
+        Assert.Equal(BuiltInLists.All.Count, texts.Count);
+        var ids = texts.Select(t => Guid.Parse(Assert.Single(t.Split('\n'), l => l.StartsWith("# id:", StringComparison.Ordinal))["# id:".Length..])).ToList();
+        Assert.Equal(ids.Count, ids.Distinct().Count());
+    }
+
+    [Fact]
     public void Every_shipped_list_loads_with_a_unique_name_and_no_duplicate_episodes()
     {
         Assert.NotEmpty(BuiltInLists.All);

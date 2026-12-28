@@ -1,6 +1,7 @@
 # Mad Max - Chronological Order
 # Release dates, episode numbering and ids from TheTVDB, story order cross-checked with github.com/tjklint/jellyfin-doomsday (GPL-3.0). No episode titles or notes here, to keep the list spoiler-free.
 
+# id: 5c221718-669a-473a-9f5c-818fcef65702
 playlist: Mad Max Chronological
 description: The Mad Max films in story order, with Furiosa before Fury Road. Best for a rewatch.
 updates: ongoing

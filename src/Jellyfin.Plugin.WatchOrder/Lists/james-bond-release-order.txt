@@ -1,6 +1,7 @@
 # James Bond - Release Order
 # Release dates, episode numbering and ids from TheTVDB. No episode titles or notes here, to keep the list spoiler-free.
 
+# id: 1e03dd36-2b1f-4548-b7e6-2e584649057e
 playlist: James Bond Release
 description: The 25 official James Bond films in release order. Good for a first watch.
 updates: auto

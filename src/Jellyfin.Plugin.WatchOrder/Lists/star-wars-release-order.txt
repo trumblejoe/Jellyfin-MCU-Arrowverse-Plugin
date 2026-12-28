@@ -2,6 +2,7 @@
 # Canon Star Wars films and series in the order they released; series that aired at
 # the same time are interleaved by air date. Alternate movie titles after "|". Episode codes follow the Nitrate database; TheTVDB's follow "tvdb:" where they differ. No titles or notes here, to keep the list spoiler-free.
 
+# id: 6c91a924-9e17-4bfc-9894-3ab4f26aa092
 playlist: Star Wars Release
 description: The canon Star Wars films and series in the order they came out (without the preschool series Young Jedi Adventures). Best for a first watch.
 updates: auto

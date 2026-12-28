@@ -1,4 +1,5 @@
 # NCIS in release order, built from https://thetvdb.com/lists/jag-ncis
+# id: a95b6d0c-0190-4abc-8efe-cdbb490af449
 playlist: NCIS Release
 description: The NCIS franchise in release order (8 series). Good for a first watch.
 updates: auto

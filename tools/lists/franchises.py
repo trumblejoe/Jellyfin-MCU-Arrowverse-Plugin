@@ -17,6 +17,7 @@ import os
 import re
 import sys
 import urllib.error
+import uuid
 from datetime import date, datetime, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -210,6 +211,7 @@ def add(slug, name, today):
     parts = ([f"{movies} films"] if movies > 1 else ["1 film"] if movies else []) + (
         [f"{len(new_shows)} series"] if new_shows else [])
     header = [f"# {name} in release order, built from https://thetvdb.com/lists/{slug}",
+              f"# id: {uuid.uuid4()}",
               f"playlist: {name} Release",
               f"description: The {name.removeprefix('The ')} franchise in release order ({' and '.join(parts)}). Good for a first watch.",
               "updates: auto", ""]

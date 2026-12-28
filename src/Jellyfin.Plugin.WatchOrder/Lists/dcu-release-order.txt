@@ -2,6 +2,7 @@
 # Release order per JustWatch's DCU guide (guides.justwatch.com/us/james-gunn-dcu-in-order,
 # Sept 2026). Unreleased titles are left out until they release. Episode codes use TheTVDB aired order. No titles or notes here, to keep the list spoiler-free.
 
+# id: e81463be-c301-4fbf-890f-afc816fded5b
 playlist: DCU Release
 description: DC Studios' new DC Universe in the order it came out. Updated as new titles release.
 updates: auto

@@ -1,4 +1,5 @@
 # Babylon 5 in release order, built from https://thetvdb.com/lists/babylon-5 plus the five 1990s TV films it leaves out
+# id: 9f3d5c81-d56f-45c2-8a49-8787e898092b
 playlist: Babylon 5 Release
 description: The Babylon 5 franchise in release order (8 films and 2 series). Good for a first watch.
 updates: auto

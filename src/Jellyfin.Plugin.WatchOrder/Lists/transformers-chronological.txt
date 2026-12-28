@@ -2,6 +2,7 @@
 # Story order: Transformers One (Cybertron), Bumblebee (1987), Rise of the Beasts (1994),
 # then the 2007-2017 films.
 
+# id: 6c744b6b-c5d9-4435-a43e-700c6cc4c3e8
 playlist: Transformers Chronological
 description: The Transformers films in story order, starting with Transformers One. Best for a rewatch.
 updates: ongoing

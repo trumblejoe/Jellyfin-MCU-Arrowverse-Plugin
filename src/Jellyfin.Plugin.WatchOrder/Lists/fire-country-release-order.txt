@@ -1,4 +1,5 @@
 # Fire Country in release order, built from https://thetvdb.com/lists/fire-country
+# id: fda53cd9-e027-48d8-9dbe-ac9352d76f87
 playlist: Fire Country Release
 description: The Fire Country franchise in release order (2 series). Good for a first watch.
 updates: auto

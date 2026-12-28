@@ -1,6 +1,7 @@
 # The Hunger Games - Release Order
 # The Hunger Games films in release order.
 
+# id: 296a54b0-1ce8-48b5-9056-e9992bb6eefb
 playlist: Hunger Games Release
 description: The Hunger Games films in the order they came out. Best for a first watch.
 updates: auto

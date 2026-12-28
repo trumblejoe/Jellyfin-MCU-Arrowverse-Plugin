@@ -7,6 +7,7 @@
 # No titles or notes here, to keep the list
 # spoiler-free.
 
+# id: dcf019e5-ffb0-45b0-9d6c-17c7599111ac
 playlist: Battlestar Galactica Release
 description: The 2003 miniseries, the series and its webisodes, Razor, The Plan, Caprica and Blood & Chrome, in the order they came out.
 updates: finished

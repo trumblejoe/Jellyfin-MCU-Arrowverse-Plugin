@@ -1,6 +1,7 @@
 # Star Wars - Machete Order
 # Release dates, episode numbering and ids from TheTVDB. No episode titles or notes here, to keep the list spoiler-free.
 
+# id: 6510751f-4398-4ab8-bbe9-3b7d1f1c4513
 playlist: Star Wars Machete
 description: The fan-made Machete order: five films, with the prequels as a flashback in the middle of the original trilogy. Good for a first watch that keeps the original surprises.
 updates: finished

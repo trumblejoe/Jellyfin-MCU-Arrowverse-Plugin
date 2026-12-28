@@ -4,6 +4,7 @@
 # including the Hawaiian Style TV movie where the FAQ places it. Episode codes use
 # TheTVDB aired order. No titles or notes here, to keep the list spoiler-free.
 
+# id: 6c17ecb1-2941-4b2a-9ad4-b1bb2398fd7b
 playlist: Saved by the Bell Chronological
 description: Saved by the Bell in story (production) order, which fixes the network's scrambled airing order, with the Hawaiian Style movie in its place.
 updates: finished

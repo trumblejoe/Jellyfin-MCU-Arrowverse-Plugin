@@ -1,6 +1,7 @@
 # The Matrix - Chronological Order
 # Release dates, episode numbering and ids from TheTVDB, story order cross-checked with github.com/tjklint/jellyfin-doomsday (GPL-3.0). The Animatrix is listed both as a movie and as a series, so either library layout works. No episode titles or notes here, to keep the list spoiler-free.
 
+# id: f4430d16-3a3e-48d1-8f4f-6a52905be9c6
 playlist: The Matrix Chronological
 description: The Matrix films in story order, with The Animatrix right after the first film. Best for a rewatch.
 updates: ongoing

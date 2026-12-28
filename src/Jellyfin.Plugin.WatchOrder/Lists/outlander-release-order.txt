@@ -1,4 +1,5 @@
 # Outlander in release order, built from https://thetvdb.com/lists/outlander
+# id: f0198e06-2327-427c-9b63-f6afdf7968d0
 playlist: Outlander Release
 description: The Outlander franchise in release order (2 series). Good for a first watch.
 updates: auto

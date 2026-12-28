@@ -2,6 +2,7 @@
 # The Lord of the Rings and Hobbit films, The War of the Rohirrim, and The Rings of Power,
 # in release order (series episodes by air date). Episode codes use TheTVDB aired order. No titles or notes here, to keep the list spoiler-free.
 
+# id: f028d0f9-a1d8-436b-af84-a01187b093f8
 playlist: Middle-earth Release
 description: The Lord of the Rings and Hobbit films, The War of the Rohirrim and The Rings of Power in the order they came out. Best for a first watch.
 updates: auto

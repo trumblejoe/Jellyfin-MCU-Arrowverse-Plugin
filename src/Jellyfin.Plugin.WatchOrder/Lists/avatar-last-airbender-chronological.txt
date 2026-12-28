@@ -1,6 +1,7 @@
 # Avatar: The Last Airbender - Chronological Order
 # Release dates, episode numbering and ids from TheTVDB. The live-action remakes retell the same story and are left out, story order cross-checked with github.com/tjklint/jellyfin-doomsday (GPL-3.0). No episode titles or notes here, to keep the list spoiler-free.
 
+# id: 92fcf667-e755-47aa-b166-9b4bffc1834c
 playlist: Avatar: The Last Airbender Chronological
 description: The animated Avatar series and film in story order (the live-action remakes are left out). Best for a rewatch.
 updates: ongoing

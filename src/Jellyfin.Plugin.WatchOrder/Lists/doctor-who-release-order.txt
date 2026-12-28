@@ -3,6 +3,7 @@
 # the Land and the Sea) in first-broadcast order; full-length narrative specials included. Source = TheTVDB air dates.
 # Episode codes follow the Nitrate database; TheTVDB's follow "tvdb:" where they differ. No titles or notes here, to keep the list spoiler-free.
 
+# id: 7a59c443-cc23-4dde-b61c-3ec08c792bb6
 playlist: Doctor Who Release
 description: Modern Doctor Who with Torchwood, The Sarah Jane Adventures, Class and The War Between the Land and the Sea, in broadcast order with the full-length specials, so crossovers line up.
 updates: auto

@@ -2,6 +2,7 @@
 # Breaking Bad, Better Call Saul and El Camino in release order (episodes by air date).
 # Episode codes use TheTVDB aired order. No titles or notes here, to keep the list spoiler-free.
 
+# id: a7d55aae-8bbe-48ab-9a5d-7ed601f4b2b7
 playlist: Breaking Bad Release
 description: Breaking Bad, Better Call Saul and El Camino in the order they came out. Best for a first watch.
 updates: finished

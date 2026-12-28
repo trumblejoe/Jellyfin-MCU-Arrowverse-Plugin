@@ -1,4 +1,5 @@
 # Game of Thrones in release order, built from https://thetvdb.com/lists/game-of-thrones
+# id: 231baeeb-24ee-4c09-84f0-e9229aa4c27e
 playlist: Game of Thrones Release
 description: The Game of Thrones franchise in release order (3 series). Good for a first watch.
 updates: auto

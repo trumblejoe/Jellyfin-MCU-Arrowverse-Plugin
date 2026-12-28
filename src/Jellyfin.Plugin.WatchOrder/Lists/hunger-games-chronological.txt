@@ -2,6 +2,7 @@
 # Story order: The Ballad of Songbirds & Snakes (the 10th Games), Sunrise on the Reaping
 # (the 50th Games, once released), then the original four films.
 
+# id: 70762b18-53c9-4bed-9390-ced114cf14fb
 playlist: Hunger Games Chronological
 description: The Hunger Games films in story order, starting with the prequels. Best for a rewatch.
 updates: ongoing

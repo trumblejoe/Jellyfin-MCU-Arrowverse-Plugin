@@ -1,6 +1,7 @@
 # X-Men films - Chronological Order
 # Release dates, episode numbering and ids from TheTVDB, story order cross-checked with github.com/tjklint/jellyfin-doomsday (GPL-3.0). No episode titles or notes here, to keep the list spoiler-free.
 
+# id: 731d242b-3b79-479f-831b-afe8940e2114
 playlist: X-Men Chronological
 description: Fox's X-Men films, with Deadpool and Logan, in story order. Best for a rewatch.
 updates: finished
