@@ -1,6 +1,7 @@
 # The Conjuring Universe - Release Order
 # Release dates, episode numbering and ids from TheTVDB. No episode titles or notes here, to keep the list spoiler-free.
 
+# id: 036fe581-a45e-4e85-b88c-98b8492f8e07
 playlist: The Conjuring Release
 description: The Conjuring Universe films in release order. Good for a first watch.
 updates: auto

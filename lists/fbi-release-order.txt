@@ -1,4 +1,5 @@
 # FBI in release order, built from https://thetvdb.com/lists/dick-wolf-fbi
+# id: 19c308d8-1ec4-4c81-b0a1-893e1426d753
 playlist: FBI Release
 description: The FBI franchise in release order (4 series). Good for a first watch.
 updates: auto

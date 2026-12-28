@@ -4,6 +4,7 @@
 # may also be filed as Batman: The Animated Series specials (TheTVDB does).
 # No titles or notes here, to keep the list spoiler-free.
 
+# id: ba3eab96-1738-4f92-b521-fe86c974e7d5
 playlist: Batman TAS Fan Order
 description: A fan-curated order for Batman: The Animated Series, its two movies and The New Batman Adventures, grouped into six story arcs that keep each villain's episodes in sensible order.
 updates: finished

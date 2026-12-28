@@ -1,6 +1,7 @@
 # Indiana Jones - Chronological Order
 # Release dates and ids from TheTVDB. Episode codes follow the Nitrate database; TheTVDB's follow "tvdb:" where they differ, story order cross-checked with github.com/tjklint/jellyfin-doomsday (GPL-3.0). No episode titles or notes here, to keep the list spoiler-free.
 
+# id: 8426d111-b92a-4556-92c3-e9f1099beee7
 playlist: Indiana Jones Chronological
 description: The Young Indiana Jones Chronicles, then the films in story order. Best for a rewatch.
 updates: finished

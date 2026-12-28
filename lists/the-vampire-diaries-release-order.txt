@@ -1,4 +1,5 @@
 # The Vampire Diaries in release order, built from https://thetvdb.com/lists/the-vampire-diaries
+# id: 84bdf36e-e8b2-443b-be31-99ec8a212968
 playlist: The Vampire Diaries Release
 description: The Vampire Diaries franchise in release order (3 series). Good for a first watch.
 updates: auto

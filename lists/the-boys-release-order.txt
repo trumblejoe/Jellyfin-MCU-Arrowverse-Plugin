@@ -1,6 +1,7 @@
 # The Boys - Release Order
 # Release dates, episode numbering and ids from TheTVDB. No episode titles or notes here, to keep the list spoiler-free.
 
+# id: 5982d08b-f160-4638-beb4-126d7a9173b7
 playlist: The Boys Release
 description: The Boys, Diabolical and Gen V in release order, so each spin-off plays where it ties in. Good for a first watch.
 updates: auto

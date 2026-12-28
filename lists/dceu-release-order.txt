@@ -1,6 +1,7 @@
 # DC Extended Universe - Release Order
 # Release dates, episode numbering and ids from TheTVDB. Peacemaker season 2 belongs to the DCU list. No episode titles or notes here, to keep the list spoiler-free.
 
+# id: 6de4e219-d2d5-47a2-9082-ab6fb3c7987d
 playlist: DCEU Release
 description: The DC Extended Universe (Man of Steel to Aquaman and the Lost Kingdom) with Peacemaker season 1, in release order, including both versions of Justice League. Good for a first watch.
 updates: finished

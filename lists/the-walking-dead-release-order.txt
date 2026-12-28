@@ -1,4 +1,5 @@
 # The Walking Dead in release order, built from https://thetvdb.com/lists/the-walking-dead
+# id: 84369ea2-9b03-4b58-9b07-b417546a03c1
 playlist: The Walking Dead Release
 description: The Walking Dead franchise in release order (7 series). Good for a first watch.
 updates: auto

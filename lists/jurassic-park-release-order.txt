@@ -1,6 +1,7 @@
 # Jurassic Park - Release Order
 # Release dates, episode numbering and ids from TheTVDB. No episode titles or notes here, to keep the list spoiler-free.
 
+# id: 7ef5626b-9f5e-4fd2-bddd-85eaa05c4c3b
 playlist: Jurassic Park Release
 description: The Jurassic Park and Jurassic World films and animated series in release order. Good for a first watch.
 updates: auto

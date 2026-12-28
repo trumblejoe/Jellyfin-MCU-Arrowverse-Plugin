@@ -1,6 +1,7 @@
 # Avatar - Release Order
 # James Cameron's Avatar films in release order (also their story order).
 
+# id: 9e8a72bd-315c-4824-9cf6-959efdac3370
 playlist: Avatar Release
 description: James Cameron's Avatar films in order (release order is also story order).
 updates: auto

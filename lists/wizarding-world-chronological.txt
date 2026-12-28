@@ -2,6 +2,7 @@
 # In-world order: the Fantastic Beasts films (set decades earlier), then Harry Potter.
 # Alternate titles after "|".
 
+# id: 4b1628ee-80f1-431d-b0e1-3cdfb890f1f1
 playlist: Wizarding World Chronological
 description: The Wizarding World in story order: Fantastic Beasts, then Harry Potter, then HBO's Harry Potter series as it airs.
 updates: ongoing

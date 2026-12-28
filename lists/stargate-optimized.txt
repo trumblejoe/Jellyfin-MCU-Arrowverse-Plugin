@@ -2,6 +2,7 @@
 # GateWorld's optimized watch order (gateworld.net, Sept 2024). Episode codes
 # follow the Nitrate database; TheTVDB's follow "tvdb:" where they differ. No titles or notes here, to keep the list spoiler-free.
 
+# id: f200fa5b-8866-442a-aaf8-e39b15175261
 playlist: Stargate Optimized
 description: GateWorld's Optimized Stargate order: the films, SG-1, Atlantis and Universe, with the shows that ran at the same time interleaved for the crossovers.
 updates: ongoing

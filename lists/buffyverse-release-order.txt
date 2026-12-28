@@ -1,4 +1,5 @@
 # Buffyverse in release order, built from https://thetvdb.com/lists/buffyverse
+# id: 9a004839-22df-458c-9b82-dd532c60ab28
 playlist: Buffyverse Release
 description: Buffy the Vampire Slayer and Angel in release order (2 series). Good for a first watch.
 updates: auto

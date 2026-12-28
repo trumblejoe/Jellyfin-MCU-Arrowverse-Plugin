@@ -1,6 +1,7 @@
 # The Walking Dead - Chronological Order
 # Episode numbering and ids from TheTVDB, story order compared across published timelines (JustWatch, Pocket-lint, Startefacts, Game Rant), which differ on some seasons. No episode titles or notes here, to keep the list spoiler-free.
 
+# id: d568a593-bb66-4422-b9e6-0867675c49a9
 playlist: The Walking Dead Chronological
 description: Every Walking Dead series in story order. Seasons are kept together where possible, so shows set at the same time may overlap. Best for a rewatch.
 updates: ongoing

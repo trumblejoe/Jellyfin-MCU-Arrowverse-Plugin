@@ -1,6 +1,7 @@
 # Star Trek - Chronological Order
 # Release dates, episode numbering and ids from TheTVDB, story order cross-checked with github.com/tjklint/jellyfin-doomsday (GPL-3.0). No episode titles or notes here, to keep the list spoiler-free.
 
+# id: 63e79cff-1c60-4658-9b2b-6f5dc85f9390
 playlist: Star Trek Chronological
 description: Every Star Trek series and film in story order; The Next Generation, Deep Space Nine and Voyager overlap, so they are interleaved as they aired. Best for a rewatch.
 updates: ongoing

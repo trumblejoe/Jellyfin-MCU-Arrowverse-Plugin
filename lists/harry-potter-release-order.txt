@@ -1,6 +1,7 @@
 # Harry Potter - Release Order
 # The eight Harry Potter films in release order. Alternate titles after "|".
 
+# id: 4a974a89-2462-4091-a357-db1f66f1c08b
 playlist: Harry Potter Release
 description: The eight Harry Potter films in order.
 updates: finished

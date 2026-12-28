@@ -1,6 +1,7 @@
 # Star Trek - Release Order
 # Release dates, episode numbering and ids from TheTVDB. No episode titles or notes here, to keep the list spoiler-free.
 
+# id: a3b7e36a-e490-4eb9-83ec-84ed2194a6de
 playlist: Star Trek Release
 description: Every Star Trek series and film in the order it aired or released, with shows that ran at the same time interleaved. Good for a first watch.
 updates: auto

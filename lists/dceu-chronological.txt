@@ -1,6 +1,7 @@
 # DC Extended Universe - Chronological Order
 # Release dates, episode numbering and ids from TheTVDB, story order cross-checked with github.com/tjklint/jellyfin-doomsday (GPL-3.0). Peacemaker season 2 belongs to the DCU list. No episode titles or notes here, to keep the list spoiler-free.
 
+# id: 435d049d-4d27-4017-8499-a35a0a593e10
 playlist: DCEU Chronological
 description: The DC Extended Universe films and Peacemaker season 1 in story order, with both versions of Justice League. Best for a rewatch.
 updates: finished

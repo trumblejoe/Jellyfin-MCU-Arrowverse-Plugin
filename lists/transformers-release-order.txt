@@ -1,6 +1,7 @@
 # Transformers - Release Order
 # The live-action films and Transformers One, in release order.
 
+# id: a3b78b61-6079-41a8-b58d-7897c3e882c4
 playlist: Transformers Release
 description: The Transformers films in the order they came out. Best for a first watch.
 updates: auto

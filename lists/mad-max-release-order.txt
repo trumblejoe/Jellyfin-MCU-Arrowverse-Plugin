@@ -1,6 +1,7 @@
 # Mad Max - Release Order
 # Release dates, episode numbering and ids from TheTVDB. No episode titles or notes here, to keep the list spoiler-free.
 
+# id: 7c2023f2-52c6-4655-a58f-5916ff832901
 playlist: Mad Max Release
 description: The Mad Max films in release order. Good for a first watch.
 updates: auto

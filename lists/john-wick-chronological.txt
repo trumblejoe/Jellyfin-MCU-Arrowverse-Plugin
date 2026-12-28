@@ -1,6 +1,7 @@
 # John Wick - Chronological Order
 # Release dates, episode numbering and ids from TheTVDB, story order cross-checked with github.com/tjklint/jellyfin-doomsday (GPL-3.0). No episode titles or notes here, to keep the list spoiler-free.
 
+# id: 85bf53e9-e4d9-4e67-9833-37e495a044d2
 playlist: John Wick Chronological
 description: The John Wick films, The Continental and Ballerina in story order. Best for a rewatch.
 updates: ongoing

@@ -1,6 +1,7 @@
 # Avatar: The Last Airbender - Release Order
 # Release dates, episode numbering and ids from TheTVDB. The live-action remakes retell the same story and are left out. No episode titles or notes here, to keep the list spoiler-free.
 
+# id: ac7626eb-3cbe-4fdf-a8dd-667df9747e0d
 playlist: Avatar: The Last Airbender Release
 description: The animated Avatar series and film in release order (the live-action remakes are left out). Good for a first watch.
 updates: auto

@@ -1,6 +1,7 @@
 # Final Destination - Chronological Order
 # Release dates, episode numbering and ids from TheTVDB, story order cross-checked with github.com/tjklint/jellyfin-doomsday (GPL-3.0). No episode titles or notes here, to keep the list spoiler-free.
 
+# id: b3e983f2-98fd-43cb-b06f-c1ecb71915af
 playlist: Final Destination Chronological
 description: The Final Destination films in story order. Best for a rewatch.
 updates: ongoing

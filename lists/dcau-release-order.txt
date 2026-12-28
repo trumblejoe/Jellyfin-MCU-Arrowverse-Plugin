@@ -3,6 +3,7 @@
 # aired at the same time are interleaved by air date. Justice League Unlimited is
 # Justice League seasons 3-5 on TheTVDB. Episode codes follow the Nitrate database; TheTVDB's follow "tvdb:" where they differ. No titles or notes here, to keep the list spoiler-free.
 
+# id: a8da44bf-430f-4a9c-9ec0-4812ab89a6cf
 playlist: DCAU Release
 description: Every DC Animated Universe series and movie in the order it aired, with shows that ran at the same time interleaved so crossovers line up.
 updates: finished

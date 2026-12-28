@@ -1,6 +1,7 @@
 # Rocky and Creed - Release Order
 # Release dates, episode numbering and ids from TheTVDB. No episode titles or notes here, to keep the list spoiler-free.
 
+# id: a3a4bdf9-6c90-4e83-9e52-0a52526625fd
 playlist: Rocky & Creed Release
 description: The Rocky films, then the Creed films, in release order (also story order). Good for a first watch.
 updates: auto

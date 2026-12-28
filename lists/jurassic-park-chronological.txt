@@ -1,6 +1,7 @@
 # Jurassic Park - Chronological Order
 # Release dates, episode numbering and ids from TheTVDB, story order cross-checked with github.com/tjklint/jellyfin-doomsday (GPL-3.0). No episode titles or notes here, to keep the list spoiler-free.
 
+# id: 23b358cd-a246-4bec-b78a-25956d8ef860
 playlist: Jurassic Park Chronological
 description: The Jurassic Park and Jurassic World films and animated series in story order. Best for a rewatch.
 updates: ongoing

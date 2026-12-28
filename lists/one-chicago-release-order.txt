@@ -3,6 +3,7 @@
 # in original NBC broadcast order. Air dates from TheTVDB, air times from TVmaze airstamps; SVU crossovers per https://en.wikipedia.org/wiki/Chicago_(franchise)#Crossovers.
 # Episode codes use TheTVDB aired order. No titles or notes here, to keep the list spoiler-free.
 
+# id: 74a1acc0-698d-4ec6-b693-cf0cc371ba5e
 playlist: One Chicago Release
 description: Chicago Fire, P.D., Med and Justice, plus the SVU crossover episodes, in broadcast order down to the time slot, so crossover nights play correctly.
 updates: auto

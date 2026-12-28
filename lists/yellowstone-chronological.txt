@@ -1,6 +1,7 @@
 # Yellowstone - Chronological Order
 # Episode numbering and ids from TheTVDB, story order per Screen Rant. No episode titles or notes here, to keep the list spoiler-free.
 
+# id: 31fea457-b443-4f9d-8b11-162b610f8746
 playlist: Yellowstone Chronological
 description: The Yellowstone series in story order, from 1883 to the present day. Best for a rewatch.
 updates: ongoing

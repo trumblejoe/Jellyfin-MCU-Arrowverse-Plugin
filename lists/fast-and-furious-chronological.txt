@@ -1,6 +1,7 @@
 # Fast & Furious - Chronological Order
 # The widely used story order, which differs from release order. Alternate titles after "|".
 
+# id: e99e7eb4-67b8-40de-89ac-8dd531085c6d
 playlist: Fast & Furious Chronological
 description: The Fast & Furious films in story order, which differs from release order. Best for a rewatch.
 updates: ongoing

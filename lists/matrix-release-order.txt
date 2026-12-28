@@ -1,6 +1,7 @@
 # The Matrix - Release Order
 # Release dates, episode numbering and ids from TheTVDB. The Animatrix is listed both as a movie and as a series, so either library layout works. No episode titles or notes here, to keep the list spoiler-free.
 
+# id: 2f1e09b9-e25b-4fc3-a2c7-1b488a0fcf7b
 playlist: The Matrix Release
 description: The Matrix films and The Animatrix in release order. Good for a first watch.
 updates: auto

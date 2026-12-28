@@ -1,6 +1,7 @@
 # Indiana Jones - Release Order
 # Release dates and ids from TheTVDB. Episode codes follow the Nitrate database; TheTVDB's follow "tvdb:" where they differ. No episode titles or notes here, to keep the list spoiler-free.
 
+# id: c8890c16-eec6-4b21-9ad9-5566b42a0c4b
 playlist: Indiana Jones Release
 description: The Indiana Jones films and The Young Indiana Jones Chronicles in release order. Good for a first watch.
 updates: finished
