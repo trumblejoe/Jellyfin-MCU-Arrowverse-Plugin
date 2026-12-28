@@ -22,3 +22,4 @@ movie: Harry Potter and the Deathly Hallows: Part 2 (2011) | tmdb:12445 | imdb:t
 
 # HBO series (premieres Dec 2026): pre-registered, episodes are added automatically as they air.
 @ Harry Potter (2026)
+S01E01-E02

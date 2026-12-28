@@ -21,3 +21,4 @@ movie: Fantastic Beasts: The Secrets of Dumbledore (2022) | tmdb:338953 | imdb:t
 
 # HBO series (premieres Dec 2026): pre-registered, episodes are added automatically as they air.
 @ Harry Potter (2026)
+S01E01-E02
