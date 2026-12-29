@@ -1,6 +1,6 @@
-"""Database ids (TheTVDB, TMDB, IMDb, Nitrate) for the shows and guide movies, in Lists/ids.json, so the plugin
+"""Database ids (TheTVDB, TMDB, IMDb, Raven) for the shows and guide movies, in Lists/ids.json, so the plugin
 can match a library by id and not only by name. Movies in our own lists carry their ids on the
-'movie:' line instead ('| tmdb:123 | imdb:tt456 | nitrate:mv-0a1b2c3d'); this adds the Nitrate ones.
+'movie:' line instead ('| tmdb:123 | imdb:tt456 | nitrate:mv-0a1b2c3d'); this adds the Raven ones.
 
   "shows":  "Show (premiere year)" -> ids, for every show in the lists and in the two guides.
   "movies": key -> ids, for the MCU guide's movies. The key is a hash of the title and year (see
@@ -23,7 +23,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import nitrate  # noqa: E402
+import raven  # noqa: E402
 import tvdb  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -120,8 +120,8 @@ def wanted_shows():
     return shows
 
 
-def add_nitrate_to_lines(db, save):
-    """Puts Nitrate ids on the lists' movie lines (and all ids on lines without any). Returns how many."""
+def add_raven_to_lines(db, save):
+    """Puts Raven ids on the lists' movie lines (and all ids on lines without any). Returns how many."""
     count = 0
     for name in sorted(os.listdir(LISTS)):
         if not name.endswith(".txt"):
@@ -153,9 +153,9 @@ def refresh(today, slugs, save=True, everything=False):
     lines = 0
     db = None
     try:
-        db = nitrate.Database()
+        db = raven.Database()
     except OSError as e:
-        print(f"Couldn't read the Nitrate database ({e}); trying again next week.")
+        print(f"Couldn't read the Raven database ({e}); trying again next week.")
     try:
         have = {}
         for key in data["shows"]:
@@ -203,8 +203,8 @@ def refresh(today, slugs, save=True, everything=False):
         # Every week, for all of them: the database keeps growing.
         for kind, group in (("tv-", "shows"), ("mv-", "movies")):
             data[group] = {k: db.add(kind, v) for k, v in data[group].items()}
-        lines = add_nitrate_to_lines(db, save)
-        print("Nitrate ids: " + ", ".join(f"{sum('nitrate' in i for i in data[g].values())} of {len(data[g])} {g}" for g in data)
+        lines = add_raven_to_lines(db, save)
+        print("Raven ids: " + ", ".join(f"{sum('nitrate' in i for i in data[g].values())} of {len(data[g])} {g}" for g in data)
               + f"; {lines} list lines updated.")
     if unresolved:
         print("No ids found (matched by name only): " + ", ".join(sorted(set(unresolved))))

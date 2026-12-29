@@ -35,7 +35,7 @@ from datetime import date, datetime, timedelta
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import franchises  # noqa: E402
 import ids  # noqa: E402
-import nitrate  # noqa: E402
+import raven  # noqa: E402
 import tvdb  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
@@ -259,9 +259,9 @@ def main():
         if notes:
             report.append(f"### {lf.field('playlist')}\n" + "\n".join(f"- {n}" for n in notes))
 
-    notes = nitrate.check(LISTS, today, CONFIG.get("partial", {}), air_dates)
+    notes = raven.check(LISTS, today, CONFIG.get("partial", {}), air_dates)
     if notes:
-        report.append("### Numbering that no longer matches the Nitrate database\n" + "\n".join(f"- {n}" for n in notes))
+        report.append("### Numbering that no longer matches the Raven database\n" + "\n".join(f"- {n}" for n in notes))
 
     # Ids for shows and guide movies that don't have them yet (a file change of its own).
     if ids.refresh(today, CONFIG["slugs"], save=not args.dry_run):

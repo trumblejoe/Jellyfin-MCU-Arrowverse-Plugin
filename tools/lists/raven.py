@@ -1,5 +1,6 @@
-"""Look up ids in our own Nitrate Metadata DB (github.com/trumblejoe/nitrate-metadata-db, CC BY-SA 4.0).
-Its Jellyfin plugin identifies library items with a 'NitrateDb' id (tv-xxxxxxxx, mv-xxxxxxxx).
+"""Look up ids in our own Raven Metadata DB (github.com/trumblejoe/raven-metadata-db, CC BY-SA 4.0).
+Its Jellyfin plugin identifies library items with a 'RavenDb' id (tv-xxxxxxxx, mv-xxxxxxxx). The lists and
+ids.json call it 'nitrate', the database's name until December 2026: installed plugins read them by that.
 Reads the database published with its latest release. Only ids leave this module, never titles."""
 import gzip
 import hashlib
@@ -12,16 +13,16 @@ import tempfile
 import urllib.request
 from datetime import timedelta
 
-RELEASE = "https://github.com/trumblejoe/nitrate-metadata-db/releases/latest/download/"
+RELEASE = "https://github.com/trumblejoe/raven-metadata-db/releases/latest/download/"
 SOURCES = ("tmdb", "imdb", "tvdb")
-GRACE_DAYS = 14   # Nitrate refreshes running shows weekly, so a new episode can take a while to get there
+GRACE_DAYS = 14   # Raven refreshes running shows weekly, so a new episode can take a while to get there
 
 
 class Database:
     """Raises OSError if the database can't be downloaded or read."""
 
     def __init__(self):
-        with urllib.request.urlopen(RELEASE + "nitrate-metadata.json", timeout=60) as r:
+        with urllib.request.urlopen(RELEASE + "raven-metadata.json", timeout=60) as r:
             manifest = json.load(r)
         self._folder = tempfile.TemporaryDirectory()
         packed = os.path.join(self._folder.name, "db.gz")
@@ -29,7 +30,7 @@ class Database:
             shutil.copyfileobj(r, f, 1 << 20)
         with open(packed, "rb") as f:
             if hashlib.file_digest(f, "sha256").hexdigest() != manifest["sha256"]:
-                raise OSError("the Nitrate database download is damaged")
+                raise OSError("the Raven database download is damaged")
         path = os.path.join(self._folder.name, "db.sqlite")
         with gzip.open(packed) as src, open(path, "wb") as f:
             shutil.copyfileobj(src, f, 1 << 20)
@@ -51,12 +52,12 @@ class Database:
                 self._aired.setdefault(entry, {})[season, number] = aired
             db.close()
         except (sqlite3.Error, ValueError) as e:
-            raise OSError(f"the Nitrate database can't be read: {e}") from e
+            raise OSError(f"the Raven database can't be read: {e}") from e
         finally:
             self._folder.cleanup()
 
     def add(self, kind, ids, title=None, year=None):
-        """ids plus the Nitrate id ('nitrate') of the same series ('tv-') or movie ('mv-'). It's found by
+        """ids plus the Raven id ('nitrate') of the same series ('tv-') or movie ('mv-'). It's found by
         the ids, which must all agree; only without any, by exact title and year, which then also
         gives the other ids. Unchanged if there's no such entry."""
         ids = dict(ids or {})
@@ -77,14 +78,14 @@ class Database:
 
 
 def check(lists, today, partial=None, air_dates=None):
-    """Notes on shows whose episode codes in the lists aren't the Nitrate database's, whose numbering
+    """Notes on shows whose episode codes in the lists aren't the Raven database's, whose numbering
     the lists follow: codes it doesn't have, and aired episodes of a listed season the list lacks.
     'partial' ({playlist: [shows]}) names shows a list has only some episodes of.
-    'air_dates' (show -> {(season, number): date}) lets episodes of the last GRACE_DAYS wait for Nitrate."""
+    'air_dates' (show -> {(season, number): date}) lets episodes of the last GRACE_DAYS wait for Raven."""
     try:
         db = Database()
     except OSError as e:
-        print(f"Couldn't read the Nitrate database ({e}); numbering not checked this week.")
+        print(f"Couldn't read the Raven database ({e}); numbering not checked this week.")
         return []
     ids = json.load(open(os.path.join(lists, "ids.json"), encoding="utf-8"))["shows"]
     notes = {}
@@ -113,7 +114,7 @@ def check(lists, today, partial=None, air_dates=None):
             lacking = sorted(c for c, aired in theirs.items() if c[0] in seasons and c not in listed and aired and aired <= today.isoformat())
             if show in (partial or {}).get(playlist, []):
                 lacking = []
-            for what, found in (("not in Nitrate", unknown), ("missing from the list", lacking)):
+            for what, found in (("not in Raven", unknown), ("missing from the list", lacking)):
                 if found:
                     text = ", ".join(f"S{s:02}E{n:02}" for s, n in found[:12]) + (f" and {len(found) - 12} more" if len(found) > 12 else "")
                     notes.setdefault(f"{show}: {text} {what}", []).append(playlist)

@@ -126,7 +126,7 @@ releases, or between releases if a **Backup data URL** is set (see
 | Avatar: The Last Airbender Release / Chronological | The animated Avatar series and film, in release order and in story order; the live-action remakes are left out |
 | Babylon 5 Release / Chronological | Babylon 5, Crusade and the 8 films, in release order and in story order (published orders differ on some films) |
 | Batman TAS Fan Order | A fan-curated order across Batman: The Animated Series (including its two movies) and The New Batman Adventures; 111 items |
-| Battlestar Galactica Release | The 2003 miniseries, the 2004 series, its webisodes/minisodes, Razor, The Plan, Caprica and Blood & Chrome, by release date; 102 entries (each webisode series is one special in Nitrate) (the miniseries and Razor are listed both as movies and as TVDB specials, so either library layout works) |
+| Battlestar Galactica Release | The 2003 miniseries, the 2004 series, its webisodes/minisodes, Razor, The Plan, Caprica and Blood & Chrome, by release date; 102 entries (each webisode series is one special in Raven) (the miniseries and Razor are listed both as movies and as TVDB specials, so either library layout works) |
 | Breaking Bad Release | Breaking Bad, Better Call Saul and El Camino, by air date; 126 items |
 | Buffyverse Release | Buffy the Vampire Slayer and Angel, by air date |
 | DCAU Release | Every DC Animated Universe series (Batman TAS, Superman TAS, The New Batman Adventures, Batman Beyond, Static Shock, The Zeta Project, Justice League and Unlimited) and its 5 movies, by air date; 389 items |
@@ -192,7 +192,7 @@ break: 1 week                   # a recommended break here: days, weeks or month
 breaks: 2026-12-24              # how far breaks have been worked out (see Breaks, Recommended and missing items)
 ```
 
-- **Episode codes follow the [Nitrate Metadata DB](https://github.com/trumblejoe/nitrate-metadata-db)**, where a two-part
+- **Episode codes follow the [Raven Metadata DB](https://github.com/trumblejoe/raven-metadata-db)**, where a two-part
   episode is two episodes. Where TheTVDB counts differently (Star Wars Rebels and Resistance, Battlestar
   Galactica's finale, Justice League Unlimited, The Young Indiana Jones Chronicles, Stargate Universe's
   specials), the line gives its numbers too, and each sync uses the ones your files have, show by show. One
@@ -264,7 +264,7 @@ TheTVDB can miss a title or be late with one, so look over a new list once.
 ## Breaks, Recommended and missing items
 
 Jellyfin's playlists can only hold videos, so these are for apps that ask the plugin for them.
-[Nitrate](https://github.com/trumblejoe/nitrate) shows them; other apps play the playlists as before.
+[Raven](https://github.com/trumblejoe/raven) shows them; other apps play the playlists as before.
 
 - **Breaks** are places to pause for a while: "1 week" after a season, "1 month" where a film came out years
   after the one before. Each is a `break:` line in a built-in list. The MCU and Arrowverse guides have no
@@ -294,7 +294,7 @@ from the plugin leaves the playlists in Jellyfin.
 Each entry is matched to your library in this order:
 
 1. **Series Aliases**, for shows you've set one for.
-2. **Database id** ([Nitrate](https://github.com/trumblejoe/nitrate-metadata-db) first, then TheTVDB, TMDB and IMDb), if your library item has one. This finds shows and
+2. **Database id** ([Raven](https://github.com/trumblejoe/raven-metadata-db) first, then TheTVDB, TMDB and IMDb), if your library item has one. This finds shows and
    films whose name in your library is translated or different, and avoids same-named ones.
 3. **Name and year**, for anything without an id. A film with the right title but a different
    database id is not used.
@@ -355,9 +355,9 @@ fixed alias shows up right after you save, with no sync needed.
   a name, the air year decides which one is meant.
 - `Sync/WatchedListener.cs` removes an item from the front of a user's playlists half a minute after that
   user finishes it (when "Start at my next unwatched item" is on). The wait lets an app that keeps its own
-  progress for playlists (Nitrate) put the watched mark back first.
+  progress for playlists (Raven) put the watched mark back first.
 - `Sync/GroupPlaylists.cs` + `Sync/GroupPlaylistListener.cs` mark each playlist as one of this plugin's, and
-  fill the copies Nitrate's watch groups have (see [Watch groups in Nitrate](#watch-groups-in-nitrate)).
+  fill the copies Raven's watch groups have (see [Watch groups in Raven](#watch-groups-in-raven)).
 - `Sources/GuideDownloader.cs` + `Sources/GuideSnapshotStore.cs` download each guide and pick the
   site or the newest backup (see below). `tools/GuideDataUpdater` is the same code run by the
   GitHub workflow.
@@ -370,9 +370,12 @@ fixed alias shows up right after you save, with no sync needed.
 If you rename a playlist, the plugin stops managing it and creates a fresh one with the
 original name on the next sync.
 
-## Watch groups in Nitrate
+## Watch groups in Raven
 
-When a watch group in [Nitrate](https://github.com/trumblejoe/nitrate) adds one of these playlists, its Companion
+*For Raven's Companion from before December 2026 (then Nitrate Companion). Since then the Companion marks a group's copy
+`RavenGroup`, which this plugin doesn't know, and keeps the watch orders, the groups' copies included, itself.*
+
+When a watch group in [Raven](https://github.com/trumblejoe/raven) adds one of these playlists, its Companion
 plugin makes the group a copy of its own, shares it with the members (to watch, not change) and deletes it when the
 playlist leaves the group or the group ends. There is nothing to set up here. This plugin fills the copy within a
 moment and keeps it up to date with every sync. It always has the whole list: "Start at my next unwatched item" is
@@ -418,8 +421,8 @@ Each guide has two backup copies, and the plugin uses them in this order:
   ideas from the [Doomsday plugin](https://github.com/tjklint/jellyfin-doomsday) by tjklint (GPL-3.0).
 - Franchise lists, episode numbering and ids: [TheTVDB](https://thetvdb.com/) and
   [TVmaze](https://www.tvmaze.com/).
-- More ids: Nitrate Metadata DB contributors,
-  [CC BY-SA 4.0](https://github.com/trumblejoe/nitrate-metadata-db).
+- More ids: Raven Metadata DB contributors,
+  [CC BY-SA 4.0](https://github.com/trumblejoe/raven-metadata-db).
 - Cover font: [Oswald](https://github.com/googlefonts/OswaldFont), SIL Open Font License
   (`tools/lists/fonts/OFL.txt`).
 
